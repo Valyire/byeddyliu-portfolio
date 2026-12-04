@@ -1,0 +1,221 @@
+{
+  "sectionMeta": {
+    "eyebrow": {
+      "en": "INTELLIGENCE & SPATIAL LAB",
+      "zh": "市场情报与空间数据实验室"
+    },
+    "title": {
+      "en": "Geospatial Storytelling, Policy Briefs & OSINT Mandates",
+      "zh": "地理空间叙事、公共政策简报与一线赛道尽调"
+    },
+    "subtitle": {
+      "en": "Rigorous qualitative primary research, R empirical econometrics, and ArcGIS spatial intelligence distilled for executives and policymakers.",
+      "zh": "将田野一手访谈、R 语言实证计量与 ArcGIS 地理空间情报转化为高管与政策制定者可直接决策的简报。"
+    }
+  },
+  "featuredGis": {
+    "institution": {
+      "en": "Brown University Watson Institute · Costs of War Project",
+      "zh": "布朗大学沃森国际与公共事务研究所 · 战争代价项目 (Costs of War)"
+    },
+    "title": {
+      "en": "3-Part Interactive Esri ArcGIS StoryMap & Capitol Hill Policy Brief",
+      "zh": "三部曲交互式 Esri ArcGIS StoryMap 与国会山政策简报"
+    },
+    "subtitle": {
+      "en": "Translating multi-decade conflict expenditure, regional spillover dynamics, and human displacement datasets into an interactive geospatial narrative and a 1-page Capitol Hill briefing memo.",
+      "zh": "将跨年代防务开支、区域溢出效应与人口流离数据整合为三部曲交互式空间故事地图，并凝练为面向华盛顿决策层的单页国会山政策简报。"
+    },
+    "chapters": [
+      {
+        "id": "part-1",
+        "code": "PART I",
+        "title": {
+          "en": "Spatial Footprint & Escalation Baselines",
+          "zh": "第一部分：全球行动足迹与基线分布"
+        },
+        "focus": {
+          "en": "Geospatial clustering of regional security operations, logistics corridors, and fiscal allocation gradients across time horizons.",
+          "zh": "通过时间轴与热力图层还原跨区域行动部署、后勤走廊节点及财政拨款空间分布。"
+        },
+        "layers": ["Esri Vector Basemap", "Time-Enabled Conflict Polygons", "Budget Gradient Choropleth"]
+      },
+      {
+        "id": "part-2",
+        "code": "PART II",
+        "title": {
+          "en": "Socio-Economic Spillover & Displacement Corridors",
+          "zh": "第二部分：社会经济溢出与人口迁徙走廊"
+        },
+        "focus": {
+          "en": "Cross-layer overlay linking infrastructure disruption to cross-border refugee flows and regional stability indicators.",
+          "zh": "叠加基础设施受损指数与跨境流离失所路径，量化冲突对周边国家公共财政与民生的外溢冲击。"
+        },
+        "layers": ["Flowline Origin-Destination", "UNHCR Displacement Overlay", "Infrastructure Vulnerability"]
+      },
+      {
+        "id": "part-3",
+        "code": "PART III",
+        "title": {
+          "en": "Long-Tail Fiscal Obligations & Policy Tradeoffs",
+          "zh": "第三部分：长尾财政义务与政策权衡"
+        },
+        "focus": {
+          "en": "Scenario-based projections comparing cumulative obligations against domestic climate, health, and diplomatic investments.",
+          "zh": "构建多情景财政预测模型，直观对比长期义务支出与国内气候、医疗及外交预算之间的机会成本。"
+        },
+        "layers": ["Opportunity Cost Matrix", "Multi-Decade Debt Projection", "Interactive Brief Callouts"]
+      }
+    ],
+    "policyBrief": {
+      "badge": {
+        "en": "CAPITOL HILL POLICY BRIEF · 1-PAGE EXECUTIVE MEMO",
+        "zh": "国会山政策简报 · 单页高管决策备忘录"
+      },
+      "title": {
+        "en": "Restoring Budgetary Transparency & Humanitarian Accountability",
+        "zh": "重塑跨年度防务预算透明度与人道主义问责机制"
+      },
+      "audience": {
+        "en": "Congressional Staffers, Defense Appropriations Reviewers & Policy Analysts",
+        "zh": "美国国会立法幕僚、拨款委员会审查人员及智库政策研究员"
+      },
+      "keyFindings": {
+        "en": [
+          "Off-budget and multi-year supplemental mechanisms obscure true lifecycle obligations by >35%.",
+          "Spatial cross-referencing reveals concentrated local economic fragility overlooked by macro-level reports.",
+          "Standardized geospatial audit dashboards compress legislative review cycles from weeks to minutes."
+        ],
+        "zh": [
+          "预算外及跨年度补充拨款机制使真实全生命周期财政负担被低估超过 35%。",
+          "空间交叉对比揭示了宏观报表所掩盖的区域性民生与基础设施脆弱节点。",
+          "标准化 ArcGIS 空间审计看板可将立法与拨款审查的信息检索周期从数周压缩至分钟级。"
+        ]
+      },
+      "tags": ["Esri ArcGIS StoryMaps", "Capitol Hill Memo", "Fiscal Modeling", "Watson Institute"]
+    }
+  },
+  "categories": [
+    { "id": "All", "label": { "en": "All Mandates", "zh": "全部研究项目" } },
+    { "id": "AI Ecosystem", "label": { "en": "AI Ecosystem", "zh": "AI 产业生态" } },
+    { "id": "Cross-Border GTM", "label": { "en": "Cross-Border GTM", "zh": "跨境 GTM 策略" } },
+    { "id": "ESG & Policy", "label": { "en": "ESG & Policy", "zh": "ESG 与公共政策" } }
+  ],
+  "mandates": [
+    {
+      "id": "sf-ai-ecosystem",
+      "category": "AI Ecosystem",
+      "categoryZh": "AI 产业生态",
+      "year": "2025",
+      "region": { "en": "San Francisco Bay Area", "zh": "旧金山湾区" },
+      "title": {
+        "en": "SF Bay Area AI Startup Ecosystem Mapping & Founder Primary Intelligence",
+        "zh": "旧金山湾区 AI 初创生态测绘与创始人一手情报尽调"
+      },
+      "summary": {
+        "en": "Conducted structured primary interviews with Bay Area AI founders and operators to map commercialization bottlenecks, enterprise procurement friction, compute unit economics, and emerging governance matrices.",
+        "zh": "通过对旧金山湾区多位 AI 创始人及核心运营者开展结构化一手深度访谈，绘制商业化卡点、企业采购阻力、算力单位经济模型及合规治理矩阵。"
+      },
+      "methodology": {
+        "en": ["Primary Founder Interviews", "Monetization Matrix", "AI Governance Risk Audit"],
+        "zh": ["一线创始人深度访谈", "商业化变现矩阵", "AI 合规与治理风控评估"]
+      },
+      "outcome": {
+        "en": "Delivered anonymized industry benchmark playbook distinguishing defensible workflow moats from wrapper churn.",
+        "zh": "输出匿名化行业基准研究报告，精准区分高壁垒工作流产品与高流失率套壳应用。"
+      }
+    },
+    {
+      "id": "china-na-gtm",
+      "category": "Cross-Border GTM",
+      "categoryZh": "跨境 GTM 策略",
+      "year": "2024",
+      "region": { "en": "China → North America", "zh": "中国 → 北美市场" },
+      "title": {
+        "en": "China-to-North America Consumer & Packaged-Food GTM & Regulatory Compliance Briefs",
+        "zh": "中国消费品与预包装食品出海北美 GTM 策略及合规风控简报"
+      },
+      "summary": {
+        "en": "Evaluated North American ethnic-to-mainstream retail expansion paths, FDA nutrition/labeling compliance hurdles, cold-chain vs ambient channel economics, and localized digital launch sequencing.",
+        "zh": "系统评估消费及预包装食品品牌从亚裔商超向北美主流渠道渗透的路径、FDA 标签与成分合规壁垒、渠道毛利结构及本土化数字冷启动节奏。"
+      },
+      "methodology": {
+        "en": ["FDA & Import Compliance", "Channel Margin Modeling", "Cross-Border GTM"],
+        "zh": ["FDA 及进口合规拆解", "多渠道毛利测算", "本土化 GTM 路径设计"]
+      },
+      "outcome": {
+        "en": "Actionable market-entry gating checklist mitigating customs detention risk and distributor margin erosion.",
+        "zh": "形成可直接落地的北美准入避坑清单，显著降低清关滞留风险与经销商渠道毛利侵蚀。"
+      }
+    },
+    {
+      "id": "bay-delta-env",
+      "category": "ESG & Policy",
+      "categoryZh": "ESG 与公共政策",
+      "year": "2023",
+      "region": { "en": "California, USA", "zh": "美国加利福尼亚州" },
+      "title": {
+        "en": "California Bay-Delta Environmental Regulatory Coordination",
+        "zh": "加州海湾三角洲环境监管协调与政策倡导研究"
+      },
+      "summary": {
+        "en": "With Environment California, coordinated multi-stakeholder regulatory tracking, watershed protection briefings, and state-level legislative coalition correspondence across California's Bay-Delta ecosystem.",
+        "zh": "在 Environment California 期间参与加州海湾三角洲流域保护的跨利益相关方政策追踪、监管文件梳理及州级立法联盟沟通协调。"
+      },
+      "methodology": {
+        "en": ["Regulatory Mapping", "Stakeholder Coalition", "Legislative Briefings"],
+        "zh": ["州级监管框架测绘", "利益相关方联盟协同", "环境立法简报撰写"]
+      },
+      "outcome": {
+        "en": "Synthesized complex water-rights and ecological compliance filings into rapid-response coalition briefs.",
+        "zh": "将繁杂的水权与生态合规档案转化为高响应度的环保政策联盟简报。"
+      }
+    },
+    {
+      "id": "dheafrica-supply",
+      "category": "ESG & Policy",
+      "categoryZh": "ESG 与公共政策",
+      "year": "2023",
+      "region": { "en": "Republic of the Congo / US", "zh": "刚果共和国 / 美国" },
+      "title": {
+        "en": "International Medical Supply-Chain Initiative (UC Davis & DHEAfrica)",
+        "zh": "跨国医疗物资供应链协调项目（UC Davis & DHEAfrica 刚果共和国）"
+      },
+      "summary": {
+        "en": "Coordinated cross-border logistics intelligence, customs documentation alignment, and donor-partner operational workflows supporting medical equipment delivery to the Republic of the Congo.",
+        "zh": "统筹跨国医疗援助物资的物流链路调研、清关合规文件对齐及多方协作流，支持医疗设备稳定运抵刚果共和国合作机构。"
+      },
+      "methodology": {
+        "en": ["Cross-Border Logistics", "NGO Governance", "Customs Compliance"],
+        "zh": ["跨境冷链/医疗物流", "NGO 跨区协作", "跨国清关单证合规"]
+      },
+      "outcome": {
+        "en": "Streamlined multi-timezone procurement verification and field-delivery accountability protocols.",
+        "zh": "建立了跨时区采购核验与一线交付追踪标准协议，大幅降低跨国协作损耗。"
+      }
+    },
+    {
+      "id": "esg-middle-class",
+      "category": "ESG & Policy",
+      "categoryZh": "ESG 与公共政策",
+      "year": "2023",
+      "region": { "en": "Empirical / Global", "zh": "全球实证研究" },
+      "title": {
+        "en": "Empirical ESG & Emerging Middle-Class Consumption Research (R/RStudio & CSA 2023)",
+        "zh": "ESG 评级与新兴中产阶层行为实证计量研究（R/RStudio & CSA 2023）"
+      },
+      "summary": {
+        "en": "Applied econometric regression modeling in R/RStudio alongside Corporate Sustainability Assessment (CSA 2023) benchmarks to examine corporate ESG disclosure quality and emerging middle-class market dynamics.",
+        "zh": "结合 R/RStudio 计量回归模型与 CSA 2023 可持续发展评估基准，实证检验企业 ESG 披露质量与新兴中产市场演进之间的关联机制。"
+      },
+      "methodology": {
+        "en": ["R / RStudio Econometrics", "CSA 2023 Dataset", "Empirical Policy Paper"],
+        "zh": ["R / RStudio 计量建模", "CSA 2023 数据库", "实证研究论文输出"]
+      },
+      "outcome": {
+        "en": "Produced reproducible quantitative R scripts and visualization tables isolating material ESG variance.",
+        "zh": "构建了可复现的 R 语言清洗与回归脚本及核心可视化结果，精准识别实质性 ESG 因子差异。"
+      }
+    }
+  ]
+}
