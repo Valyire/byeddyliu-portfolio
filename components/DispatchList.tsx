@@ -2,7 +2,7 @@
 
 import React, { useMemo, useState } from "react";
 import Link from "next/link";
-import { ArrowRight, BookOpen, Calendar, Clock, Search } from "lucide-react";
+import { ArrowRight, Search } from "lucide-react";
 import type { DispatchPostMeta } from "@/lib/dispatch";
 import { useLanguage } from "./LanguageProvider";
 
@@ -40,29 +40,32 @@ export function DispatchList({ posts, showFilters = false }: DispatchListProps) 
       id="dispatch"
       className={
         showFilters
-          ? "mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8"
-          : "border-t border-slate-200 dark:border-slate-800/80 bg-slate-50/70 dark:bg-[#0D1322]/60"
+          ? "mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-10"
+          : "border-y border-[var(--hairline)] bg-[#ECE8E0] dark:bg-[#181715]"
       }
     >
       <div
         className={
           showFilters
             ? ""
-            : "mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-18 lg:px-8"
+            : "mx-auto max-w-7xl px-4 py-28 sm:px-6 sm:py-36 lg:px-10"
         }
       >
         {/* Header */}
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 pb-12 border-b border-[var(--hairline)] mb-10">
           <div className="max-w-2xl">
-            <p className="font-mono text-xs font-semibold uppercase tracking-widest text-[#E11D48] mb-2">
-              {lang === "en" ? "PERSONAL IP DISPATCH" : "深度洞察专栏"}
-            </p>
-            <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white mb-2">
+            <div className="flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.2em] text-[#7C2D36] dark:text-[#C05A66] mb-3">
+              <span>04 /</span>
+              <span>
+                {lang === "en" ? "PERSONAL IP DISPATCH" : "深度洞察专栏"}
+              </span>
+            </div>
+            <h2 className="font-editorial text-4xl sm:text-5xl text-[#161615] dark:text-[#EFECE6] mb-3">
               {lang === "en"
                 ? "Field Memos & Strategy Dispatches"
                 : "跨境增长实操与政策一线洞察"}
             </h2>
-            <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400">
+            <p className="text-sm sm:text-base text-[#6B6862] dark:text-[#9B968E]">
               {lang === "en"
                 ? "Bilingual MDX essays on cross-border acquisition funnels, Hong Kong market entry, and AI commercialization governance."
                 : "中英双语持续更新：聚焦香港高客单获客闭环、北美出海 GTM 与 AI 产业尽调方法论。"}
@@ -72,25 +75,27 @@ export function DispatchList({ posts, showFilters = false }: DispatchListProps) 
           {!showFilters && (
             <Link
               href="/dispatch"
-              className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#E11D48] hover:underline self-start sm:self-auto"
+              className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-[#7C2D36] dark:text-[#C05A66] hover:underline self-start sm:self-end"
             >
-              <span>{lang === "en" ? "View All Dispatches" : "浏览全部专栏文章"}</span>
-              <ArrowRight className="h-4 w-4" />
+              <span>
+                {lang === "en" ? "All Dispatches" : "浏览全部专栏"}
+              </span>
+              <ArrowRight className="h-3.5 w-3.5" />
             </Link>
           )}
         </div>
 
         {/* Search & Filter Bar on /dispatch */}
         {showFilters && (
-          <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8 pb-6 border-b border-slate-200 dark:border-slate-800">
-            <div className="flex flex-wrap gap-2">
+          <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-10 pb-6 border-b border-[var(--hairline)]">
+            <div className="flex flex-wrap gap-4">
               <button
                 type="button"
                 onClick={() => setSelectedCategory("All")}
-                className={`rounded-full px-3.5 py-1.5 text-xs font-semibold transition-colors cursor-pointer ${
+                className={`pb-1.5 text-xs font-medium border-b-2 transition-colors cursor-pointer ${
                   selectedCategory === "All"
-                    ? "bg-[#E11D48] text-white"
-                    : "border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300"
+                    ? "border-[#7C2D36] dark:border-[#C05A66] text-[#161615] dark:text-[#EFECE6]"
+                    : "border-transparent text-[#6B6862] dark:text-[#9B968E]"
                 }`}
               >
                 {lang === "en" ? "All Topics" : "全部主题"}
@@ -100,10 +105,10 @@ export function DispatchList({ posts, showFilters = false }: DispatchListProps) 
                   key={enCat}
                   type="button"
                   onClick={() => setSelectedCategory(enCat)}
-                  className={`rounded-full px-3.5 py-1.5 text-xs font-semibold transition-colors cursor-pointer ${
+                  className={`pb-1.5 text-xs font-medium border-b-2 transition-colors cursor-pointer ${
                     selectedCategory === enCat
-                      ? "bg-[#E11D48] text-white"
-                      : "border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300"
+                      ? "border-[#7C2D36] dark:border-[#C05A66] text-[#161615] dark:text-[#EFECE6]"
+                      : "border-transparent text-[#6B6862] dark:text-[#9B968E]"
                   }`}
                 >
                   {lang === "zh" ? zhCat : enCat}
@@ -112,7 +117,7 @@ export function DispatchList({ posts, showFilters = false }: DispatchListProps) 
             </div>
 
             <div className="relative w-full md:w-72">
-              <Search className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400" />
+              <Search className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 h-3.5 w-3.5 text-[#6B6862]" />
               <input
                 type="search"
                 value={query}
@@ -120,57 +125,53 @@ export function DispatchList({ posts, showFilters = false }: DispatchListProps) 
                 placeholder={
                   lang === "en" ? "Search dispatches..." : "搜索文章关键词..."
                 }
-                className="w-full rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 pl-9 pr-3 py-2 text-sm text-slate-900 dark:text-slate-100 placeholder:text-slate-400 focus:border-[#E11D48] focus:outline-none"
+                className="w-full rounded-full border border-[var(--hairline)] bg-transparent pl-9 pr-4 py-1.5 text-xs text-[#161615] dark:text-[#EFECE6] placeholder:text-[#6B6862] focus:border-[#7C2D36] focus:outline-none"
               />
             </div>
           </div>
         )}
 
-        {/* Cards */}
+        {/* Editorial Article Grid */}
         {filteredPosts.length === 0 ? (
-          <div className="glass-panel rounded-2xl border border-slate-200 dark:border-slate-800 p-10 text-center text-sm text-slate-500 dark:text-slate-400">
+          <div className="border-y border-[var(--hairline)] py-14 text-center text-sm text-[#6B6862] dark:text-[#9B968E]">
             {lang === "en"
               ? "No dispatches matched your filter."
               : "未找到匹配筛选条件的文章。"}
           </div>
         ) : (
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {filteredPosts.map((post) => (
+          <div className="grid grid-cols-1 md:grid-cols-2 border-b border-[var(--hairline)] divide-y md:divide-y-0 md:divide-x divide-[var(--hairline)]">
+            {filteredPosts.map((post, idx) => (
               <Link
                 key={post.slug}
                 href={`/dispatch/${post.slug}`}
-                className="group glass-panel flex flex-col justify-between rounded-2xl border border-slate-200 dark:border-slate-800 p-6 hover:border-[#E11D48]/60 transition-all"
+                className={`group flex flex-col justify-between py-8 ${
+                  idx % 2 === 0 ? "md:pr-10" : "md:pl-10"
+                }`}
               >
                 <div>
-                  <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-                    <span className="inline-flex items-center gap-1.5 rounded-md border border-rose-500/25 bg-rose-500/10 px-2.5 py-0.5 text-xs font-semibold text-[#E11D48] dark:text-rose-400">
-                      <BookOpen className="h-3 w-3" />
+                  <div className="flex flex-wrap items-center justify-between gap-2 mb-4 font-mono text-[11px] text-[#6B6862] dark:text-[#9B968E]">
+                    <span className="uppercase tracking-wider text-[#7C2D36] dark:text-[#C05A66]">
                       {lang === "zh" ? post.category_zh : post.category}
                     </span>
-                    <div className="flex items-center gap-3 font-mono text-xs text-slate-500 dark:text-slate-400">
-                      <span className="inline-flex items-center gap-1">
-                        <Calendar className="h-3 w-3" />
-                        {post.date}
-                      </span>
-                      <span className="inline-flex items-center gap-1">
-                        <Clock className="h-3 w-3" />
-                        {post.readingTime}
-                      </span>
-                    </div>
+                    <span>
+                      {post.date} · {post.readingTime}
+                    </span>
                   </div>
 
-                  <h3 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white group-hover:text-[#E11D48] dark:group-hover:text-rose-400 transition-colors leading-snug mb-2.5">
+                  <h3 className="font-editorial text-2xl sm:text-3xl text-[#161615] dark:text-[#EFECE6] group-hover:text-[#7C2D36] dark:group-hover:text-[#C05A66] transition-colors leading-snug mb-3">
                     {lang === "zh" ? post.title_zh : post.title_en}
                   </h3>
 
-                  <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-400 mb-5">
+                  <p className="text-sm leading-relaxed text-[#6B6862] dark:text-[#9B968E] mb-6">
                     {lang === "zh" ? post.summary_zh : post.summary_en}
                   </p>
                 </div>
 
-                <div className="flex items-center gap-1.5 text-xs font-semibold text-slate-800 dark:text-slate-200 group-hover:text-[#E11D48] transition-colors">
+                <div className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-[#161615] dark:text-[#EFECE6] group-hover:text-[#7C2D36] dark:group-hover:text-[#C05A66] transition-colors">
                   <span>
-                    {lang === "en" ? "Read Bilingual Brief" : "阅读全文（支持中英切换）"}
+                    {lang === "en"
+                      ? "Read Bilingual Brief"
+                      : "阅读双语深度简报"}
                   </span>
                   <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
                 </div>

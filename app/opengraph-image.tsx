@@ -19,11 +19,11 @@ export default function OpenGraphImage() {
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          backgroundColor: "#0B0F19",
-          color: "#F8FAFC",
-          padding: "64px 72px",
-          fontFamily: "sans-serif",
-          border: "1px solid #1E293B",
+          backgroundColor: "#F5F3EE",
+          color: "#161615",
+          padding: "64px 76px",
+          fontFamily: "serif",
+          border: "1px solid rgba(22, 22, 21, 0.14)",
         }}
       >
         {/* Top Row */}
@@ -32,65 +32,63 @@ export default function OpenGraphImage() {
             display: "flex",
             justifyContent: "space-between",
             alignItems: "center",
+            borderBottom: "1px solid rgba(22, 22, 21, 0.14)",
+            paddingBottom: "24px",
           }}
         >
           <div
             style={{
               display: "flex",
-              alignItems: "center",
-              gap: "12px",
-              fontSize: "20px",
-              fontWeight: 700,
-              color: "#E11D48",
-              letterSpacing: "0.14em",
+              fontFamily: "monospace",
+              fontSize: "18px",
+              color: "#7C2D36",
+              letterSpacing: "0.22em",
             }}
           >
-            BYEDDYLIU.COM · EXECUTIVE BRIEF
+            BYEDDYLIU.COM · HONG KONG · GLOBAL
           </div>
           <div
             style={{
               display: "flex",
-              alignItems: "center",
-              padding: "10px 20px",
-              borderRadius: "9999px",
-              border: "1px solid rgba(16, 185, 129, 0.4)",
-              backgroundColor: "rgba(16, 185, 129, 0.12)",
-              color: "#34D399",
-              fontSize: "18px",
-              fontWeight: 600,
+              fontFamily: "monospace",
+              fontSize: "16px",
+              color: "#6B6862",
             }}
           >
             HK TTPS Visa Approved · Available in 1 Week
           </div>
         </div>
 
-        {/* Center Identity */}
+        {/* Center Editorial Display */}
         <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
           <div
             style={{
-              fontSize: "62px",
-              fontWeight: 800,
+              fontSize: "84px",
+              fontWeight: 400,
               letterSpacing: "-0.02em",
-              lineHeight: 1.08,
+              lineHeight: 1.0,
+              color: "#161615",
             }}
           >
-            By Eddy Liu · Haoyi Liu
+            By Eddy Liu
           </div>
           <div
             style={{
+              fontFamily: "sans-serif",
               fontSize: "28px",
-              color: "#CBD5E1",
+              color: "#161615",
               lineHeight: 1.35,
-              maxWidth: "980px",
+              maxWidth: "960px",
             }}
           >
-            Cross-Border Growth Strategy, Market & Spatial Intelligence
+            Haoyi (Eddy) Liu — Cross-Border Growth Strategy, Market & Spatial
+            Intelligence
           </div>
           <div
             style={{
-              fontSize: "22px",
-              color: "#F59E0B",
-              fontWeight: 600,
+              fontFamily: "monospace",
+              fontSize: "18px",
+              color: "#7C2D36",
             }}
           >
             Brown University MPA · UC Davis BA (IR) · Ucircle Co-Founder &
@@ -98,44 +96,60 @@ export default function OpenGraphImage() {
           </div>
         </div>
 
-        {/* Bottom Telemetry Strip */}
+        {/* Bottom Hairline Telemetry Strip */}
         <div
           style={{
             display: "flex",
-            gap: "28px",
-            borderTop: "1px solid #1E293B",
-            paddingTop: "28px",
+            gap: "44px",
+            borderTop: "1px solid rgba(22, 22, 21, 0.14)",
+            paddingTop: "26px",
           }}
         >
           <div style={{ display: "flex", flexDirection: "column" }}>
-            <span style={{ fontSize: "34px", fontWeight: 800, color: "#FFFFFF" }}>
-              15,000+
-            </span>
-            <span style={{ fontSize: "16px", color: "#94A3B8" }}>
+            <span style={{ fontSize: "36px", color: "#161615" }}>15,000+</span>
+            <span
+              style={{
+                fontFamily: "sans-serif",
+                fontSize: "14px",
+                color: "#6B6862",
+              }}
+            >
               Verified Cross-Border Users
             </span>
           </div>
           <div style={{ display: "flex", flexDirection: "column" }}>
-            <span style={{ fontSize: "34px", fontWeight: 800, color: "#10B981" }}>
-              97.41%
-            </span>
-            <span style={{ fontSize: "16px", color: "#94A3B8" }}>
+            <span style={{ fontSize: "36px", color: "#7C2D36" }}>97.41%</span>
+            <span
+              style={{
+                fontFamily: "sans-serif",
+                fontSize: "14px",
+                color: "#6B6862",
+              }}
+            >
               Organic Traffic Share
             </span>
           </div>
           <div style={{ display: "flex", flexDirection: "column" }}>
-            <span style={{ fontSize: "34px", fontWeight: 800, color: "#F59E0B" }}>
-              +31%
-            </span>
-            <span style={{ fontSize: "16px", color: "#94A3B8" }}>
+            <span style={{ fontSize: "36px", color: "#161615" }}>+31%</span>
+            <span
+              style={{
+                fontFamily: "sans-serif",
+                fontSize: "14px",
+                color: "#6B6862",
+              }}
+            >
               Brand Engagement Lift
             </span>
           </div>
           <div style={{ display: "flex", flexDirection: "column" }}>
-            <span style={{ fontSize: "34px", fontWeight: 800, color: "#E11D48" }}>
-              100+
-            </span>
-            <span style={{ fontSize: "16px", color: "#94A3B8" }}>
+            <span style={{ fontSize: "36px", color: "#161615" }}>100+</span>
+            <span
+              style={{
+                fontFamily: "sans-serif",
+                fontSize: "14px",
+                color: "#6B6862",
+              }}
+            >
               B2B Commercial Merchants
             </span>
           </div>

@@ -5,6 +5,7 @@ export type BilingualText = {
 
 export interface NavItem {
   id: string;
+  index: string;
   href: string;
   label: BilingualText;
 }
@@ -26,6 +27,7 @@ export interface AdvisoryTrack {
 export interface SiteConfig {
   siteUrl: string;
   domain: string;
+  heroImageUrl: string;
   person: {
     name: BilingualText;
     brandDisplay: string;
@@ -35,6 +37,7 @@ export interface SiteConfig {
       en: string[];
       zh: string[];
     };
+    heroTagline: BilingualText;
     heroHeadline: BilingualText;
     heroSubheadline: BilingualText;
     statusPill: BilingualText;
@@ -87,6 +90,8 @@ export interface SiteConfig {
   };
 }
 
+export const HERO_IMAGE_URL =
+  "https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=2400&q=85";
 export const ARCGIS_EMBED_URL = "";
 export const WEB3FORMS_ACCESS_KEY = "YOUR_WEB3FORMS_ACCESS_KEY";
 export const WEB3FORMS_ENDPOINT = "https://api.web3forms.com/submit";
@@ -94,12 +99,13 @@ export const WEB3FORMS_ENDPOINT = "https://api.web3forms.com/submit";
 export const siteConfig: SiteConfig = {
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://byeddyliu.com",
   domain: "byeddyliu.com",
+  heroImageUrl: HERO_IMAGE_URL,
   person: {
     name: {
       en: "Haoyi (Eddy) Liu",
-      zh: "刘昊熠",
+      zh: "刘浩一",
     },
-    brandDisplay: "Haoyi (Eddy) Liu · 刘昊熠",
+    brandDisplay: "Haoyi (Eddy) Liu · 刘浩一",
     monogram: "EL",
     positioning: {
       en: "Bilingual Cross-Border Growth Strategist & Market/Policy Intelligence Consultant | Brown University MPA | UC Davis BA (IR) | Ucircle Co-Founder & Equity Partner",
@@ -116,6 +122,10 @@ export const siteConfig: SiteConfig = {
         "UC Davis 国际关系学士",
         "Ucircle 联合创始人 & 权益合伙人",
       ],
+    },
+    heroTagline: {
+      en: "Haoyi (Eddy) Liu · 刘浩一 — Cross-Border Growth Strategy, Market & Spatial Intelligence.",
+      zh: "刘浩一 · Haoyi (Eddy) Liu — 跨境增长策略、市场情报与空间数据叙事。",
     },
     heroHeadline: {
       en: "Bridging Cross-Border Growth Funnels, Policy Intelligence & Geospatial Storytelling.",
@@ -166,26 +176,31 @@ export const siteConfig: SiteConfig = {
   nav: [
     {
       id: "dashboard",
+      index: "01",
       href: "/#dashboard",
-      label: { en: "Command Center", zh: "核心看板" },
+      label: { en: "Profile", zh: "履历与实证" },
     },
     {
       id: "playbooks",
+      index: "02",
       href: "/#playbooks",
-      label: { en: "Growth Lab", zh: "增长实验室" },
+      label: { en: "Playbooks", zh: "增长操盘" },
     },
     {
       id: "spatial",
+      index: "03",
       href: "/#spatial",
-      label: { en: "Spatial & Policy", zh: "空间与情报" },
+      label: { en: "Spatial", zh: "空间与情报" },
     },
     {
       id: "dispatch",
+      index: "04",
       href: "/dispatch",
-      label: { en: "Dispatch", zh: "深度洞察" },
+      label: { en: "Dispatch", zh: "深度专栏" },
     },
     {
       id: "advisory",
+      index: "05",
       href: "/#advisory",
       label: { en: "Advisory", zh: "合作矩阵" },
     },
@@ -264,13 +279,13 @@ export const siteConfig: SiteConfig = {
     ogTitle:
       "By Eddy Liu | Cross-Border Growth Strategy, Market & Spatial Intelligence",
     description:
-      "Haoyi (Eddy) Liu (刘昊熠) — Bilingual Cross-Border Growth Strategist & Market/Policy Intelligence Consultant. Brown University MPA, UC Davis BA (IR), Ucircle Co-Founder & Equity Partner. HK TTPS Visa Approved.",
+      "Haoyi (Eddy) Liu (刘浩一) — Bilingual Cross-Border Growth Strategist & Market/Policy Intelligence Consultant. Brown University MPA, UC Davis BA (IR), Ucircle Co-Founder & Equity Partner. HK TTPS Visa Approved.",
     keywords: [
       "By Eddy Liu",
       "byeddyliu.com",
       "Haoyi Liu",
       "Eddy Liu",
-      "刘昊熠",
+      "刘浩一",
       "Cross-Border Growth Strategist",
       "Policy Intelligence",
       "Spatial Intelligence",

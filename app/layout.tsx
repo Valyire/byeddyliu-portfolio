@@ -1,9 +1,44 @@
 import type { Metadata } from "next";
+import {
+  Instrument_Serif,
+  Noto_Serif_SC,
+  Plus_Jakarta_Sans,
+  JetBrains_Mono,
+} from "next/font/google";
 import "./globals.css";
 import { siteConfig } from "@/config/site";
 import { LanguageProvider } from "@/components/LanguageProvider";
 import { Navbar } from "@/components/Navbar";
 import { ContactModal } from "@/components/ContactModal";
+
+const instrumentSerif = Instrument_Serif({
+  weight: "400",
+  style: ["normal", "italic"],
+  subsets: ["latin"],
+  variable: "--font-display",
+  display: "swap",
+});
+
+const notoSerifSc = Noto_Serif_SC({
+  weight: ["400", "500", "600", "700"],
+  preload: false,
+  variable: "--font-serif-sc",
+  display: "swap",
+});
+
+const plusJakartaSans = Plus_Jakarta_Sans({
+  weight: ["400", "500", "600", "700"],
+  subsets: ["latin"],
+  variable: "--font-sans-body",
+  display: "swap",
+});
+
+const jetBrainsMono = JetBrains_Mono({
+  weight: ["400", "500"],
+  subsets: ["latin"],
+  variable: "--font-mono-code",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.siteUrl),
@@ -13,7 +48,9 @@ export const metadata: Metadata = {
   },
   description: siteConfig.seo.description,
   keywords: siteConfig.seo.keywords,
-  authors: [{ name: siteConfig.person.brandDisplay, url: siteConfig.contacts.linkedin }],
+  authors: [
+    { name: siteConfig.person.brandDisplay, url: siteConfig.contacts.linkedin },
+  ],
   openGraph: {
     type: "website",
     locale: "en_US",
@@ -37,14 +74,14 @@ export const metadata: Metadata = {
 const themeInitScript = `
 (function() {
   try {
-    var t = localStorage.getItem('portfolio_theme');
-    if (t !== 'light') {
+    var t = localStorage.getItem('byeddyliu_theme');
+    if (t === 'dark') {
       document.documentElement.classList.add('dark');
     } else {
       document.documentElement.classList.remove('dark');
     }
   } catch (e) {
-    document.documentElement.classList.add('dark');
+    document.documentElement.classList.remove('dark');
   }
 })();
 `;
@@ -55,11 +92,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark" suppressHydrationWarning>
+    <html
+      lang="en"
+      className={`${instrumentSerif.variable} ${notoSerifSc.variable} ${plusJakartaSans.variable} ${jetBrainsMono.variable}`}
+      suppressHydrationWarning
+    >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
       </head>
-      <body className="min-h-screen bg-[#F8FAFC] text-slate-900 dark:bg-[#0B0F19] dark:text-slate-100 antialiased selection:bg-[#E11D48]/25 selection:text-[#E11D48]">
+      <body className="min-h-screen bg-[#F5F3EE] text-[#161615] dark:bg-[#111110] dark:text-[#EFECE6] antialiased selection:bg-[#7C2D36]/15 selection:text-[#7C2D36] dark:selection:bg-[#C05A66]/25 dark:selection:text-[#EFECE6]">
         <LanguageProvider>
           <Navbar />
           <main>{children}</main>

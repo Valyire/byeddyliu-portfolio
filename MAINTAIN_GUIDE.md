@@ -70,7 +70,8 @@ Write English Markdown/MDX body here. Supports tables, `inline code`, and > call
    - 打开 `config/site.ts`，将 `WEB3FORMS_ACCESS_KEY` 的占位符 `"YOUR_WEB3FORMS_ACCESS_KEY"` 替换为你的真实 Key。
 2. **PDF 简历下载**：将最新中英文简历 PDF 放入 `public/docs/` 目录，确保文件名与 `config/site.ts` 中的 `downloads.cvEnUrl` 和 `downloads.cvZhUrl` 一致；或直接替换为外链。
 3. **Esri ArcGIS StoryMap 实时嵌入**：在 `config/site.ts` 顶部将 `ARCGIS_EMBED_URL` 替换为公开的 StoryMap 嵌入链接（例如 `"https://storymaps.arcgis.com/stories/xxxxxxxx"`）。当该值为空字符串 `""` 时，页面会自动展示优雅的三部曲交互预览卡片。
-4. **反爬虫电话保护**：电话号码在 `config/site.ts` 中以分段数组形式存储（`parts`），SSR 静态 HTML 中不会暴露完整明文号码，仅在访客点击“Reveal / 点击查看”后才在前端动态拼接。
+4. **全屏封面背景图替换**：在 `config/site.ts` 顶部修改 `HERO_IMAGE_URL`（支持高清建筑/海岸摄影外链或 `/images/...` 本地路径）即可一键更换首页 `100vh` 视觉背景图。
+5. **反爬虫电话保护**：电话号码在 `config/site.ts` 中以分段数组形式存储（`parts`），SSR 静态 HTML 中不会暴露完整明文号码，仅在访客点击“Reveal / 查看”后才在前端动态拼接。
 
 ---
 

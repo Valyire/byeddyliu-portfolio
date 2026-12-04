@@ -24,7 +24,7 @@ const LanguageContext = createContext<LanguageContextValue | undefined>(
 
 export function LanguageProvider({ children }: { children: React.ReactNode }) {
   const [lang, setLangState] = useState<Lang>("en");
-  const [theme, setThemeState] = useState<Theme>("dark");
+  const [theme, setThemeState] = useState<Theme>("light");
   const [contactOpen, setContactOpen] = useState(false);
   const [contactTrack, setContactTrack] = useState<TrackChoice>("track-a");
 
@@ -34,13 +34,13 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
       if (savedLang === "en" || savedLang === "zh") {
         setLangState(savedLang);
       }
-      const savedTheme = window.localStorage.getItem("portfolio_theme");
+      const savedTheme = window.localStorage.getItem("byeddyliu_theme");
       const activeTheme: Theme =
-        savedTheme === "light" || savedTheme === "dark" ? savedTheme : "dark";
+        savedTheme === "dark" || savedTheme === "light" ? savedTheme : "light";
       setThemeState(activeTheme);
       document.documentElement.classList.toggle("dark", activeTheme === "dark");
     } catch {
-      document.documentElement.classList.add("dark");
+      document.documentElement.classList.remove("dark");
     }
   }, []);
 
@@ -62,7 +62,7 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
     setThemeState(nextTheme);
     document.documentElement.classList.toggle("dark", nextTheme === "dark");
     try {
-      window.localStorage.setItem("portfolio_theme", nextTheme);
+      window.localStorage.setItem("byeddyliu_theme", nextTheme);
     } catch {
       // Ignore storage errors in restricted webviews
     }

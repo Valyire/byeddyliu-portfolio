@@ -3,31 +3,31 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC",
-    "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
-  --font-serif: "Georgia", "Iowan Old Style", "Songti SC", "Noto Serif SC",
-    serif;
-  --font-mono: "JetBrains Mono", "SFMono-Regular", ui-monospace, Consolas,
-    Menlo, monospace;
+  --font-display: var(--font-display), var(--font-serif-sc), Georgia, "Songti SC", serif;
+  --font-serif: var(--font-display), var(--font-serif-sc), Georgia, "Songti SC", serif;
+  --font-sans: var(--font-sans-body), -apple-system, BlinkMacSystemFont, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+  --font-mono: var(--font-mono-code), ui-monospace, Consolas, Menlo, monospace;
 }
 
 :root {
-  --bg-primary: #f8fafc;
-  --bg-card: rgba(255, 255, 255, 0.92);
-  --border-subtle: #e2e8f0;
-  --text-primary: #0f172a;
-  --text-secondary: #475569;
-  --accent-crimson: #e11d48;
-  --accent-gold: #f59e0b;
-  --accent-emerald: #10b981;
+  --canvas: #f5f3ee;
+  --surface: #ece8e0;
+  --elevated: #faf9f6;
+  --ink: #161615;
+  --ink-muted: #6b6862;
+  --accent: #7c2d36;
+  --hairline: rgba(22, 22, 21, 0.12);
 }
 
 html.dark {
-  --bg-primary: #0b0f19;
-  --bg-card: rgba(17, 24, 39, 0.8);
-  --border-subtle: #1e293b;
-  --text-primary: #f8fafc;
-  --text-secondary: #94a3b8;
+  --canvas: #111110;
+  --surface: #1a1917;
+  --elevated: #201f1d;
+  --ink: #efece6;
+  --ink-muted: #9b968e;
+  --accent: #c05a66;
+  --hairline: rgba(239, 236, 230, 0.12);
 }
 
 html,
@@ -37,32 +37,43 @@ body {
 }
 
 body {
-  background-color: var(--bg-primary);
-  color: var(--text-primary);
+  background-color: var(--canvas);
+  color: var(--ink);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Subtle FT / Terminal grid backdrop */
-.bg-executive-grid {
-  background-image:
-    linear-gradient(to right, rgba(148, 163, 184, 0.08) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
-  background-size: 36px 36px;
+.font-editorial {
+  font-family: var(--font-display);
 }
 
-html.dark .bg-executive-grid {
-  background-image:
-    linear-gradient(to right, rgba(148, 163, 184, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(148, 163, 184, 0.05) 1px, transparent 1px);
+/* Continuous gentle Ken Burns motion for the 100vh gallery hero */
+@keyframes kenBurns {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.09) translate3d(-1.2%, -1%, 0);
+  }
 }
 
-/* Glassmorphic panel utility */
-.glass-panel {
-  background-color: var(--bg-card);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+/* Subtle topographic drift */
+@keyframes contourDrift {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-18px, -10px, 0);
+  }
+}
+
+.animate-ken-burns {
+  animation: kenBurns 26s ease-in-out infinite alternate;
+}
+
+.animate-contour-drift {
+  animation: contourDrift 30s ease-in-out infinite alternate;
 }
 
 /* Hide scrollbars gracefully on horizontal timeline strips */

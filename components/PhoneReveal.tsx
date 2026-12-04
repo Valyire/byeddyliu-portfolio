@@ -21,7 +21,9 @@ export function PhoneReveal({ label, parts, compact = false }: PhoneRevealProps)
   const [revealed, setRevealed] = useState(false);
   const [copied, setCopied] = useState(false);
 
-  const assembled = revealed ? parts.join(" ") : `${parts[0]} ••• •••• ${parts[3].slice(-2)}`;
+  const assembled = revealed
+    ? parts.join(" ")
+    : `${parts[0]} ••• •••• ${parts[3].slice(-2)}`;
 
   const handleCopy = async (e: React.MouseEvent) => {
     e.stopPropagation();
@@ -40,17 +42,17 @@ export function PhoneReveal({ label, parts, compact = false }: PhoneRevealProps)
       <button
         type="button"
         onClick={() => setRevealed(true)}
-        className={`inline-flex items-center gap-2 rounded-lg border border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/70 hover:border-amber-500/50 transition-colors cursor-pointer ${
-          compact ? "px-2.5 py-1.5 text-xs" : "px-3 py-2 text-xs sm:text-sm"
+        className={`inline-flex items-center gap-2 rounded-full border border-[var(--hairline)] bg-transparent hover:border-[#7C2D36] dark:hover:border-[#C05A66] transition-colors cursor-pointer ${
+          compact ? "px-3 py-1 text-xs" : "px-3.5 py-1.5 text-xs"
         }`}
       >
-        <Phone className="h-3.5 w-3.5 text-amber-500 shrink-0" />
-        <span className="text-slate-600 dark:text-slate-300 font-medium">
+        <Phone className="h-3 w-3 text-[#7C2D36] dark:text-[#C05A66] shrink-0" />
+        <span className="text-[#6B6862] dark:text-[#9B968E] font-medium">
           {label[lang]}
         </span>
-        <span className="inline-flex items-center gap-1 rounded bg-slate-100 dark:bg-slate-800 px-1.5 py-0.5 font-mono text-[11px] text-slate-500 dark:text-slate-400">
-          <Eye className="h-3 w-3" />
-          {lang === "en" ? "Reveal" : "点击查看"}
+        <span className="inline-flex items-center gap-1 font-mono text-[10px] uppercase tracking-wider text-[#161615] dark:text-[#EFECE6]">
+          <Eye className="h-3 w-3 opacity-60" />
+          {lang === "en" ? "Reveal" : "查看"}
         </span>
       </button>
     );
@@ -58,14 +60,14 @@ export function PhoneReveal({ label, parts, compact = false }: PhoneRevealProps)
 
   return (
     <div
-      className={`inline-flex items-center gap-2 rounded-lg border border-emerald-500/40 bg-emerald-500/5 ${
-        compact ? "px-2.5 py-1.5 text-xs" : "px-3 py-2 text-xs sm:text-sm"
+      className={`inline-flex items-center gap-2 rounded-full border border-[#7C2D36]/40 dark:border-[#C05A66]/40 bg-[#ECE8E0]/50 dark:bg-[#1A1917] ${
+        compact ? "px-3 py-1 text-xs" : "px-3.5 py-1.5 text-xs"
       }`}
     >
-      <Phone className="h-3.5 w-3.5 text-emerald-500 shrink-0" />
+      <Phone className="h-3 w-3 text-[#7C2D36] dark:text-[#C05A66] shrink-0" />
       <a
         href={`tel:${parts.join("")}`}
-        className="font-mono font-semibold text-slate-900 dark:text-slate-100 hover:underline"
+        className="font-mono font-medium text-[#161615] dark:text-[#EFECE6] hover:underline"
       >
         {assembled}
       </a>
@@ -73,12 +75,12 @@ export function PhoneReveal({ label, parts, compact = false }: PhoneRevealProps)
         type="button"
         onClick={handleCopy}
         aria-label={lang === "en" ? "Copy phone number" : "复制号码"}
-        className="inline-flex items-center justify-center rounded p-1 text-slate-500 hover:text-slate-900 dark:hover:text-white cursor-pointer"
+        className="inline-flex items-center justify-center p-0.5 text-[#6B6862] hover:text-[#161615] dark:hover:text-[#EFECE6] cursor-pointer"
       >
         {copied ? (
-          <Check className="h-3.5 w-3.5 text-emerald-500" />
+          <Check className="h-3 w-3 text-[#7C2D36] dark:text-[#C05A66]" />
         ) : (
-          <Copy className="h-3.5 w-3.5" />
+          <Copy className="h-3 w-3" />
         )}
       </button>
     </div>
