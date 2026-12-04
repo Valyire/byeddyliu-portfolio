@@ -73,8 +73,7 @@ export interface SiteConfig {
   };
 }
 
-export const HERO_IMAGE_URL =
-  "https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=2400&q=85";
+export const HERO_IMAGE_URL = "/images/editorial/hero-pacific-harbor.jpg";
 export const ARCGIS_EMBED_URL = "";
 export const WEB3FORMS_ACCESS_KEY = "YOUR_WEB3FORMS_ACCESS_KEY";
 export const WEB3FORMS_ENDPOINT = "https://api.web3forms.com/submit";
@@ -115,8 +114,7 @@ export const siteConfig: SiteConfig = {
         en: "Spatial conflict cartography at Brown Watson Institute alongside quantitative environmental and industrial policy archives.",
         zh: "布朗大学沃森研究所空间叙事地图，以及环境治理、供应链与宏观实证研究档案。",
       },
-      imageUrl:
-        "https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1800&q=80",
+      imageUrl: "/images/editorial/research-brown-campus.jpg",
     },
     {
       id: "ventures",
@@ -128,8 +126,7 @@ export const siteConfig: SiteConfig = {
         en: "Cross-border community systems across 7 US campuses and UCL, Bay Area ecosystem interviews, and Congo supply-chain coordination.",
         zh: "横跨美英高校的 Ucircle 跨境生态、旧金山湾区产业田野访谈及刚果医疗供应链协调。",
       },
-      imageUrl:
-        "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=80",
+      imageUrl: "/images/editorial/ventures-sf-bay.jpg",
     },
     {
       id: "lab",
@@ -141,8 +138,7 @@ export const siteConfig: SiteConfig = {
         en: "Diplosync for IR synthesis, OSINT Nexus intelligence workflows, and editorial craft across spatial and academic journals.",
         zh: "面向国际关系研究的 Diplosync、OSINT Nexus 开源情报工作流及空间出版工艺。",
       },
-      imageUrl:
-        "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1800&q=80",
+      imageUrl: "/images/editorial/lab-cartography-desk.jpg",
     },
     {
       id: "notes",
@@ -154,8 +150,7 @@ export const siteConfig: SiteConfig = {
         en: "Bilingual long-form essays from North America and APAC fieldwork alongside museum reflections and strategy marginalia.",
         zh: "来自北美与亚太田野的双语随笔、艺术展览笔记、博弈论框架与个人阅读书目。",
       },
-      imageUrl:
-        "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1800&q=80",
+      imageUrl: "/images/editorial/notes-gallery-corridor.jpg",
     },
   ],
   contacts: {

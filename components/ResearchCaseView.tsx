@@ -1,8 +1,15 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import Link from "next/link";
-import { ArrowLeft, Compass, ExternalLink, Layers } from "lucide-react";
+import {
+  ArrowLeft,
+  Compass,
+  ExternalLink,
+  Layers,
+  Maximize2,
+  X,
+} from "lucide-react";
 import { siteConfig, type BilingualText } from "@/config/site";
 import { useLanguage } from "./LanguageProvider";
 import { PageFade, ParallaxPhotoBand } from "./EditorialMotion";
@@ -54,6 +61,11 @@ export interface ResearchCaseItem {
     heading: BilingualText;
     body: BilingualText;
   }>;
+  exhibits?: Array<{
+    src: string;
+    label: BilingualText;
+    caption: BilingualText;
+  }>;
   references?: string[];
 }
 
@@ -61,6 +73,18 @@ export function ResearchCaseView({ item }: { item: ResearchCaseItem }) {
   const { lang } = useLanguage();
   const [activeChapterIdx, setActiveChapterIdx] = useState(0);
   const [showChapterNotes, setShowChapterNotes] = useState(false);
+  const [activeExhibit, setActiveExhibit] = useState<
+    NonNullable<ResearchCaseItem["exhibits"]>[number] | null
+  >(null);
+
+  useEffect(() => {
+    if (!activeExhibit) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setActiveExhibit(null);
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [activeExhibit]);
 
   const hasEmbedUrl = Boolean(siteConfig.arcgisEmbedUrl?.trim());
   const chapters = item.arcgisChapters ?? [];
@@ -303,6 +327,79 @@ export function ResearchCaseView({ item }: { item: ResearchCaseItem }) {
         </section>
       )}
 
+      {/* Archival Exhibits · Primary Deliverable Plates */}
+      {item.exhibits && item.exhibits.length > 0 && (
+        <section className="mb-16">
+          <div className="flex flex-wrap items-baseline justify-between gap-3 mb-6">
+            <div>
+              <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-[#7C2D36] dark:text-[#C05A66] mb-1.5">
+                {lang === "en"
+                  ? "ARCHIVAL EXHIBITS · PRIMARY DELIVERABLE PLATES"
+                  : "原始项目视觉档案 · 实证交付件选录"}
+              </p>
+              <h2 className="font-editorial text-2xl sm:text-3xl text-[#161615] dark:text-[#EFECE6]">
+                {lang === "en"
+                  ? "StoryMap Interface & Stylized Policy Toolkits"
+                  : "ArcGIS StoryMap 界面与专题政策工具包"}
+              </h2>
+            </div>
+            <span className="font-mono text-[11px] text-[#6B6862] dark:text-[#9B968E]">
+              {lang === "en"
+                ? "Click any plate to inspect"
+                : "点击任意图版可放大检视"}
+            </span>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {item.exhibits.map((ex, idx) => {
+              const spanFull =
+                item.exhibits &&
+                item.exhibits.length % 2 === 1 &&
+                idx === 0;
+              return (
+                <figure
+                  key={ex.src}
+                  className={`group flex flex-col border border-[var(--hairline)] bg-[#ECE8E0]/50 dark:bg-[#1A1917] ${
+                    spanFull ? "md:col-span-2" : ""
+                  }`}
+                >
+                  <button
+                    type="button"
+                    onClick={() => setActiveExhibit(ex)}
+                    aria-label={ex.label[lang]}
+                    className="relative w-full overflow-hidden bg-[#F5F3EE] dark:bg-[#111110] p-3 sm:p-5 text-left cursor-zoom-in focus:outline-none focus-visible:ring-1 focus-visible:ring-[#7C2D36]"
+                  >
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={ex.src}
+                      alt={ex.label[lang]}
+                      className="w-full h-auto max-h-[540px] object-contain mx-auto transition-transform duration-500 ease-out group-hover:scale-[1.015]"
+                    />
+                    <span className="absolute right-4 top-4 inline-flex items-center gap-1 border border-[var(--hairline)] bg-[#F5F3EE]/90 dark:bg-[#161615]/90 px-2.5 py-1 font-mono text-[10px] uppercase tracking-wider text-[#161615] dark:text-[#EFECE6] opacity-85 group-hover:opacity-100 transition-opacity">
+                      <Maximize2 className="h-3 w-3 text-[#7C2D36] dark:text-[#C05A66]" />
+                      <span>{lang === "en" ? "Zoom" : "放大"}</span>
+                    </span>
+                  </button>
+                  <figcaption className="border-t border-[var(--hairline)] p-4 sm:p-5 space-y-1.5">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#7C2D36] dark:text-[#C05A66]">
+                        FIG. 0{idx + 1}
+                      </span>
+                      <span className="font-editorial text-lg text-[#161615] dark:text-[#EFECE6]">
+                        {ex.label[lang]}
+                      </span>
+                    </div>
+                    <p className="text-xs leading-relaxed text-[#6B6862] dark:text-[#9B968E]">
+                      {ex.caption[lang]}
+                    </p>
+                  </figcaption>
+                </figure>
+              );
+            })}
+          </div>
+        </section>
+      )}
+
       {/* Editorial Percentage Distribution Bars (Fast Fashion Framing) */}
       {item.distributionBars && (
         <section className="mb-16 border-y border-[var(--hairline)] py-10">
@@ -449,6 +546,48 @@ export function ResearchCaseView({ item }: { item: ResearchCaseItem }) {
             ))}
           </ul>
         </section>
+      )}
+
+      {/* Exhibit Lightbox Modal */}
+      {activeExhibit && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label={activeExhibit.label[lang]}
+          onClick={() => setActiveExhibit(null)}
+          className="fixed inset-0 z-50 flex items-center justify-center bg-[#111110]/85 backdrop-blur-sm p-4 sm:p-8"
+        >
+          <div
+            onClick={(e) => e.stopPropagation()}
+            className="relative max-w-5xl w-full max-h-[90vh] flex flex-col border border-white/15 bg-[#F5F3EE] dark:bg-[#161615] shadow-2xl overflow-hidden"
+          >
+            <div className="flex items-center justify-between gap-4 border-b border-[var(--hairline)] px-4 sm:px-6 py-3">
+              <div className="font-editorial text-lg sm:text-xl text-[#161615] dark:text-[#EFECE6] truncate">
+                {activeExhibit.label[lang]}
+              </div>
+              <button
+                type="button"
+                onClick={() => setActiveExhibit(null)}
+                aria-label={lang === "en" ? "Close lightbox" : "关闭大图"}
+                className="inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-wider text-[#6B6862] dark:text-[#9B968E] hover:text-[#7C2D36] dark:hover:text-[#C05A66] cursor-pointer"
+              >
+                <X className="h-4 w-4" />
+                <span>{lang === "en" ? "Close" : "关闭"}</span>
+              </button>
+            </div>
+            <div className="overflow-auto p-4 sm:p-6 bg-[#ECE8E0]/40 dark:bg-[#111110] flex-1 flex items-center justify-center">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={activeExhibit.src}
+                alt={activeExhibit.label[lang]}
+                className="max-w-full max-h-[72vh] w-auto h-auto object-contain"
+              />
+            </div>
+            <div className="border-t border-[var(--hairline)] px-4 sm:px-6 py-3 text-xs leading-relaxed text-[#6B6862] dark:text-[#9B968E]">
+              {activeExhibit.caption[lang]}
+            </div>
+          </div>
+        </div>
       )}
     </PageFade>
   );

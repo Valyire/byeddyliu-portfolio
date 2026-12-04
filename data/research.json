@@ -9,7 +9,7 @@
       "en": "Tracing how fiscal commitments, industrial supply chains, and ecological regulations reshape governance across North America and Asia-Pacific.",
       "zh": "借助计量实证、空间地理信息与田野档案，追踪财政承诺、产业供应链与环境监管如何重塑跨区域公共治理。"
     },
-    "coverImage": "https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1800&q=80",
+    "coverImage": "/images/editorial/research-brown-campus.jpg",
     "agenda": {
       "eyebrow": { "en": "RESEARCH AGENDA", "zh": "长期研究议程" },
       "title": {
@@ -72,7 +72,7 @@
         "en": "MPA Policy in Action Capstone (2025) co-authored with Ella Corbett, Sophia Campbell & Michael Vogel—partnering with Dr. Stephanie Savell, Dr. Heidi Peltier, William D. Hartung, and Dr. David Blanding to translate >$8T in post-9/11 fiscal findings into a 3-part Esri ArcGIS StoryMap, 8 policy toolkits, and Capitol Hill outreach.",
         "zh": "布朗大学 MPA Policy in Action 毕业研究项目（2025）：与 Ella Corbett、Sophia Campbell、Michael Vogel 协作，携手项目主任 Dr. Stephanie Savell 及资深学者将 9/11 以来逾 8 万亿美元防务支出实证数据转化为三部曲 Esri ArcGIS StoryMap、8 份政策工具包与国会山传播方案。"
       },
-      "coverImage": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1800&q=80",
+      "coverImage": "/images/editorial/research-brown-campus.jpg",
       "period": "Jan – May 2025",
       "location": { "en": "Providence, RI · Washington, D.C.", "zh": "美国罗德岛州普罗维登斯 · 华盛顿特区" },
       "methodology": {
@@ -137,6 +137,41 @@
           "layers": ["Deficit Tradeoff Scenarios", "Discretionary Reallocation", "Cover-Page Quick Links"]
         }
       ],
+      "exhibits": [
+        {
+          "src": "/images/research/cow-storymap-cover.jpg",
+          "label": {
+            "en": "Esri ArcGIS StoryMap · Opening Chapter",
+            "zh": "Esri ArcGIS StoryMap · 封面交互章节"
+          },
+          "caption": {
+            "en": "Cover frame of the 3-part public StoryMap ('The Employment Impacts of Cut Federal Spending', April 2025) translating Brown Watson Institute fiscal datasets for policy and legislative audiences.",
+            "zh": "2025 年 4 月上线发布的三部曲交互式 ArcGIS StoryMap 封面视图，面向公共政策受众直观拆解联邦军工支出与民生就业对比模型。"
+          }
+        },
+        {
+          "src": "/images/research/cow-toolkit-displacement.png",
+          "label": {
+            "en": "Policy Toolkit · Post-9/11 War Displacement",
+            "zh": "专题政策工具包 · 后 9/11 战争流离失所"
+          },
+          "caption": {
+            "en": "Stylized 1-page briefing distilled from Watson Institute monographs documenting 38M–60M displaced people across eight post-9/11 conflict theaters, complete with spatial flow map and citations.",
+            "zh": "基于沃森研究所专著浓缩的单页政策简报，梳理 2001 年以来八大战区 3,800 万至 6,000 万流离失所人口分布及跨国迁徙路线。"
+          }
+        },
+        {
+          "src": "/images/research/cow-toolkit-aumf.png",
+          "label": {
+            "en": "Policy Toolkit · 2001 AUMF Global Footprint",
+            "zh": "专题政策工具包 · 2001 年军事授权法案全球足迹"
+          },
+          "caption": {
+            "en": "Executive policy one-pager synthesizing Dr. Stephanie Savell's research on U.S. counterterrorism operations across 22+ countries, congressional reporting gaps, and Title 10 legal authorities.",
+            "zh": "整合 Dr. Stephanie Savell 研究成果的执行摘要简报，呈现全球 22+ 国家反恐行动覆盖地图与国会监督授权边界。"
+          }
+        }
+      ],
       "policyBrief": {
         "badge": {
           "en": "CAPITOL HILL POLICY BRIEF · 1-PAGE EXECUTIVE MEMO",
@@ -183,7 +218,7 @@
         "en": "Policy memorandum addressed to the Under-Secretary-General, United Nations Department of Political and Peacebuilding Affairs (UNDPPA), balancing geopolitical security concerns with international maritime law through UN-led mediation and Confidence-Building Measures.",
         "zh": "提交予联合国政治与建设和平事务部（UNDPPA）副秘书长的专题政策备忘录，围绕航运安全与国际法准则提出“联合国区域斡旋 + 信任建立措施（CBMs）”双轨非军事方案。"
       },
-      "coverImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1800&q=80",
+      "coverImage": "/images/editorial/research-maritime-dusk.jpg",
       "period": "Nov 6, 2024",
       "location": { "en": "Providence, RI · Maritime Southeast Asia", "zh": "布朗大学 · 南海与东南亚海域" },
       "policyMemo": {
@@ -341,7 +376,7 @@
         "en": "Qualitative content analysis with Brianna Rubalcava and Molly McDaniel (under Prof. Alana Stein) coding 18 World News Database reports across four theoretical frameworks and 20 operational indicators.",
         "zh": "与 Brianna Rubalcava、Molly McDaniel 合作（指导教师 Alana Stein），基于 World News Database 筛选疫情前后各 9 篇权威英文报道，通过 4 大理论框架与 20 项编码指标展开质性内容分析。"
       },
-      "coverImage": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1800&q=80",
+      "coverImage": "/images/editorial/research-textile-archive.jpg",
       "period": "2023 (Data 2017–2023)",
       "location": { "en": "Davis, CA · CSA Annual Conference", "zh": "加州戴维斯 · 加州社会学学会年会" },
       "methodology": {
@@ -475,7 +510,7 @@
         "en": "Analyzing why China's first-generation middle class—expanding from ~3% in 2000 to ~50.8% (700M+) by 2018—embraces global consumer goods while maintaining Confucian family ethics and state-oriented political legitimacy.",
         "zh": "解析中国第一代中产阶层（2000 年约 3% 跃升至 2018 年约 50.8%、逾 7 亿人口）为何在大量消费全球商品的同时，依然保持儒家家庭伦理、高储蓄理性与本土政治认同。"
       },
-      "coverImage": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=1800&q=80",
+      "coverImage": "/images/editorial/research-shanghai-courtyard.jpg",
       "period": "June 9, 2023",
       "location": { "en": "Davis, CA · Quantitative Survey Synthesis", "zh": "加州戴维斯 · 定量调查与社会分层研究" },
       "methodology": {

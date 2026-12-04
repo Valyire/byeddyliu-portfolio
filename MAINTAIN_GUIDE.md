@@ -53,9 +53,12 @@ Write English prose here.
 
 ## 3. 配置 ArcGIS StoryMap、Hero 影像与 Web3Forms (`config/site.ts`)
 
-1. **替换首页 100vh 背景图**：修改 `config/site.ts` 顶部的 `HERO_IMAGE_URL`。
-2. **嵌入 Esri ArcGIS StoryMap**：在 `config/site.ts` 填入公开 StoryMap 嵌入链接至 `ARCGIS_EMBED_URL`，`/research/costs-of-war` 页面的全宽画框将自动切换为实时交互 `<iframe>`。
-3. **启用 Web3Forms 免费表单**：前往 [web3forms.com](https://web3forms.com/) 为 `hello@byeddyliu.com` 申请免费 Key，替换 `WEB3FORMS_ACCESS_KEY`。
+1. **替换首页 100vh 背景图**：修改 `config/site.ts` 顶部的 `HERO_IMAGE_URL`（默认指向 `/images/editorial/hero-pacific-harbor.jpg`）。
+2. **本地图片托管目录**：全站画廊摄影与真实研究图版均托管于 `public/images/`，打包后随站点部署在 Cloudflare Pages CDN，无需依赖第三方图床：
+   - `public/images/editorial/`：全站跨太平洋纪实胶片质感封面（Hero、4 大入口卡片、研究/实践/实验室专题封面及 `/about` 竖版画廊图）。
+   - `public/images/research/`：真实学术 deliverables 图版（如 `/research/costs-of-war` 页面的 Esri ArcGIS StoryMap 封面与 Watson Institute 专题政策工具包单页简报），在 `data/research.json` 的 `exhibits` 数组增删即可。
+3. **嵌入 Esri ArcGIS StoryMap**：在 `config/site.ts` 填入公开 StoryMap 嵌入链接至 `ARCGIS_EMBED_URL`，`/research/costs-of-war` 页面的全宽画框将自动切换为实时交互 `<iframe>`。
+4. **启用 Web3Forms 免费表单**：前往 [web3forms.com](https://web3forms.com/) 为 `hello@byeddyliu.com` 申请免费 Key，替换 `WEB3FORMS_ACCESS_KEY`。
 
 ---
 

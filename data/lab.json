@@ -9,7 +9,7 @@
       "en": "Independent software prototypes and editorial disciplines built to compress how researchers synthesize primary sources, geopolitical signals, and spatial narratives.",
       "zh": "面向国际关系研究、开源情报追踪与空间叙事构建的独立数字原型与编辑出版实践。"
     },
-    "coverImage": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1800&q=80"
+    "coverImage": "/images/editorial/lab-cartography-desk.jpg"
   },
   "artifacts": [
     {
@@ -24,7 +24,7 @@
         "en": "An AI academic research environment tailored for International Relations—pairing search-grounded geopolitical reasoning with structured policy writing workflows.",
         "zh": "专为国际关系与公共政策学者打造的 AI 研究平台，将实时检索增强的地缘政治推理与结构化学术写作流深度融合。"
       },
-      "coverImage": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=1800&q=80",
+      "coverImage": "/images/editorial/lab-cartography-desk.jpg",
       "stack": ["TypeScript", "Next.js", "Search-Grounded LLM", "Citation Graph"],
       "sections": [
         {
@@ -61,7 +61,7 @@
         "en": "An interactive open-source intelligence agent monitoring cross-border financial filings, security developments, and social-signal inflection points.",
         "zh": "持续监测全球金融监管、安全态势与社会舆论拐点的交互式开源情报（OSINT）信号聚合与研判系统。"
       },
-      "coverImage": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1800&q=80",
+      "coverImage": "/images/editorial/research-maritime-dusk.jpg",
       "stack": ["Python", "OSINT Feeds", "Signal Triage", "Geospatial Tagging"],
       "sections": [
         {
@@ -98,7 +98,7 @@
         "en": "Bridging cartographic clarity in Esri ArcGIS StoryMaps and Washington, D.C. think-tank CRM architecture with peer-reviewed publishing discipline at Asian Journal of Urology (2020) and UC Davis Brick Seminar Club (2022–2024).",
         "zh": "将 Esri ArcGIS StoryMaps 空间叙事、华盛顿智库外联 CRM 构建与《Asian Journal of Urology》（2020）及 UC Davis Brick Seminar Club（2022–2024）严谨出版训练融为一体。"
       },
-      "coverImage": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1800&q=80",
+      "coverImage": "/images/editorial/notes-gallery-corridor.jpg",
       "stack": ["Esri ArcGIS StoryMaps", "Adobe Premiere Pro & After Effects", "Academic Peer Review", "4-Channel Publishing"],
       "sections": [
         {

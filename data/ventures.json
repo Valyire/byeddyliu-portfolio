@@ -9,7 +9,7 @@
       "en": "Building durable trust networks, conducting primary consumer and founder fieldwork across North America, and coordinating physical medical logistics in Central Africa.",
       "zh": "横跨美英高校、旧金山湾区与非洲刚果的实地商业构建、田野调研与供应链协同实践。"
     },
-    "coverImage": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=80"
+    "coverImage": "/images/editorial/ventures-sf-bay.jpg"
   },
   "projects": [
     {
@@ -29,7 +29,7 @@
         "en": "Hangzhou · 7 US Campuses & London (UCL)",
         "zh": "杭州 · 美国 7 所高校 & 英国伦敦 (UCL)"
       },
-      "coverImage": "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=1800&q=80",
+      "coverImage": "/images/editorial/research-brown-campus.jpg",
       "highlights": [
         {
           "value": "15,000+",
@@ -84,7 +84,7 @@
         "en": "San Francisco Bay Area & North America",
         "zh": "旧金山湾区与北美多城"
       },
-      "coverImage": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1800&q=80",
+      "coverImage": "/images/editorial/ventures-sf-bay.jpg",
       "highlights": [
         {
           "value": "Primary",
@@ -139,7 +139,7 @@
         "en": "Davis, CA ↔ Brazzaville, Republic of the Congo",
         "zh": "美国戴维斯 ↔ 刚果共和国布拉柴维尔"
       },
-      "coverImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1800&q=80",
+      "coverImage": "/images/editorial/venture-maritime-port.jpg",
       "highlights": [
         {
           "value": "Brazzaville",
