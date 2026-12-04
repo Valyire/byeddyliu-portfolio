@@ -2,7 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
-import { ArrowLeft } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import researchData from "@/data/research.json";
 import { useLanguage } from "./LanguageProvider";
 import { PageFade } from "./EditorialMotion";
@@ -34,8 +34,8 @@ export function PapersArchiveView() {
         </h1>
         <p className="text-sm sm:text-base text-[#6B6862] dark:text-[#9B968E]">
           {lang === "en"
-            ? "Quantitative studies, conference manuscripts, and environmental regulatory briefs across East Asia and North America."
-            : "聚焦跨太平洋供应链 ESG、中产阶层量化研究、加州流域环境监管及海事地缘政治经济的学术与政策文本。"}
+            ? "Quantitative studies, UN policy memoranda, conference manuscripts, and California environmental governance briefs."
+            : "涵盖联合国政策备忘录、CSA 会议论文、中国中产定量专论与加州流域环境治理简报。"}
         </p>
       </header>
 
@@ -61,6 +61,19 @@ export function PapersArchiveView() {
               <p className="text-sm leading-relaxed text-[#6B6862] dark:text-[#9B968E]">
                 {paper.abstract[lang]}
               </p>
+              {paper.slug && (
+                <div className="pt-1">
+                  <Link
+                    href={`/research/${paper.slug}`}
+                    className="inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-wider text-[#7C2D36] dark:text-[#C05A66] hover:underline"
+                  >
+                    <span>
+                      {lang === "en" ? "Read Full Study" : "阅读完整研究"}
+                    </span>
+                    <ArrowRight className="h-3.5 w-3.5" />
+                  </Link>
+                </div>
+              )}
             </div>
 
             <div className="lg:col-span-3 flex flex-wrap lg:justify-end gap-2">

@@ -11,7 +11,7 @@
   "portraitImage": "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=1600&q=80",
   "narrative": {
     "en": [
-      "Born in Hangzhou and educated across California and New England, my work sits at the intersection of empirical policy research, cross-border commercial strategy, and software tooling. Whether harmonizing multi-decade conflict datasets at Brown University's Watson Institute, studying Bay-Delta watershed governance in California, or building verified campus networks across Boston and London, I care about turning messy real-world complexity into legible, durable systems.",
+      "Born in Hangzhou and educated across California and New England, my work sits at the intersection of empirical policy research, cross-border commercial strategy, and software tooling. Whether harmonizing multi-decade conflict datasets at Brown University's Watson Institute, tracking Bay-Delta watershed governance in California, or building verified campus networks across Boston and London, I care about turning messy real-world complexity into legible, durable systems.",
       "Across APAC and North America—from Hangzhou and Hong Kong to Providence, the San Francisco Bay Area, and field assignments in Brazzaville—I divide my time between spatial cartography, primary industry fieldwork, and building AI-assisted research workflows such as Diplosync and OSINT Nexus."
     ],
     "zh": [
@@ -29,36 +29,170 @@
         "en": "Master of Public Affairs (MPA)",
         "zh": "公共事务硕士 (MPA)"
       },
+      "period": "Jun 2024 – May 2025",
+      "location": { "en": "Providence, RI, USA", "zh": "美国罗德岛州普罗维登斯" },
       "institution": {
         "en": "Brown University · Watson Institute for International and Public Affairs",
         "zh": "布朗大学 · 沃森国际与公共事务研究所"
       },
       "note": {
-        "en": "Spatial policy analysis, Costs of War research, quantitative methods.",
-        "zh": "聚焦空间政策分析、战争代价项目研究与计量实证方法。"
+        "en": "Quantitative Policy Analysis, Global Governance, Strategic Communication & Costs of War Capstone.",
+        "zh": "定量政策分析、全球治理、战略传播及 Costs of War 毕业实证项目。"
       }
     },
     {
       "degree": {
-        "en": "B.A. in International Relations · Minor in History & Art Management",
-        "zh": "国际关系文学士 · 辅修历史与艺术管理"
+        "en": "B.A. in International Relations (Peace & Security) · Minor in History & Art Management",
+        "zh": "国际关系文学士（和平与安全方向）· 辅修历史与艺术管理"
       },
+      "period": "Sep 2020 – Mar 2024",
+      "location": { "en": "Davis, CA, USA", "zh": "美国加州戴维斯" },
       "institution": {
         "en": "University of California, Davis",
         "zh": "加州大学戴维斯分校 (UC Davis)"
       },
       "note": {
-        "en": "Comparative political economy, Brick Seminar editorial leadership, DHEAfrica partnership.",
-        "zh": "比较政治经济学、Brick Seminar 学术社团编务及 DHEAfrica 跨国医疗协作。"
+        "en": "GPA 3.31 / 4.0 · Brick Seminar Club Co-Founder & VP · DHEAfrica Field Coordinator.",
+        "zh": "GPA 3.31 / 4.0 · Brick Seminar 学术社团联合创始人兼副主席 · DHEAfrica 实地协调人。"
       }
     }
   ],
+  "distinctions": {
+    "en": [
+      "GRE General Test: 332 / 340 (Verbal 165 — 95th Percentile; Quantitative 167 — 75th Percentile)",
+      "Certifications: UNESCO (AI & Rule of Law) · UNODA (United Nations Office for Disarmament Affairs)",
+      "CSA 2023 Annual Conference Presenter · Environmental & Supply-Chain Frameworks in Global Fast Fashion"
+    ],
+    "zh": [
+      "GRE 成绩：332 / 340（语文 165 — 全球前 5%；数学 167 — 前 25%）",
+      "国际认证：联合国教科文组织（UNESCO · AI 与法治）· 联合国裁军事务厅（UNODA）",
+      "2023 加州社会学学会（CSA）年会报告人：全球快时尚环境与供应链治理框架研究"
+    ]
+  },
+  "experienceLenses": [
+    {
+      "id": "policy-intel",
+      "label": { "en": "01 / Policy, ESG & Market Intelligence", "zh": "01 / 政策、ESG 与市场情报" },
+      "summary": {
+        "en": "Empirical regulatory mapping, primary stakeholder interviewing, and quantitative ESG/policy analysis across North America and Greater China.",
+        "zh": "聚焦跨区域合规与监管测绘、一手创始人及利益相关方访谈，以及 R/Excel 与空间数据的 ESG 及公共政策实证。"
+      },
+      "entries": [
+        {
+          "org": { "en": "Cross-Border Strategy, Market & Policy Intelligence Practice", "zh": "跨境策略、市场与政策情报咨询实践" },
+          "role": { "en": "Principal Research & Strategy Consultant (Project-Based)", "zh": "首席研究与策略顾问（项目制）" },
+          "period": "Jun 2025 – Present",
+          "detail": {
+            "en": "Delivered North American market-entry feasibility and FDA/import regulatory mapping for consumer & packaged-food enterprises; conducted structured primary interviews across the San Francisco Bay Area AI ecosystem.",
+            "zh": "为消费品与预包装食品企业交付北美准入可行性与 FDA 监管合规测绘；深度访谈旧金山湾区 AI 创始人与运营者，拆解产品定位、单位经济与采纳瓶颈。"
+          }
+        },
+        {
+          "org": { "en": "Environment California", "zh": "Environment California（加州环境保护组织）" },
+          "role": { "en": "Policy Coordination Contributor — Regulatory & Habitat Governance", "zh": "政策协调研究员 — 环境监管与栖息地治理" },
+          "period": "Sep – Oct 2026",
+          "detail": {
+            "en": "Coordinated multi-stakeholder outreach and coalition action briefs targeting California environmental agencies on Sacramento–San Joaquin Bay-Delta protected-area and endangered Delta Smelt habitat standards.",
+            "zh": "围绕萨克拉门托-圣华金河口三角洲保护区及濒危 Delta Smelt 栖息地治理标准，协调多方环保联盟撰写面向加州监管机构的政策简报。"
+          }
+        },
+        {
+          "org": { "en": "Watson Institute, Brown University (Costs of War Project)", "zh": "布朗大学沃森研究所（战争代价项目）" },
+          "role": { "en": "Research Event Coordinator & Digital Media Principal", "zh": "研究项目协调人兼数字叙事负责人" },
+          "period": "Jan – May 2025",
+          "detail": {
+            "en": "Partnered with Dr. Stephanie Savell, Dr. Heidi Peltier & William D. Hartung to audit 1,500+ R records and 500+ Excel series into a 1-page Capitol Hill Policy Brief and 3-part Esri ArcGIS StoryMap.",
+            "zh": "与项目主任 Dr. Stephanie Savell 及资深学者协作核验 1,500+ 条 R 记录与 500+ 份 Excel 表格，输出单页国会山政策简报与三部曲 Esri ArcGIS StoryMap。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ventures-strategy",
+      "label": { "en": "02 / Ventures, Communications & Strategy", "zh": "02 / 商业构建、传播与战略执行" },
+      "summary": {
+        "en": "0-to-1 platform architecture, multi-channel bilingual storytelling, B2B institutional partnerships, and cross-border operations.",
+        "zh": "从 0 到 1 的跨境社群平台搭建、跨平台双语内容传播、本地商业体伙伴网络建设与跨国执行。"
+      },
+      "entries": [
+        {
+          "org": { "en": "Hangzhou Quan'an Technology Ltd. (Ucircle Platform)", "zh": "杭州全岸科技（Ucircle 跨境平台）" },
+          "role": { "en": "Co-Founder, Equity Partner & Strategic Growth Lead", "zh": "联合创始人、权益合伙人兼战略增长负责人" },
+          "period": "Jan 2023 – Present",
+          "detail": {
+            "en": "Built verified campus community across 7 US universities and UK G5 (UCL), scaling to 15,000+ verified users, 97.41% organic acquisition share, +31% multi-channel engagement lift, and 100+ commercial merchants across Boston and London.",
+            "zh": "在美英 8 所高校（含伦敦 UCL）搭建实名制跨境校园网络，沉淀 15,000+ 认证用户、97.41% 自然流量占比、全渠道 +31% 互动提升及波士顿与伦敦 100+ 合作商业体。"
+          }
+        },
+        {
+          "org": { "en": "International Medical Assistance Initiative (with DHEAfrica)", "zh": "国际医疗物资援助项目（联合 DHEAfrica）" },
+          "role": { "en": "Field Project & Supply-Chain Coordinator", "zh": "实地项目与供应链协调人" },
+          "period": "Dec 2022 – Sep 2023",
+          "detail": {
+            "en": "Bridged UC Davis entities (ASUCD, Student Health, AggieSurplus) and NGO DHEAfrica; conducted on-site clinic assessments in Brazzaville (Republic of the Congo) and executed international customs & freight logistics.",
+            "zh": "统筹 UC Davis 校内机构与国际 NGO DHEAfrica 协作，深入刚果共和国布拉柴维尔开展诊所实地评估并完成跨国清关与货运交付。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "academic-editorial",
+      "label": { "en": "03 / Academic, Editorial & Coordination", "zh": "03 / 学术研究、期刊编务与项目协调" },
+      "summary": {
+        "en": "Scholarly manuscript screening, symposium & CRM orchestration, multi-channel academic publishing, and archival research.",
+        "zh": "同行评审学术期刊审校、华盛顿智库研讨会统筹、学术社团多渠道出版与定量档案研究。"
+      },
+      "entries": [
+        {
+          "org": { "en": "Asian Journal of Urology (Shanghai)", "zh": "《Asian Journal of Urology》（上海）" },
+          "role": { "en": "Editorial Assistant (Part-Time)", "zh": "英文学术编辑助理" },
+          "period": "Apr – Aug 2020",
+          "detail": {
+            "en": "Screened English scholarly manuscripts, verified factual and editorial consistency, and supported audience-driven topic planning.",
+            "zh": "负责英文医学学术稿件初筛、事实与体例一致性核验及面向读者的选题策划。"
+          }
+        },
+        {
+          "org": { "en": "UC Davis Brick Seminar Club", "zh": "UC Davis Brick Seminar 学术社团" },
+          "role": { "en": "Co-Founder & Vice President", "zh": "联合创始人兼副主席" },
+          "period": "Dec 2022 – Apr 2024",
+          "detail": {
+            "en": "Organized faculty policy speaker series and managed 4-channel academic digital publishing across Instagram, X/Twitter, WeChat, and Web.",
+            "zh": "策划教授公共政策系列讲座，并主导 Instagram、X/Twitter、微信公众号与网页端四渠道学术传播矩阵。"
+          }
+        },
+        {
+          "org": { "en": "Brown University · Washington, D.C. Think-Tank & Media CRM", "zh": "布朗大学 · 华盛顿智库与媒体外联数据库" },
+          "role": { "en": "Research Event Coordinator", "zh": "学术活动与外联统筹" },
+          "period": "Jan – May 2025",
+          "detail": {
+            "en": "Constructed a Washington, D.C. think-tank, legislative aide, and policy-media CRM while managing speaker vetting and 90-minute symposium run-of-show design.",
+            "zh": "构建面向华盛顿智库、立法幕僚与政策媒体的外联 CRM 系统，负责嘉宾背景核验与 90 分钟高规格学术对话流程设计。"
+          }
+        }
+      ]
+    }
+  ],
   "stack": {
-    "en": ["R / RStudio", "Python", "Esri ArcGIS & StoryMaps", "Excel Quantitative Modeling", "Next.js & MDX"],
-    "zh": ["R / RStudio 计量分析", "Python", "Esri ArcGIS & StoryMaps", "Excel 定量建模", "Next.js & MDX"]
+    "en": [
+      "R / RStudio",
+      "Python (Basics)",
+      "Esri ArcGIS StoryMaps",
+      "Advanced Excel (Pivot Tables, VLOOKUP)",
+      "Adobe Premiere Pro & After Effects",
+      "Next.js & MDX"
+    ],
+    "zh": [
+      "R / RStudio 计量分析",
+      "Python 基础开发",
+      "Esri ArcGIS StoryMaps",
+      "高级 Excel（数据透视与建模）",
+      "Adobe Premiere Pro & After Effects",
+      "Next.js & MDX"
+    ]
   },
   "languages": {
-    "en": ["Mandarin (Native)", "English (Bilingual / Academic)", "Cantonese (Conversational)", "Spanish (Conversational)"],
-    "zh": ["中文普通话（母语）", "英文（双语 / 学术工作流）", "粤语（日常交流）", "西班牙语（日常交流）"]
+    "en": ["Mandarin (Native)", "English (Publication-Grade)", "Cantonese (Conversational)", "Spanish (Conversational)"],
+    "zh": ["中文普通话（母语）", "英文（出版级学术与商务）", "粤语（日常交流）", "西班牙语（日常交流）"]
   }
 }

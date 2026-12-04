@@ -95,30 +95,30 @@
         "zh": "Esri ArcGIS 空间叙事与学术期刊编辑实践"
       },
       "tagline": {
-        "en": "Bridging cartographic clarity in Esri ArcGIS with peer-reviewed academic publishing discipline at the Asian Journal of Urology and UC Davis Brick Seminar Club.",
-        "zh": "将 Esri ArcGIS 的空间制图逻辑与《Asian Journal of Urology》学术期刊及 UC Davis Brick Seminar Club 的严谨编务传统融为一体。"
+        "en": "Bridging cartographic clarity in Esri ArcGIS StoryMaps and Washington, D.C. think-tank CRM architecture with peer-reviewed publishing discipline at Asian Journal of Urology (2020) and UC Davis Brick Seminar Club (2022–2024).",
+        "zh": "将 Esri ArcGIS StoryMaps 空间叙事、华盛顿智库外联 CRM 构建与《Asian Journal of Urology》（2020）及 UC Davis Brick Seminar Club（2022–2024）严谨出版训练融为一体。"
       },
       "coverImage": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1800&q=80",
-      "stack": ["Esri ArcGIS", "StoryMaps", "Academic Peer Review", "Editorial Design"],
+      "stack": ["Esri ArcGIS StoryMaps", "Adobe Premiere Pro & After Effects", "Academic Peer Review", "4-Channel Publishing"],
       "sections": [
         {
           "heading": {
-            "en": "Cartographic Discipline in Policy Communication",
-            "zh": "政策传播中的空间制图克制"
+            "en": "Cartographic & Visual Discipline in Policy Communication",
+            "zh": "政策传播中的空间制图与视听克制"
           },
           "body": {
-            "en": "Good spatial storytelling strips away decorative clutter so projection, hierarchy, and annotation carry the analytical argument—honed through multi-chapter Esri ArcGIS StoryMaps built with R-cleaned datasets.",
-            "zh": "优秀的地图叙事应当剥离多余装饰，让投影比例、色彩层级与图注直接承担论证职责。这一方法论在基于 R 语言清洗数据的多章节 ArcGIS StoryMaps 实践中得以反复打磨。"
+            "en": "Good spatial storytelling strips away decorative clutter so projection, hierarchy, and annotation carry the analytical argument—honed through three-part Esri ArcGIS StoryMaps and Adobe Premiere Pro / After Effects visual toolkits built from R-cleaned datasets at Brown University.",
+            "zh": "优秀的地图叙事应当剥离多余装饰，让投影比例、色彩层级与图注直接承担论证职责。这一方法论在布朗大学基于 R 语言清洗数据的三部曲 ArcGIS StoryMaps 与 Adobe Premiere Pro / After Effects 视听简报实践中反复打磨。"
           }
         },
         {
           "heading": {
             "en": "Editorial Rigor Across Journals & Seminars",
-            "zh": "学术期刊与跨学科研讨社的编辑训练"
+            "zh": "《Asian Journal of Urology》与 Brick Seminar 的编辑训练"
           },
           "body": {
-            "en": "Experience spanning manuscript screening and publication workflows at the Asian Journal of Urology alongside seminar curation at the UC Davis Brick Seminar Club instilled an enduring respect for citation precision, typography, and unhurried prose.",
-            "zh": "曾参与《Asian Journal of Urology》稿件审校与出版流程，并在 UC Davis Brick Seminar Club 负责研讨策展与文集编辑——这些经历塑造了我对引文规范、版式呼吸感与克制文字的长期坚持。"
+            "en": "As Editorial Assistant at Asian Journal of Urology (Shanghai, Apr–Aug 2020), I screened English scholarly manuscripts and verified factual consistency; later, as Co-Founder & VP of UC Davis Brick Seminar Club (Dec 2022–Apr 2024), I led faculty policy speaker programming and 4-channel publishing across Instagram, X/Twitter, WeChat, and Web.",
+            "zh": "在《Asian Journal of Urology》（上海，2020 年 4–8 月）担任兼职英文编辑助理期间，负责英文学术稿件初筛、事实核查与选题规划；其后联合创立 UC Davis Brick Seminar Club 并任副主席（2022 年 12 月–2024 年 4 月），主导教授政策讲座与 Instagram、X/Twitter、微信公众号及网页四端学术传播。"
           }
         }
       ]

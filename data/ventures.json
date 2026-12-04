@@ -7,7 +7,7 @@
     },
     "subtitle": {
       "en": "Building durable trust networks, conducting primary consumer and founder fieldwork across North America, and coordinating physical medical logistics in Central Africa.",
-      "zh": "横跨美英高校与硅谷湾区及非洲刚果的实地商业构建、田野调研与供应链协同实践。"
+      "zh": "横跨美英高校、旧金山湾区与非洲刚果的实地商业构建、田野调研与供应链协同实践。"
     },
     "coverImage": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=80"
   },
@@ -15,19 +15,19 @@
     {
       "slug": "ucircle",
       "index": "01",
-      "category": { "en": "Cross-Border Platform", "zh": "跨境校园平台" },
+      "category": { "en": "Hangzhou Quan'an Technology Ltd.", "zh": "杭州全岸科技 · 跨境平台" },
       "title": {
         "en": "Ucircle Cross-Border Platform",
         "zh": "Ucircle 跨境学生生态与商业网络"
       },
       "tagline": {
-        "en": "0-to-1 verified student infrastructure spanning 7 US universities and UCL, built around organic search compounding and local commercial partnerships.",
-        "zh": "从 0 到 1 搭建覆盖美国 7 所高校及伦敦大学学院（UCL）的实名学生社区，依托自然搜索复利与本地商业化实现生态闭环。"
+        "en": "Co-founded and scaled 0-to-1 verified campus infrastructure across 7 US universities and UK G5 (UCL)—combining 97.41% organic search compounding, +31% cross-channel engagement lift, and 100+ commercial merchants across Boston and London.",
+        "zh": "作为杭州全岸科技联合创始人及权益合伙人，从 0 到 1 搭建覆盖美国 7 所高校及英国 G5（UCL）的实名学生社区，实现 97.41% 自然搜索流量占比、+31% 全渠道互动提升与波士顿及伦敦 100+ 本地商业体合作。"
       },
-      "period": "2021 – 2025",
+      "period": "Jan 2023 – Present (Active Ops 2023–2024; Ongoing Advisory)",
       "location": {
-        "en": "7 US Campuses & London (UCL)",
-        "zh": "美国 7 所高校 & 英国伦敦 (UCL)"
+        "en": "Hangzhou · 7 US Campuses & London (UCL)",
+        "zh": "杭州 · 美国 7 所高校 & 英国伦敦 (UCL)"
       },
       "coverImage": "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=1800&q=80",
       "highlights": [
@@ -37,7 +37,7 @@
         },
         {
           "value": "97.41%",
-          "label": { "en": "Organic Traffic Share", "zh": "自然搜索与裂变流量占比" }
+          "label": { "en": "Organic Traffic Share (+31% Engagement)", "zh": "自然搜索流量占比（互动 +31%）" }
         },
         {
           "value": "100+",
@@ -61,8 +61,8 @@
             "zh": "自然搜索复利与本地 B2B 商业闭环"
           },
           "body": {
-            "en": "By structuring arrival guides around recurring seasonal search intent—housing, banking, telecommunications, and course selection—the platform achieved 97.41% organic acquisition without paid dependency. That engaged student graph later anchored standardized onboarding and retention partnerships with over 100 commercial merchants across Boston and London.",
-            "zh": "围绕新生行前租房、开户、通信与选课等高频长尾检索意图沉淀结构化内容，使平台实现了 97.41% 的自然流量获取。基于高度活跃的真实校园需求，团队进一步在波士顿与伦敦构建起覆盖 100+ 本地商户的标准化联名合作与核销商业体系。"
+            "en": "By structuring bilingual arrival guides around recurring seasonal search intent—housing, banking, telecommunications, and course selection—the platform achieved 97.41% organic acquisition and a +31% engagement lift across WeChat, Xiaohongshu, TikTok, and Google Ads. That engaged student graph anchored standardized onboarding and retention SOPs with over 100 commercial merchants across Boston and London, where I continue to advise corporate strategy as an ongoing equity partner.",
+            "zh": "围绕新生行前租房、开户、通信与选课等高频长尾检索意图沉淀双语内容矩阵，平台实现了 97.41% 的自然流量获取与跨平台 +31% 的互动提升。基于高度活跃的真实校园需求，团队在波士顿与伦敦建立起覆盖 100+ 本地商户的标准化联名合作、排期与续约 SOP；目前我仍作为权益合伙人持续提供战略顾问支持。"
           }
         }
       ]
@@ -70,16 +70,16 @@
     {
       "slug": "fieldwork",
       "index": "02",
-      "category": { "en": "Primary Fieldwork", "zh": "产业田野调研" },
+      "category": { "en": "Primary Fieldwork & Strategy", "zh": "产业田野与战略调研" },
       "title": {
         "en": "North America & Bay Area Fieldwork",
         "zh": "北美消费与旧金山湾区 AI 产业田野"
       },
       "tagline": {
-        "en": "Primary consumer research in North America packaged food, Bay Area commercial dining economics, and first-hand founder interviews across the San Francisco AI ecosystem.",
-        "zh": "横跨北美预包装食品消费一线调研、湾区商业餐饮供应链分析与旧金山湾区 AI 创始人一手深度访谈。"
+        "en": "Project-based research practice (Jun 2025 – Present) delivering North American market-entry feasibility, FDA/import compliance mapping for packaged-food brands, and primary founder interviews across the San Francisco Bay Area AI ecosystem.",
+        "zh": "自 2025 年 6 月起的独立项目制研究实践：交付北美消费品及预包装食品市场准入与 FDA 合规测绘，并开展旧金山湾区 AI 生态一线创始人深度访谈。"
       },
-      "period": "2024 – 2025",
+      "period": "Jun 2025 – Present",
       "location": {
         "en": "San Francisco Bay Area & North America",
         "zh": "旧金山湾区与北美多城"
@@ -106,8 +106,8 @@
             "zh": "旧金山湾区 AI 生态一手创始人访谈"
           },
           "body": {
-            "en": "Conducted structured primary interviews with Bay Area AI founders and product operators to diagnose why promising pilots stall before enterprise procurement. Across interviews, security audit readiness, unhedged inference gross margins, and integration into systems of record mattered far more than raw model benchmarks.",
-            "zh": "通过对旧金山湾区多位 AI 初创创始人及核心运营者开展一对一田野访谈，系统剖析了产品在 30 天 POC 试点后卡在企业正式采购环节的深层原因：数据零留存承诺、推理毛利结构及对核心业务流系统的深度嵌入，远比单一模型跑分更具决定性。"
+            "en": "Conducted structured primary interviews with Bay Area AI founders and product operators to map product positioning, monetization models, governance exposure, and enterprise adoption bottlenecks. Across interviews, security audit readiness, unhedged inference gross margins, and integration into systems of record mattered far more than raw model benchmarks.",
+            "zh": "通过对旧金山湾区多位 AI 初创创始人及核心运营者开展一对一田野访谈，系统剖析了产品定位、商业化定价、治理合规风险以及企业级采购阻力：数据零留存承诺、推理毛利结构及对核心业务流系统的深度嵌入，远比单一模型跑分更具决定性。"
           }
         },
         {
@@ -116,8 +116,8 @@
             "zh": "北美预包装食品消费与湾区餐饮供应链研究"
           },
           "body": {
-            "en": "Mapped consumer willingness-to-pay, ethnic-to-mainstream retail shelf transitions, and FDA labeling hurdles for cross-border packaged-food brands alongside unit-level labor, commissary, and foot-traffic diagnostics for Bay Area commercial dining operators.",
-            "zh": "针对跨太平洋预包装食品进入北美商超渠道的路径开展消费者一线调研，厘清 FDA 标签规范与冷链/常温渠道毛利分配；同时深入湾区商业餐饮一线，拆解中央厨房供应链、人力成本结构与商圈坪效逻辑。"
+            "en": "Delivered retail channel benchmarking, FDA/import regulatory compliance mapping, and consumer willingness-to-pay diagnostics for mainland Chinese consumer and packaged-food enterprises evaluating North American expansion—alongside unit-level supply-chain analysis across Bay Area commercial dining.",
+            "zh": "针对计划进入北美市场的中国消费品与预包装食品品牌开展消费者一线调研、FDA 进口标签合规测绘与主流商超渠道毛利拆解；同时深入湾区商业餐饮一线，分析中央厨房供应链、人力排班与商圈复购逻辑。"
           }
         }
       ]
@@ -131,10 +131,10 @@
         "zh": "DHEAfrica 跨国医疗物资供应链项目"
       },
       "tagline": {
-        "en": "Cross-institutional partnership linking UC Davis student and faculty entities with NGO DHEAfrica through on-site clinic assessments in Brazzaville and end-to-end freight execution.",
-        "zh": "联动加州大学戴维斯分校校内机构与非政府组织 DHEAfrica，深入刚果共和国布拉柴维尔开展诊所实地评估并完成跨国清关与货运交付。"
+        "en": "Cross-institutional partnership bridging UC Davis entities (ASUCD, Student Health, AggieSurplus) with NGO DHEAfrica through on-site clinic assessments in Brazzaville and end-to-end customs & freight execution.",
+        "zh": "联动加州大学戴维斯分校校内机构（ASUCD、Student Health、AggieSurplus）与非政府组织 DHEAfrica，深入刚果共和国布拉柴维尔开展诊所实地评估并完成跨国清关与货运交付。"
       },
-      "period": "2022 – 2023",
+      "period": "Dec 2022 – Sep 2023",
       "location": {
         "en": "Davis, CA ↔ Brazzaville, Republic of the Congo",
         "zh": "美国戴维斯 ↔ 刚果共和国布拉柴维尔"
@@ -146,12 +146,12 @@
           "label": { "en": "On-Site Clinic Assessments", "zh": "布拉柴维尔诊所实地评估" }
         },
         {
-          "value": "Customs",
-          "label": { "en": "Cross-Border Freight & Clearance", "zh": "跨国海空运与清关合规" }
+          "value": "3 UC Entities",
+          "label": { "en": "ASUCD · Student Health · AggieSurplus", "zh": "UC Davis 三大校内机构协同" }
         },
         {
-          "value": "Multi-Org",
-          "label": { "en": "UC Davis ↔ DHEAfrica Alignment", "zh": "高校与国际 NGO 跨区协同" }
+          "value": "Customs",
+          "label": { "en": "Cross-Border Freight & Clearance", "zh": "跨国海空运与清关合规" }
         }
       ],
       "sections": [
@@ -161,8 +161,8 @@
             "zh": "先田野、后采购：布拉柴维尔一线需求校准"
           },
           "body": {
-            "en": "Medical aid shipments often fail when equipment arrives incompatible with local clinic voltage, sterilization infrastructure, or spare-part availability. Working directly with DHEAfrica, on-site clinic assessments in Brazzaville established strict hardware and consumable specifications prior to US sourcing.",
-            "zh": "跨国医疗援助常因设备电压、消毒条件或耗材配件不匹配而在落地后闲置。项目团队与 DHEAfrica 协作，先在布拉柴维尔当地诊所完成基础设施与一线临床需求勘察，再反向锁定北美采购清单。"
+            "en": "Medical aid shipments often fail when equipment arrives incompatible with local clinic voltage, sterilization infrastructure, or spare-part availability. Working directly with DHEAfrica, on-site clinic assessments in Brazzaville established strict hardware and consumable specifications prior to sourcing through UC Davis partners.",
+            "zh": "跨国医疗援助常因设备电压、消毒条件或耗材配件不匹配而在落地后闲置。项目团队与 DHEAfrica 协作，先在布拉柴维尔当地诊所完成基础设施与一线临床需求勘察，再反向锁定 UC Davis 校内物资调拨清单。"
           }
         },
         {
@@ -171,8 +171,8 @@
             "zh": "跨时区采购核验与国际清关执行"
           },
           "body": {
-            "en": "Coordinated institutional compliance across UC Davis partners, freight forwarders, and destination customs authorities—standardizing donor manifests, commercial invoices, and handover logs so every crate cleared port and reached its designated clinic intact.",
-            "zh": "统筹协调 UC Davis 校内协作单元、国际货代与目的港清关合规文件，建立标准化的捐赠清单、商业发票与签收台账，确保跨国医疗物资完整清关并交付至指定社区诊所。"
+            "en": "Coordinated institutional compliance across ASUCD, Student Health, AggieSurplus, international freight forwarders, and destination customs authorities—standardizing donor manifests, commercial invoices, and handover logs so every shipment cleared port and reached its designated clinic intact.",
+            "zh": "统筹协调 ASUCD、Student Health、AggieSurplus、国际货代与目的港清关合规文件，建立标准化的捐赠清单、商业发票与签收台账，确保跨国医疗物资完整清关并交付至指定社区诊所。"
           }
         }
       ]

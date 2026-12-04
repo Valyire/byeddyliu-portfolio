@@ -9,12 +9,16 @@ import { PageFade } from "./EditorialMotion";
 
 export function AboutView() {
   const { lang } = useLanguage();
+  const [activeLensIdx, setActiveLensIdx] = useState(0);
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [message, setMessage] = useState("");
   const [status, setStatus] = useState<"idle" | "submitting" | "sent" | "error">(
     "idle"
   );
+
+  const activeLens =
+    aboutData.experienceLenses[activeLensIdx] || aboutData.experienceLenses[0];
 
   const isPlaceholderKey = siteConfig.web3formsAccessKey.includes(
     "YOUR_WEB3FORMS_ACCESS_KEY"
@@ -135,26 +139,33 @@ export function AboutView() {
               className="inline-flex items-center gap-1.5 text-[#6B6862] dark:text-[#9B968E] hover:text-[#7C2D36] dark:hover:text-[#C05A66]"
             >
               <FileText className="h-3.5 w-3.5" />
-              <span>{lang === "en" ? "Curriculum Vitae (PDF)" : "个人履历 (PDF)"}</span>
+              <span>
+                {lang === "en" ? "Curriculum Vitae (PDF)" : "个人履历 (PDF)"}
+              </span>
             </a>
           </div>
         </div>
       </section>
 
-      {/* Clean Typographic Lists: Education, Technical Stack & Languages */}
+      {/* Education, Distinctions, Technical Stack & Languages */}
       <section className="grid grid-cols-1 lg:grid-cols-12 gap-12 py-20 border-b border-[var(--hairline)]">
         <div className="lg:col-span-6 space-y-6">
           <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-[#7C2D36] dark:text-[#C05A66]">
-            {lang === "en" ? "Education" : "教育背景"}
+            {lang === "en" ? "Education & Distinctions" : "教育背景与学术认证"}
           </h2>
           <div className="divide-y divide-[var(--hairline)] border-y border-[var(--hairline)]">
             {aboutData.education.map((edu, i) => (
               <div key={i} className="py-5">
-                <div className="font-editorial text-2xl text-[#161615] dark:text-[#EFECE6]">
-                  {edu.degree[lang]}
+                <div className="flex flex-wrap items-baseline justify-between gap-2">
+                  <div className="font-editorial text-2xl text-[#161615] dark:text-[#EFECE6]">
+                    {edu.degree[lang]}
+                  </div>
+                  <span className="font-mono text-[11px] text-[#6B6862] dark:text-[#9B968E]">
+                    {edu.period}
+                  </span>
                 </div>
-                <div className="text-xs font-medium text-[#6B6862] dark:text-[#9B968E] mt-1">
-                  {edu.institution[lang]}
+                <div className="text-xs font-medium text-[#7C2D36] dark:text-[#C05A66] mt-1">
+                  {edu.institution[lang]} · {edu.location[lang]}
                 </div>
                 <div className="text-xs text-[#6B6862] dark:text-[#9B968E] mt-2">
                   {edu.note[lang]}
@@ -162,6 +173,17 @@ export function AboutView() {
               </div>
             ))}
           </div>
+
+          <ul className="space-y-2 pt-2 text-xs text-[#6B6862] dark:text-[#9B968E]">
+            {aboutData.distinctions[lang].map((d, i) => (
+              <li key={i} className="flex items-start gap-2.5">
+                <span className="font-mono text-[#7C2D36] dark:text-[#C05A66]">
+                  —
+                </span>
+                <span>{d}</span>
+              </li>
+            ))}
+          </ul>
         </div>
 
         <div className="lg:col-span-3 space-y-5">
@@ -194,6 +216,71 @@ export function AboutView() {
               </li>
             ))}
           </ul>
+        </div>
+      </section>
+
+      {/* Three-Lens Experience Dossier (Synthesizing 3 Oriented CVs) */}
+      <section className="py-20 border-b border-[var(--hairline)]">
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 border-b border-[var(--hairline)] mb-10">
+          <div>
+            <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#7C2D36] dark:text-[#C05A66] mb-2">
+              {lang === "en"
+                ? "EXPERIENCE · THREE LENSES"
+                : "多维履历 · 三个切面"}
+            </p>
+            <h2 className="font-editorial text-3xl sm:text-4xl text-[#161615] dark:text-[#EFECE6]">
+              {lang === "en"
+                ? "Selected Institutional & Field Roles"
+                : "机构研究、商业构建与学术编务脉络"}
+            </h2>
+          </div>
+
+          <div className="flex flex-wrap gap-5">
+            {aboutData.experienceLenses.map((lens, idx) => (
+              <button
+                key={lens.id}
+                type="button"
+                onClick={() => setActiveLensIdx(idx)}
+                className={`pb-2 text-xs font-medium border-b-2 transition-colors cursor-pointer ${
+                  activeLensIdx === idx
+                    ? "border-[#7C2D36] dark:border-[#C05A66] text-[#161615] dark:text-[#EFECE6]"
+                    : "border-transparent text-[#6B6862] dark:text-[#9B968E] hover:text-[#161615] dark:hover:text-[#EFECE6]"
+                }`}
+              >
+                {lens.label[lang]}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <p className="text-sm text-[#6B6862] dark:text-[#9B968E] max-w-3xl mb-8">
+          {activeLens.summary[lang]}
+        </p>
+
+        <div className="divide-y divide-[var(--hairline)] border-y border-[var(--hairline)]">
+          {activeLens.entries.map((entry, idx) => (
+            <div
+              key={idx}
+              className="py-7 grid grid-cols-1 lg:grid-cols-12 gap-4 items-start"
+            >
+              <div className="lg:col-span-4 space-y-1">
+                <div className="font-mono text-xs text-[#7C2D36] dark:text-[#C05A66]">
+                  {entry.period}
+                </div>
+                <div className="font-medium text-sm text-[#161615] dark:text-[#EFECE6]">
+                  {entry.org[lang]}
+                </div>
+              </div>
+              <div className="lg:col-span-8 space-y-2">
+                <div className="font-editorial text-2xl text-[#161615] dark:text-[#EFECE6]">
+                  {entry.role[lang]}
+                </div>
+                <p className="text-sm leading-relaxed text-[#6B6862] dark:text-[#9B968E]">
+                  {entry.detail[lang]}
+                </p>
+              </div>
+            </div>
+          ))}
         </div>
       </section>
 

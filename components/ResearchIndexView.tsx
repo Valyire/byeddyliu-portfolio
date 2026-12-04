@@ -82,7 +82,7 @@ export function ResearchIndexView() {
         </section>
       )}
 
-      {/* Selected Papers Preview */}
+      {/* Selected Monographs & Papers */}
       <section className="py-20 border-b border-[var(--hairline)]">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
           <div>
@@ -91,8 +91,8 @@ export function ResearchIndexView() {
             </p>
             <h2 className="font-editorial text-3xl sm:text-4xl text-[#161615] dark:text-[#EFECE6]">
               {lang === "en"
-                ? "Empirical Papers & Policy"
-                : "实证论文与政策报告"}
+                ? "Monographs, Policy Memos & Papers"
+                : "实证专论、政策备忘录与会议研究"}
             </h2>
           </div>
           <Link
@@ -110,13 +110,13 @@ export function ResearchIndexView() {
           {papers.map((paper, idx) => (
             <Link
               key={paper.id}
-              href="/research/papers"
+              href={paper.slug ? `/research/${paper.slug}` : "/research/papers"}
               className="group py-6 grid grid-cols-1 md:grid-cols-12 gap-4 items-baseline hover:bg-[#ECE8E0]/40 dark:hover:bg-[#1A1917]/40 transition-colors px-2"
             >
-              <div className="md:col-span-3 font-mono text-xs text-[#6B6862] dark:text-[#9B968E]">
+              <div className="md:col-span-4 font-mono text-xs text-[#6B6862] dark:text-[#9B968E]">
                 0{idx + 1} · {paper.year} · {paper.venue[lang]}
               </div>
-              <div className="md:col-span-8 font-editorial text-2xl text-[#161615] dark:text-[#EFECE6] group-hover:text-[#7C2D36] dark:group-hover:text-[#C05A66] transition-colors">
+              <div className="md:col-span-7 font-editorial text-2xl text-[#161615] dark:text-[#EFECE6] group-hover:text-[#7C2D36] dark:group-hover:text-[#C05A66] transition-colors">
                 {paper.title[lang]}
               </div>
               <div className="md:col-span-1 flex md:justify-end">

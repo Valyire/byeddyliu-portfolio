@@ -189,6 +189,18 @@ export const siteConfig: SiteConfig = {
           },
         },
         {
+          id: "south-china-sea",
+          href: "/research/south-china-sea",
+          label: {
+            en: "South China Sea UN Policy Memo",
+            zh: "南海局势联合国政策备忘录",
+          },
+          caption: {
+            en: "UNDPPA Mediation & Confidence-Building",
+            zh: "东盟与联合国双轨非军事斡旋提案",
+          },
+        },
+        {
           id: "papers",
           href: "/research/papers",
           label: {
@@ -196,8 +208,8 @@ export const siteConfig: SiteConfig = {
             zh: "实证论文与政策档案",
           },
           caption: {
-            en: "CSA 2023, R Econometrics & Bay-Delta",
-            zh: "CSA 会议论文、R 计量与加州流域治理",
+            en: "Fast Fashion ESG, Middle Class & Bay-Delta",
+            zh: "快时尚 ESG、中国中产研究与加州流域治理",
           },
         },
         {

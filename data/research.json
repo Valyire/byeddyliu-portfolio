@@ -28,8 +28,8 @@
             "zh": "环境治理与流域监管制度"
           },
           "description": {
-            "en": "Evaluating how statutory protections, multi-agency water rights, and endangered-habitat mandates operate across contested ecological corridors such as California's Bay-Delta.",
-            "zh": "评估法定生态保护、跨部门水权协调与濒危物种栖息地指令在加州海湾三角洲等关键生态走廊中的实际执行张力。"
+            "en": "Evaluating how statutory protections, multi-agency water rights, and endangered Delta Smelt habitat mandates operate across California's Sacramento–San Joaquin Bay-Delta.",
+            "zh": "评估法定生态保护、跨部门水权协调与濒危物种（如 Delta Smelt）栖息地指令在加州海湾三角洲中的实际执行张力。"
           }
         },
         {
@@ -39,8 +39,8 @@
             "zh": "绿色基础设施与跨境供应链问责"
           },
           "description": {
-            "en": "Analyzing corporate ESG disclosures and lifecycle environmental metrics in global apparel and industrial value chains across multi-year longitudinal panels.",
-            "zh": "依托跨年度面板数据检验全球服饰与制造业价值链中的企业 ESG 披露质量、碳足迹核算与合规治理落差。"
+            "en": "Analyzing corporate ESG disclosures, offshored emissions inequality, and media framing shifts in global fast fashion before and after Covid-19.",
+            "zh": "依托跨年度内容分析检验全球快时尚价值链中的环境披露、外包排污不平等及疫情前后媒体叙事转向。"
           }
         },
         {
@@ -50,8 +50,8 @@
             "zh": "跨区域实证政策与空间制图"
           },
           "description": {
-            "en": "Transforming dense legislative, budgetary, and demographic datasets into reproducible statistical scripts and interactive Esri ArcGIS spatial narratives.",
-            "zh": "将高维度的立法、国防财政与人口迁徙数据集转化为可复现的统计脚本与交互式 Esri ArcGIS 空间故事地图。"
+            "en": "Transforming legislative, defense-budget, maritime security, and demographic datasets into reproducible statistical scripts and interactive Esri ArcGIS spatial narratives.",
+            "zh": "将防务财政、海事安全、立法与人口调查数据集转化为可复现的统计脚本与交互式 Esri ArcGIS 空间故事地图。"
           }
         }
       ]
@@ -65,20 +65,20 @@
         "zh": "布朗大学沃森国际与公共事务研究所 · 战争代价项目"
       },
       "title": {
-        "en": "Costs of War & 3-Part Spatial GIS",
-        "zh": "战争代价项目与三部曲空间 GIS 叙事"
+        "en": "Costs of War: Bridging Academic Research & Policy Makers",
+        "zh": "战争代价项目：连接学术研究与公共政策决策者"
       },
       "subtitle": {
-        "en": "Translating 1,500+ R records and 500+ Excel series into a three-part interactive Esri ArcGIS StoryMap and a single-page Capitol Hill Policy Brief.",
-        "zh": "将 1,500+ 条 R 语言清洗记录与 500+ 条 Excel 时序数据整合为三部曲交互式 Esri ArcGIS StoryMap 及单页国会山政策简报。"
+        "en": "MPA Policy in Action Capstone (2025) co-authored with Ella Corbett, Sophia Campbell & Michael Vogel—partnering with Dr. Stephanie Savell, Dr. Heidi Peltier, William D. Hartung, and Dr. David Blanding to translate >$8T in post-9/11 fiscal findings into a 3-part Esri ArcGIS StoryMap, 8 policy toolkits, and Capitol Hill outreach.",
+        "zh": "布朗大学 MPA Policy in Action 毕业研究项目（2025）：与 Ella Corbett、Sophia Campbell、Michael Vogel 协作，携手项目主任 Dr. Stephanie Savell 及资深学者将 9/11 以来逾 8 万亿美元防务支出实证数据转化为三部曲 Esri ArcGIS StoryMap、8 份政策工具包与国会山传播方案。"
       },
       "coverImage": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1800&q=80",
-      "period": "2024 – 2025",
-      "location": { "en": "Providence, RI", "zh": "美国罗德岛州 · 普罗维登斯" },
+      "period": "Jan – May 2025",
+      "location": { "en": "Providence, RI · Washington, D.C.", "zh": "美国罗德岛州普罗维登斯 · 华盛顿特区" },
       "methodology": {
         "summary": {
-          "en": "Harmonized heterogeneous defense appropriations, regional security footprints, and UNHCR displacement indicators across 1,500+ R data records and 500+ structured Excel tables prior to vector layer ingestion in Esri ArcGIS.",
-          "zh": "在导入 Esri ArcGIS 矢量图层前，系统清洗并交叉校验了涵盖防务拨款、区域安全行动足迹及联合国难民署流离数据的 1,500+ 条 R 记录与 500+ 份 Excel 序列。"
+          "en": "Built a three-pronged academic-to-policy dissemination architecture: (1) eight stylized Policy Toolkits / One-Pagers grounded in over $8 trillion in post-9/11 war spending (Crawford & Lutz, 2021), (2) a Washington, D.C. think-tank and congressional outreach CRM alongside a 90-minute Educational Effort panel design with Dr. Heidi Peltier and William D. Hartung, and (3) a 3-part public Esri ArcGIS StoryMap verified 1:1 against 1,500+ R records and 500+ Excel tables with full source footnotes.",
+          "zh": "围绕“弥合学术产出与政策传播鸿沟”构建三轨推进体系：(1) 基于 9/11 以来逾 8 万亿美元战争支出的 8 份专题政策工具包（Toolkits）；(2) 面向华盛顿智库、立法幕僚与媒体的外联 CRM 数据库及 90 分钟专题研讨议程；(3) 基于 1,500+ 条 R 记录与 500+ 份 Excel 表格逐条交叉核验的三部曲交互式 Esri ArcGIS StoryMap。"
         },
         "stats": [
           {
@@ -90,160 +90,611 @@
             "label": { "en": "Excel Longitudinal Series", "zh": "Excel 时序数据表" }
           },
           {
-            "value": "3 Parts",
-            "label": { "en": "Interactive ArcGIS Chapters", "zh": "交互式空间叙事章节" }
+            "value": "8 Toolkits",
+            "label": { "en": "Stylized Policy One-Pagers", "zh": "专题政策简报工具包" }
           },
           {
-            "value": "1 Page",
-            "label": { "en": "Capitol Hill Policy Memo", "zh": "国会山单页决策简报" }
+            "value": "3 Parts",
+            "label": { "en": "Esri ArcGIS StoryMap", "zh": "交互式空间叙事章节" }
           }
         ]
       },
-      "chapters": [
+      "arcgisChapters": [
         {
           "code": "PART I",
           "title": {
-            "en": "Spatial Footprint & Escalation Baselines",
-            "zh": "第一部分：全球行动足迹与基线分布"
+            "en": "Federal Budget Distribution",
+            "zh": "第一部分：美国联邦预算结构分布"
           },
           "description": {
-            "en": "Time-enabled geospatial clustering of regional security operations, logistics corridors, and fiscal allocation gradients across multi-decade horizons.",
-            "zh": "通过时间轴与空间聚类图层还原跨区域行动部署节点、后勤走廊网络与财政拨款地理梯度。"
+            "en": "Visualizes components of U.S. federal fiscal outlays and defense-related spending based on Dr. Heidi Peltier's empirical dataset, contextualized within >$8 trillion in post-9/11 war expenditures (including Pentagon baselines and veteran care).",
+            "zh": "依据 Dr. Heidi Peltier 研究报告与 Crawford & Lutz (2021) 统计口径，全景拆解 2001 年以来逾 8 万亿美元战争相关支出在五角大楼常规预算、补充拨款与退伍军人长期照护间的财政占比。"
           },
-          "layers": ["Esri Vector Basemap", "Time-Enabled Operations Layer", "Fiscal Gradient Choropleth"]
+          "layers": ["Federal Budget Breakdown", "Post-9/11 Outlays >$8T", "Verified Table Footnotes"]
         },
         {
           "code": "PART II",
           "title": {
-            "en": "Socio-Economic Spillover & Displacement Corridors",
-            "zh": "第二部分：社会经济溢出与人口迁徙走廊"
+            "en": "Employment Impact Comparison",
+            "zh": "第二部分：不同财政支出的就业乘数对比"
           },
           "description": {
-            "en": "Origin-destination displacement flowlines overlaid on infrastructure vulnerability indices to map regional fiscal and humanitarian spillovers.",
-            "zh": "将起讫点流离失所流向线叠加至基础设施脆弱性指数之上，呈现冲突对周边国家的民生与财政外溢。"
+            "en": "Maps the central empirical finding of Dr. Peltier's research: per billion dollars spent, military contracting generates fewer jobs than equivalent public investments in healthcare, education, or clean energy.",
+            "zh": "直观呈现核心实证结论：同等规模联邦财政资金投向国防军工所创造的就业岗位数量，显著低于医疗健康、教育及清洁能源等民生与绿色基建领域。"
           },
-          "layers": ["Flowline Origin-Destination", "UNHCR Displacement Overlay", "Infrastructure Fragility Index"]
+          "layers": ["Jobs-Per-Dollar Matrix", "Defense vs. Clean Energy", "Healthcare & Labor Multipliers"]
         },
         {
           "code": "PART III",
           "title": {
-            "en": "Long-Tail Fiscal Obligations & Opportunity Costs",
-            "zh": "第三部分：长尾财政义务与政策机会成本"
+            "en": "Policy Implications & Deficit Management",
+            "zh": "第三部分：赤字管理与公共政策启示"
           },
           "description": {
-            "en": "Scenario modeling contrasting multi-decade statutory obligations against domestic climate resilience, public health, and diplomatic investments.",
-            "zh": "构建多情景财政预测模型，直观对比跨年度法定支出义务与国内气候韧性、公共卫生及外交预算之间的权衡。"
+            "en": "Synthesizes Parts I and II to illustrate how federal deficit-management choices and discretionary budget reallocation shape long-term domestic employment and fiscal resilience, linked directly from the StoryMap Cover Page.",
+            "zh": "综合前两部分模型，对比联邦政府不同赤字削减与预算再配置路径对长期宏观就业与经济韧性的影响，并在 StoryMap 封面设置直达导航锚点。"
           },
-          "layers": ["Opportunity Cost Matrix", "Multi-Decade Projection", "Interactive Policy Callouts"]
+          "layers": ["Deficit Tradeoff Scenarios", "Discretionary Reallocation", "Cover-Page Quick Links"]
         }
       ],
       "policyBrief": {
         "badge": {
           "en": "CAPITOL HILL POLICY BRIEF · 1-PAGE EXECUTIVE MEMO",
-          "zh": "国会山政策简报 · 单页决策备忘录"
+          "zh": "国会山政策简报 · 单页高管决策备忘录"
         },
         "title": {
-          "en": "Restoring Budgetary Transparency & Humanitarian Accountability",
-          "zh": "重塑跨年度防务预算透明度与人道主义问责机制"
+          "en": "Federal Spending Effects & Employment: Bridging Research to Legislative Priorities",
+          "zh": "联邦财政支出效应与就业乘数：对齐立法审查优先级"
         },
         "audience": {
-          "en": "Congressional Staffers, Appropriations Reviewers & Policy Analysts",
-          "zh": "美国国会立法幕僚、拨款委员会审查人员及公共政策研究员"
+          "en": "Congressional Staffers, Appropriations Reviewers, Washington D.C. Think Tanks & Policy Media",
+          "zh": "美国国会立法幕僚、拨款委员会审查人员、华盛顿智库及政策媒体"
         },
         "findings": {
           "en": [
-            "Off-budget and multi-year supplemental mechanisms obscure true lifecycle fiscal obligations by more than 35%.",
-            "Spatial cross-referencing isolates concentrated local infrastructure fragility overlooked in aggregate national summaries.",
-            "Standardized ArcGIS spatial audit layers compress legislative briefing synthesis from weeks into minutes."
+            "Every table and visualization in the StoryMap and Policy Brief was audited 1:1 against Dr. Heidi Peltier's primary research with zero unverified extrapolation.",
+            "Military spending generates fewer domestic jobs per federal dollar than equivalent allocations to healthcare or clean energy infrastructure.",
+            "Packaging dense academic monographs into 8 accessible Policy Toolkits and a permanent cloud-hosted ArcGIS StoryMap extends visibility beyond single-day briefings."
           ],
           "zh": [
-            "预算外与跨年度补充拨款机制使全生命周期真实财政义务被低估超过 35%。",
-            "空间交叉比对能够精准识别被宏观汇总数据掩盖的区域性民生与基础设施脆弱节点。",
-            "标准化的 ArcGIS 空间审计图层可将立法与拨款审查的信息综合周期从数周压缩至分钟级。"
+            "StoryMap 与简报中的全部图表均与 Dr. Heidi Peltier 原报告一手表格 1:1 核验并附完整脚注，确保公共传播客观无偏。",
+            "实证对比表明：单位联邦预算投向国防军工的就业拉动效应低于医疗健康与清洁能源领域。",
+            "将厚重学术专著转化为 8 份简洁政策工具包与可长期更新的云端 ArcGIS StoryMap，使研究成果跨越单次研讨会周期持续发挥公共影响力。"
           ]
         }
-      }
+      },
+      "references": [
+        "Corbett, Ella, Sophia Campbell, Michael Vogel, and Haoyi Liu. 2025. Costs of War: Bridging the Gap Between Academic Policy Production and Policy Stakeholders and Decision Makers. MPA Policy in Action Capstone, Watson Institute, Brown University.",
+        "Crawford, Neta C., and Catherine Lutz. 2021. U.S. Budgetary Costs of the Post-9/11 Wars. Costs of War Project, Watson Institute, Brown University.",
+        "Peltier, Heidi. 2025. Federal Spending Effects and Employment Comparison. Costs of War Project, Watson Institute, Brown University."
+      ]
+    },
+    {
+      "slug": "south-china-sea",
+      "institution": {
+        "en": "Brown University MPA · Policy Memorandum to UNDPPA",
+        "zh": "布朗大学 MPA · 致联合国政治与建设和平事务部政策备忘录"
+      },
+      "title": {
+        "en": "Strategic Proposals for Peaceful Resolution in the South China Sea",
+        "zh": "南海局势和平解决战略提案：中菲海上摩擦的非军事化路径"
+      },
+      "subtitle": {
+        "en": "Policy memorandum addressed to the Under-Secretary-General, United Nations Department of Political and Peacebuilding Affairs (UNDPPA), balancing geopolitical security concerns with international maritime law through UN-led mediation and Confidence-Building Measures.",
+        "zh": "提交予联合国政治与建设和平事务部（UNDPPA）副秘书长的专题政策备忘录，围绕航运安全与国际法准则提出“联合国区域斡旋 + 信任建立措施（CBMs）”双轨非军事方案。"
+      },
+      "coverImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1800&q=80",
+      "period": "Nov 6, 2024",
+      "location": { "en": "Providence, RI · Maritime Southeast Asia", "zh": "布朗大学 · 南海与东南亚海域" },
+      "policyMemo": {
+        "to": {
+          "en": "Under-Secretary-General, Department of Political and Peacebuilding Affairs, United Nations",
+          "zh": "联合国政治与建设和平事务部（UNDPPA）副秘书长"
+        },
+        "from": {
+          "en": "Haoyi Liu, MPA Candidate, Watson Institute, Brown University",
+          "zh": "刘浩一，布朗大学沃森研究所公共事务硕士（MPA）"
+        },
+        "date": "November 6, 2024",
+        "criteria": [
+          {
+            "name": { "en": "01 · Neutrality", "zh": "01 · 中立性" },
+            "detail": {
+              "en": "Must be perceived as strictly impartial without taking territorial sides.",
+              "zh": "平台与调解机制必须保持严格中立，不偏袒任何主权声索方。"
+            }
+          },
+          {
+            "name": { "en": "02 · Political Feasibility", "zh": "02 · 政治可行性" },
+            "detail": {
+              "en": "Must remain acceptable to both China and the Philippines with ASEAN & international backing.",
+              "zh": "须兼顾中菲双方核心关切，并获得东盟及国际社会支持。"
+            }
+          },
+          {
+            "name": { "en": "03 · Regional Stability", "zh": "03 · 区域稳定性" },
+            "detail": {
+              "en": "Must measurably lower military escalation risks across a $3.4T/year maritime corridor.",
+              "zh": "须切实降低年贸易额达 3.4 万亿美元航运走廊的擦枪走火风险。"
+            }
+          }
+        ]
+      },
+      "methodology": {
+        "summary": {
+          "en": "Evaluates escalating 2023–2024 Spratly Islands coast-guard encounters, expanded extraterritorial base access, and competing historical/legal claims (including the 2016 ITLOS ruling) across a $3.4 trillion annual trade artery—contrasting three institutional options against neutrality, feasibility, and stability criteria.",
+          "zh": "立足南海年均 3.4 万亿美元海上贸易通道及丰富的渔业、油气资源背景，梳理 2016 年南海仲裁案以来的法理分歧、2023–2024 年海上执法摩擦及域外军事存在加剧，按三项评估准则横向对比三类政策方案。"
+        },
+        "stats": [
+          {
+            "value": "$3.4T",
+            "label": { "en": "Annual Maritime Trade Flow", "zh": "年均过境海上贸易额" }
+          },
+          {
+            "value": "3 Options",
+            "label": { "en": "Evaluated Policy Pathways", "zh": "系统对比的政策路径" }
+          },
+          {
+            "value": "3 Phases",
+            "label": { "en": "ASEAN & UN Implementation Plan", "zh": "分阶段落地实施路线" }
+          },
+          {
+            "value": "CBMs",
+            "label": { "en": "Non-Military Trust Core", "zh": "非军事化信任建立核心" }
+          }
+        ]
+      },
+      "tables": [
+        {
+          "title": {
+            "en": "Comparative Policy Options Matrix",
+            "zh": "三类政策备选方案对比矩阵"
+          },
+          "headers": {
+            "en": ["Policy Option", "Strengths (Pros)", "Constraints (Cons)", "Projected Outcome"],
+            "zh": ["政策方案", "核心优势", "现实局限", "预期结果"]
+          },
+          "rows": {
+            "en": [
+              [
+                "Traditional Diplomatic Engagement",
+                "Maintains bilateral communication channels; avoids immediate kinetic conflict.",
+                "Limited progress under strategic mistrust; leaves structural status-quo friction intact.",
+                "Maintains fragile status quo with persistent episodic confrontation risk."
+              ],
+              [
+                "UN-Led Regional Mediation Initiative",
+                "Impartial multilateral platform; broad international oversight; prioritizes trade & ecological stability.",
+                "Requires sustained political investment; initial asymmetry slows early trust formation.",
+                "Builds durable framework for peaceful dispute management when paired with ASEAN."
+              ],
+              [
+                "Confidence-Building Measures (CBMs)",
+                "Non-military cooperation on shared interests (environmental monitoring, search & rescue); reduces escalation.",
+                "Requires continuous operational participation; does not directly adjudicate sovereignty.",
+                "Gradually rebuilds operational predictability and stabilizes maritime encounters."
+              ]
+            ],
+            "zh": [
+              [
+                "传统双边外交斡旋",
+                "维持现有官方沟通渠道，短期内避免直接军事冲突。",
+                "战略互信不足时进展缓慢，难以消除结构性摩擦。",
+                "维持脆弱现状，海上偶发摩擦风险依然长期存在。"
+              ],
+              [
+                "联合国主导的区域调解倡议",
+                "提供中立多边对话平台，强化国际规范监督，聚焦贸易与生态稳定。",
+                "建立互信耗时较长，初期不对称顾虑可能拖慢议程推进。",
+                "与东盟协同后有望促成长期和平协商机制。"
+              ],
+              [
+                "信任建立措施（CBMs）",
+                "聚焦环境监测、联合海上搜救等非军事共同利益，有效防止升级。",
+                "依赖双方持续履约参与，无法直接解决主权归属争议。",
+                "逐步积累操作层互信与可预期性，稳步改善区域稳定。"
+              ]
+            ]
+          }
+        }
+      ],
+      "sections": [
+        {
+          "heading": {
+            "en": "Recommendation: Dual-Track UN Mediation + Institutionalized CBMs",
+            "zh": "核心政策建议：联合国区域斡旋与制度化 CBMs 双轨并行"
+          },
+          "body": {
+            "en": "Bilateral diplomacy alone cannot bridge stark power asymmetries or extraterritorial strategic anxiety. Combining a neutral UN-led regional mediation track—anchored alongside ASEAN as a regional guarantor—with functional Confidence-Building Measures addresses Beijing's security concerns regarding external military encroachment while upholding Manila's maritime rights under international law.",
+            "zh": "单纯依赖双边外交难以弥合双方体量差异与域外安全焦虑。将中立的联合国区域斡旋机制（引入东盟作为多边担保方）与功能性信任建立措施相结合，既能回应中国对域外军事介入的安全关切，亦能依据国际法维护菲律宾的正当海洋权益。"
+          }
+        },
+        {
+          "heading": {
+            "en": "Phased Implementation Strategy (Short, Medium & Long Term)",
+            "zh": "分阶段实施路线图（短期、中期与长期）"
+          },
+          "body": {
+            "en": "Short Term: Convene exploratory consultations with China, the Philippines, and ASEAN third-party observers around shared regional commerce. Medium Term: Launch UN-facilitated technical dialogues on joint fisheries/resource management and maritime incident de-escalation, reducing incentives for external military basing. Long Term: Institutionalize standing environmental monitoring and joint search-and-rescue protocols as a durable trust floor for eventual dispute settlement.",
+            "zh": "短期：在中菲之间引入东盟第三方观察机制，围绕区域航运与共同利益展开前期磋商；中期：由联合国斡旋方组织联合资源利用与海上危机管控闭门研讨，降低域外军事力量深度介入动因；长期：将联合海洋环境监测与海上搜救协作机制制度化，为未来和平解决争端奠定持久互信底座。"
+          }
+        }
+      ],
+      "references": [
+        "Al Jazeera. 2024. \"What's Behind Escalating China-Philippines Tensions in the South China Sea?\" October 11, 2024.",
+        "International Crisis Group. 2021. \"Competing Visions of International Order in the South China Sea.\" Report No. 315.",
+        "IP Defense Forum. 2023–2024. Indo-Pacific Sea Lines of Communication & South China Sea Patrols.",
+        "South China Sea Probing Initiative (SCSPI). 2019 & 2024. Maritime Domain Awareness & Chinese Expert Assessments."
+      ]
+    },
+    {
+      "slug": "fast-fashion-framing",
+      "institution": {
+        "en": "UC Davis SOC 160 · CSA 2023 Annual Conference Paper",
+        "zh": "加州大学戴维斯分校 SOC 160 · CSA 2023 年度学术会议报告"
+      },
+      "title": {
+        "en": "Environmental Framing of Fast Fashion: Before & After Covid-19",
+        "zh": "快时尚的环境媒介建构与供应链治理（Covid-19 疫情前后对比）"
+      },
+      "subtitle": {
+        "en": "Qualitative content analysis with Brianna Rubalcava and Molly McDaniel (under Prof. Alana Stein) coding 18 World News Database reports across four theoretical frameworks and 20 operational indicators.",
+        "zh": "与 Brianna Rubalcava、Molly McDaniel 合作（指导教师 Alana Stein），基于 World News Database 筛选疫情前后各 9 篇权威英文报道，通过 4 大理论框架与 20 项编码指标展开质性内容分析。"
+      },
+      "coverImage": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1800&q=80",
+      "period": "2023 (Data 2017–2023)",
+      "location": { "en": "Davis, CA · CSA Annual Conference", "zh": "加州戴维斯 · 加州社会学学会年会" },
+      "methodology": {
+        "summary": {
+          "en": "Compiled 18 peer-reviewed English news articles from the World News Database (9 pre-pandemic, 9 post-pandemic), applied a 4-framework × 5-code qualitative codebook to every contextual sentence, and quantified both frame distribution (100 coded instances) and editorial attitude shifts.",
+          "zh": "从 World News Database 抽取疫情前与疫情后各 9 篇英文主流媒体报道，构建 4×5 质性编码本对逐句语境进行框架归类与立场评分，并统计框架频次分布（共 100 处编码）及媒体态度迁移。"
+        },
+        "stats": [
+          {
+            "value": "~10%",
+            "label": { "en": "Share of Global Carbon Emissions", "zh": "快时尚占全球碳排放比例" }
+          },
+          {
+            "value": "18 Reports",
+            "label": { "en": "9 Pre- & 9 Post-Pandemic", "zh": "疫情前后各 9 篇新闻样本" }
+          },
+          {
+            "value": "20 Codes",
+            "label": { "en": "4 Theoretical Frameworks", "zh": "4 大框架 × 5 项编码指标" }
+          },
+          {
+            "value": "32%",
+            "label": { "en": "Dominant Exploitation Frame", "zh": "环境剥削框架占比最高" }
+          }
+        ]
+      },
+      "distributionBars": {
+        "title": {
+          "en": "Coded Frame Distribution Across Sampled Coverage (n = 100 Mentions)",
+          "zh": "四大环境框架在报道中的频次分布（总编码 n = 100）"
+        },
+        "items": [
+          {
+            "label": { "en": "Environmental Exploitation", "zh": "环境剥削与生态破坏" },
+            "value": 32,
+            "note": { "en": "Carbon emissions, microplastics, chemical dyes & textile waste", "zh": "碳排放、微塑料、化学印染废水与废弃纺织品" }
+          },
+          {
+            "label": { "en": "Political Economy", "zh": "政治经济学与跨国离岸外包" },
+            "value": 26,
+            "note": { "en": "Trade policy, offshoring, supply-demand speed & emission rules", "zh": "贸易政策、生产外包、快反供需与碳排监管" }
+          },
+          {
+            "label": { "en": "Lifestyle & Consumption Transformation", "zh": "生活方式与消费转型" },
+            "value": 23,
+            "note": { "en": "Pandemic e-commerce surge, social marketing, greenwashing & ultra-fast fashion", "zh": "疫情电商化、社媒营销、洗绿争议与超快时尚" }
+          },
+          {
+            "label": { "en": "Environmental Inequality & Injustice", "zh": "环境不平等与非正义" },
+            "value": 19,
+            "note": { "en": "Sweatshops, core vs. non-core pollution transfer & labor vulnerability", "zh": "血汗工厂、核心国向边缘国转移污染与劳工脆弱性" }
+          }
+        ]
+      },
+      "tables": [
+        {
+          "title": {
+            "en": "Analytical Codebook (4 Frameworks × 5 Indicators)",
+            "zh": "质性内容分析编码本（4 大理论框架 × 5 项指标）"
+          },
+          "headers": {
+            "en": ["Framework", "Code 1", "Code 2", "Code 3", "Code 4", "Code 5"],
+            "zh": ["理论框架", "指标 1", "指标 2", "指标 3", "指标 4", "指标 5"]
+          },
+          "rows": {
+            "en": [
+              ["Political Economy", "Environmental Policies", "Quickly Replicating Designs", "Supply and Demand", "Offshoring", "Carbon Emission Regulation"],
+              ["Environmental Exploitation", "Resource Depletion", "Textile Waste", "Sustainability", "Environmentally Friendly", "Over-Consumption & Waste"],
+              ["Environmental Inequality & Injustice", "Distribution of Wealth", "Vulnerability", "Sweatshop", "Modern Slavery", "Social Class Ranking"],
+              ["Lifestyle & Consumption", "Covid-19 Restrictions", "Global Fashion Trends", "Social Marketing", "Greenwashing", "Ultra-Fast Fashion"]
+            ],
+            "zh": [
+              ["政治经济学", "环境规制政策", "快速抄版复制", "供需周转逻辑", "离岸外包生产", "碳排放法规"],
+              ["环境剥削", "自然资源枯竭", "纺织品废料", "可持续性议题", "环保材料宣称", "过度消费与浪费"],
+              ["环境不平等与非正义", "财富分配失衡", "群体脆弱性", "血汗工厂", "现代劳工剥削", "社会阶层分化"],
+              ["生活方式与消费转型", "疫情封控限制", "全球流行趋势", "社交媒体营销", "品牌洗绿 (Greenwashing)", "超快时尚模式"]
+            ]
+          }
+        },
+        {
+          "title": {
+            "en": "Media Attitude Shift: Before vs. After Pandemic (n = 9 Reports Each)",
+            "zh": "报道态度迁移对比：疫情前 vs. 疫情后（各 9 篇）"
+          },
+          "headers": {
+            "en": ["Period", "Criticize", "Relatively Negative", "Neutral", "Relatively Positive", "Praises"],
+            "zh": ["时期", "严厉批评", "偏向负面", "中立客观", "偏向正面", "明确赞许"]
+          },
+          "rows": {
+            "en": [
+              ["Before Pandemic (9)", "0", "3", "2", "3", "1"],
+              ["After Pandemic (9)", "2", "1", "4", "2", "0"]
+            ],
+            "zh": [
+              ["疫情前（9 篇）", "0", "3", "2", "3", "1"],
+              ["疫情后（9 篇）", "2", "1", "4", "2", "0"]
+            ]
+          }
+        }
+      ],
+      "sections": [
+        {
+          "heading": {
+            "en": "Offshoring Asymmetry & The Environmental Kuznets Curve Dilemma",
+            "zh": "离岸污染转移与环境库兹涅茨曲线的两难"
+          },
+          "body": {
+            "en": "Drawing on Prell et al. (2014) and Oláh et al. (2023), the study highlights how core consumer markets retain economic margins while offshoring polyester microplastic pollution and water-intensive dyeing to developing manufacturing hubs. Post-pandemic reporting grew sharper—moving from zero explicit critiques before Covid-19 to direct scrutiny of ultra-fast fashion and greenwashing—yet policy frameworks like COP27 and the UN Alliance for Sustainable Fashion still confront the livelihood trade-off for low-income manufacturing economies.",
+            "zh": "结合 Prell 等人（2014）世界体系投入产出研究与 Oláh 等人（2023）疫情电商转型研究，本文指出核心消费国攫取了品牌与零售溢价，却将化纤微塑料、印染水污染与低保障劳工成本外包至发展中国家。数据显示疫情后媒体出现了明确的严厉批评（从 0 篇升至 2 篇，赞许报道降至 0），直指超快时尚与企业“洗绿”现象；但 COP27 与联合国可持续时尚联盟在推动绿色转型时，仍需平衡发展中制造国低收入群体的生计依赖。"
+          }
+        }
+      ],
+      "references": [
+        "Navon, Daniel. 2017. \"Truth in Advertising: Rationalizing Ads and Knowing Consumers in the Early Twentieth-Century United States.\" Theory and Society 46(2): 143–176.",
+        "Oláh, Judit, József Popp, Muhammad A. Khan, and Nicodemus Kitukutha. 2023. \"Sustainable E-Commerce and Environmental Impact on Sustainability.\" Economics & Sociology 16(1): 85–105.",
+        "Prell, Christina, Kuishuang Feng, Laixiang Sun, Martha Geores, and Klaus Hubacek. 2014. \"The Economic Gains and Environmental Losses of US Consumption: A World-Systems and Input-Output Approach.\" Social Forces 93(1): 405–428.",
+        "Rumpala, Yannick. 2011. \"'Sustainable Consumption' as a New Phase in a Governmentalization of Consumption.\" Theory and Society 40(6): 669–699."
+      ]
+    },
+    {
+      "slug": "chinese-middle-class",
+      "institution": {
+        "en": "UC Davis SOC 195 · Empirical Monograph (Prof. Shu)",
+        "zh": "加州大学戴维斯分校 SOC 195 · 实证研究专论（Prof. Shu 指导）"
+      },
+      "title": {
+        "en": "The Westernization Paradox of China's Middle Class",
+        "zh": "中国中产阶层的“西方化悖论”：消费现代性与价值观保守性"
+      },
+      "subtitle": {
+        "en": "Analyzing why China's first-generation middle class—expanding from ~3% in 2000 to ~50.8% (700M+) by 2018—embraces global consumer goods while maintaining Confucian family ethics and state-oriented political legitimacy.",
+        "zh": "解析中国第一代中产阶层（2000 年约 3% 跃升至 2018 年约 50.8%、逾 7 亿人口）为何在大量消费全球商品的同时，依然保持儒家家庭伦理、高储蓄理性与本土政治认同。"
+      },
+      "coverImage": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=1800&q=80",
+      "period": "June 9, 2023",
+      "location": { "en": "Davis, CA · Quantitative Survey Synthesis", "zh": "加州戴维斯 · 定量调查与社会分层研究" },
+      "methodology": {
+        "summary": {
+          "en": "Synthesizes longitudinal demographic estimates (ChinaPower / CSIS) alongside empirical survey datasets from Ningbo (Miao Ying, 2017/2018), Changsha (Zou, Anderson & Tsey, 2014, n = 322 parents), and national consumer panels (Zhou Xiaohong, 2005) to test Seymour Martin Lipset's modernization hypothesis.",
+          "zh": "结合 CSIS 宏观人口统计以及宁波（Miao Ying）、长沙（Zou 等人 322 户家庭面访）与全国中产消费调查（周晓虹）多组实证数据，在消费、家庭教育与政治态度三个维度检验李普塞特（Lipset）现代化理论的适用边界。"
+        },
+        "stats": [
+          {
+            "value": "3% → 50.8%",
+            "label": { "en": "Middle-Class Expansion (2000–2018)", "zh": "2000–2018 年中产占比跃升" }
+          },
+          {
+            "value": "82.2%",
+            "label": { "en": "Endorse Confucian/Taoist Values", "zh": "认同儒道传统价值比例（宁波样本）" }
+          },
+          {
+            "value": "52.4%",
+            "label": { "en": "Academic vs. 8.8% Arts Tutoring", "zh": "学科补习 vs 8.8% 艺术体育" }
+          },
+          {
+            "value": "54.3%",
+            "label": { "en": "Affirm Cultural Uniqueness", "zh": "认为本土文化具不可替代独特性" }
+          }
+        ]
+      },
+      "tables": [
+        {
+          "title": {
+            "en": "Empirical Survey Indicators Synthesized Across Studies",
+            "zh": "跨区域实证调查核心统计指标汇总"
+          },
+          "headers": {
+            "en": ["Dimension", "Empirical Study / Sample", "Key Quantitative Finding"],
+            "zh": ["研究维度", "实证来源与样本", "核心定量发现"]
+          },
+          "rows": {
+            "en": [
+              [
+                "Traditional Values & Identity",
+                "Miao Ying (2017/2018) · Ningbo Middle-Class Survey",
+                "82.2% endorse Confucianism or Taoism; 54.3% view foreign models as unsuited to China; 49.4% express cultural confidence."
+              ],
+              [
+                "Frugality & Saving Ethic",
+                "Zhou Xiaohong (2005) · National Consumer Investigation",
+                ">50% affirm the necessity of saving; 39% regard frugality as core prudence despite rising luxury/brand consumption."
+              ],
+              [
+                "Intergenerational Education",
+                "Zou, Anderson & Tsey (2014) · Changsha (n = 322 Parents)",
+                ">66% expect college completion+; 53.3% link education directly to social status; 52.4% of extracurriculars target academics vs. 8.8% arts/sports."
+              ]
+            ],
+            "zh": [
+              [
+                "传统文化认同",
+                "Miao Ying (2017/2018) · 宁波中产调查",
+                "82.2% 支持儒家或道家传统价值观；54.3% 认为外来政治文化模式不契合中国国情；49.4% 表达明确文化自信。"
+              ],
+              [
+                "节俭与储蓄理性",
+                "周晓虹 (2005) · 中国中产阶层调查",
+                "逾半数受访者认同高储蓄必要性，39% 视节俭审慎为美德——即便购买西方品牌商品，消费哲学仍未个人主义化。"
+              ],
+              [
+                "代际教育与家庭权威",
+                "Zou, Anderson & Tsey (2014) · 长沙 322 位家长访谈",
+                "逾三分之二期望子女完成本科及以上学历；53.3% 将教育视为阶层跃升关键；课外班 52.4% 聚焦学业提分，仅 8.8% 属艺术体育兴趣。"
+              ]
+            ]
+          }
+        }
+      ],
+      "sections": [
+        {
+          "heading": {
+            "en": "01 · First-Generation Mobility & Consumer Frugality",
+            "zh": "01 · 第一代中产的代际记忆与消费审慎"
+          },
+          "body": {
+            "en": "Unlike Western middle classes formed over centuries, China's contemporary middle class emerged largely within a single generation after 1978. Having personally navigated the shift from planned scarcity to urban market prosperity, households adopt global goods (cinema, automobiles, luxury accessories) while retaining Confucian norms of saving, understatement, and risk aversion.",
+            "zh": "与西方历经数百年沉淀的中产社会不同，当代中国绝大多数中产属于改革开放后的“第一代”。亲历从计划短缺到城市市场繁荣的剧变，使这一群体在拥抱全球电影、汽车与品牌消费品的同时，仍深植儒家节俭与防风险的储蓄惯性。"
+          }
+        },
+        {
+          "heading": {
+            "en": "02 · Confucian Educational Stewardship vs. Individualism",
+            "zh": "02 · 儒家家庭伦理、教育投入与非个人主义"
+          },
+          "body": {
+            "en": "Echoing historical meritocratic traditions, middle-class families treat academic stewardship as an intergenerational obligation rather than an individual hobby. Parental guidance dominates school selection, exam preparation, and career trajectories—demonstrating that rising affluence reinforced family hierarchy rather than dissolving it.",
+            "zh": "承续重教与科举向上流动的文化传统，中国中产父母将子女学业视为代际责任而非纯粹个人选择。从课外辅导配置到升学路径规划，家庭内部伦理并未随收入增长滑向原子化个人主义。"
+          }
+        },
+        {
+          "heading": {
+            "en": "03 · Revisiting Lipset's Modernization Thesis",
+            "zh": "03 · 历史合法性、外部环境与李普塞特命题的修正"
+          },
+          "body": {
+            "en": "Classical modernization theory assumes middle-class growth automatically generates liberal political convergence. Yet many first-generation Chinese middle-class beneficiaries view state stability, infrastructure execution, and disaster response as foundational to their prosperity—while assertive Western foreign interventions heightened skepticism toward universalized institutional prescriptions.",
+            "zh": "古典现代化理论预设中产壮大必然引向自由主义制度趋同；然而中国第一代中产往往直接受益于市场秩序稳定、大型基建与公共治理绩效，同时对西方域外军事干预保持警惕，由此形成“经济富裕、社会活跃而价值观稳健保守”的独特结构特征。"
+          }
+        }
+      ],
+      "references": [
+        "Huang, Grace Hui-Chen, and Mary Gove. 2012. \"Confucianism and Chinese Families: Values and Practices in Education.\" International Journal of Humanities and Social Science 2(3).",
+        "Lang, Oliver. 2021. \"How Well-off Is China's Middle Class?\" ChinaPower Project, CSIS.",
+        "Miao, Ying. 2017–2018. Middle-Class Consumption, Social Relationships, and Nationalism in China.",
+        "Zhou, Wuying, Neil Anderson, and Komla Tsey. 2014. \"Middle-Class Chinese Parental Expectations for Their Children's Education.\" Procedia - Social and Behavioral Sciences: 1840–1849.",
+        "Zhou, Xiaohong (周晓虹). 2005. Investigation of the Chinese Middle Class. Social Science Academic Press."
+      ]
     }
   ],
   "papers": [
     {
-      "id": "csa-fast-fashion-esg",
-      "year": "2023",
+      "id": "costs-of-war-capstone",
+      "slug": "costs-of-war",
+      "year": "2025",
       "venue": {
-        "en": "CSA 2023 Annual Conference Paper",
-        "zh": "CSA 2023 年度学术会议论文"
+        "en": "Brown University Watson Institute · MPA Capstone",
+        "zh": "布朗大学沃森研究所 · MPA 毕业实证项目"
       },
       "title": {
-        "en": "Environmental & Supply-Chain Frameworks in Global Fast Fashion (2017–2023)",
-        "zh": "全球快时尚产业的环境治理与供应链框架实证研究（2017–2023）"
+        "en": "Costs of War: Bridging Academic Policy Production & Decision Makers",
+        "zh": "战争代价项目：连接学术研究与公共政策决策者"
       },
       "abstract": {
-        "en": "Longitudinal empirical analysis examining how multinational apparel groups structure environmental disclosures, Tier-2/Tier-3 supplier compliance audits, and circular material commitments between 2017 and 2023.",
-        "zh": "基于 2017 至 2023 年跨周期数据，实证检验跨国服饰集团在环境信息披露、二/三级供应商合规审计及循环材料承诺方面的制度演变与执行落差。"
+        "en": "Three-pronged outreach architecture translating >$8T in post-9/11 fiscal datasets (1,500+ R records, 500+ Excel series) into a 3-part Esri ArcGIS StoryMap, 8 policy toolkits, and a Capitol Hill Policy Brief.",
+        "zh": "将逾 8 万亿美元防务财政研究数据（1,500+ 条 R 记录与 500+ 份 Excel 序列）转化为三部曲 Esri ArcGIS StoryMap、8 份政策工具包与国会山单页简报。"
       },
       "methods": {
-        "en": ["Longitudinal Panel Analysis", "ESG Disclosure Coding", "Supply-Chain Governance"],
-        "zh": ["跨周期面板分析", "ESG 披露文本编码", "供应链治理框架"]
+        "en": ["Esri ArcGIS StoryMaps", "R & Excel Verification", "Capitol Hill Policy Brief"],
+        "zh": ["Esri ArcGIS 空间叙事", "R/Excel 1:1 核验", "国会山传播简报"]
+      }
+    },
+    {
+      "id": "south-china-sea-memo",
+      "slug": "south-china-sea",
+      "year": "2024",
+      "venue": {
+        "en": "Brown University MPA · Policy Memorandum to UNDPPA",
+        "zh": "布朗大学 MPA · 致联合国政治与建设和平事务部备忘录"
+      },
+      "title": {
+        "en": "Strategic Proposals for Peaceful Resolution in the South China Sea",
+        "zh": "南海局势和平解决战略提案：中菲海上摩擦的非军事化路径"
+      },
+      "abstract": {
+        "en": "Structured policy analysis for the UN Under-Secretary-General comparing bilateral diplomacy, UN-led regional mediation with ASEAN, and Confidence-Building Measures across a $3.4T/year maritime corridor.",
+        "zh": "面向联合国副秘书长撰写的政策提案，围绕年贸易额 3.4 万亿美元海域评估传统外交、联合国区域斡旋与信任建立措施（CBMs）的平衡路径。"
+      },
+      "methods": {
+        "en": ["Comparative Policy Matrix", "ASEAN & UN Mediation", "Confidence-Building Measures"],
+        "zh": ["政策对比矩阵", "东盟与联合国斡旋", "信任建立措施"]
+      }
+    },
+    {
+      "id": "csa-fast-fashion-esg",
+      "slug": "fast-fashion-framing",
+      "year": "2023",
+      "venue": {
+        "en": "UC Davis SOC 160 · CSA 2023 Annual Conference",
+        "zh": "加州大学戴维斯分校 SOC 160 · CSA 2023 年度学术会议"
+      },
+      "title": {
+        "en": "Environmental Framing of Fast Fashion: Before & After Covid-19",
+        "zh": "快时尚的环境媒介建构与供应链治理（Covid-19 疫情前后对比）"
+      },
+      "abstract": {
+        "en": "Qualitative content analysis of 18 World News Database reports across a 4×5 framework codebook—quantifying Environmental Exploitation (32%), Political Economy (26%), Lifestyle Transformation (23%), and Environmental Inequality (19%).",
+        "zh": "基于 World News Database 18 篇权威报道与 20 项编码指标，量化检验快时尚报道中环境剥削（32%）、政治经济（26%）、消费转型（23%）与环境不平等（19%）的分布及疫情前后态度转向。"
+      },
+      "methods": {
+        "en": ["4×5 Qualitative Codebook", "World News Database", "ESG Framing Analysis"],
+        "zh": ["4×5 质性编码本", "全球新闻数据库", "ESG 叙事分析"]
       }
     },
     {
       "id": "china-middle-class",
+      "slug": "chinese-middle-class",
       "year": "2023",
       "venue": {
-        "en": "R / Excel Longitudinal Quantitative Study",
-        "zh": "R 语言 / Excel 纵向定量研究"
+        "en": "UC Davis SOC 195 · Empirical Monograph",
+        "zh": "加州大学戴维斯分校 SOC 195 · 实证研究专论"
       },
       "title": {
-        "en": "Socio-Political Formation of China's Middle Class",
-        "zh": "中国中产阶层的社会经济结构与政治态度演变研究"
+        "en": "The Westernization Paradox of China's Middle Class",
+        "zh": "中国中产阶层的“西方化悖论”：消费现代性与价值观保守性"
       },
       "abstract": {
-        "en": "Quantitative modeling in R and Excel evaluating how educational attainment, urban property exposure, and regional economic stratification shape emerging middle-class civic expectations and consumption resilience.",
-        "zh": "运用 R 语言与 Excel 构建多期计量模型，考察教育获得、城市资产配置与区域经济分层如何重塑新兴中产群体的公共诉求与消费韧性。"
+        "en": "Quantitative survey synthesis (Ningbo, Changsha n=322 parents, and national consumer panels) analyzing why China's rapid first-generation middle class (3% → 50.8%) preserves Confucian educational stewardship and state legitimacy.",
+        "zh": "综合宁波、长沙（n=322 家长访谈）与全国中产消费调查数据，剖析中国第一代中产（3% → 50.8%）如何在消费全球化的同时保持儒家家庭伦理与本土制度认同。"
       },
       "methods": {
-        "en": ["R Econometric Regression", "Survey Harmonization", "Stratification Modeling"],
-        "zh": ["R 计量回归模型", "多期问卷数据校准", "社会分层建模"]
+        "en": ["Survey Synthesis", "R / Excel Analysis", "Modernization Critique"],
+        "zh": ["多源调查综合", "R / Excel 定量分析", "现代化理论检视"]
       }
     },
     {
       "id": "bay-delta-governance",
-      "year": "2023",
+      "slug": "costs-of-war",
+      "year": "2026",
       "venue": {
-        "en": "Environment California · Policy Coordination",
-        "zh": "Environment California · 环境监管协调项目"
+        "en": "Environment California · Regulatory & Habitat Governance",
+        "zh": "Environment California · 流域监管与栖息地治理"
       },
       "title": {
-        "en": "Bay-Delta Protected-Area & Endangered Habitat Governance",
-        "zh": "加州海湾三角洲保护区与濒危栖息地协同治理"
+        "en": "Bay-Delta Protected-Area & Endangered Delta Smelt Governance",
+        "zh": "加州海湾三角洲保护区与濒危 Delta Smelt 栖息地协同治理"
       },
       "abstract": {
-        "en": "Regulatory mapping and multi-stakeholder coalition briefs tracking California state water-rights filings, delta wetland preservation statutes, and legislative oversight along the Sacramento–San Joaquin Bay-Delta.",
-        "zh": "系统追踪萨克拉门托-圣华金河口三角洲的州级水权备案、湿地保护法规与立法监督动态，形成多利益相关方环保联盟简报。"
+        "en": "Multi-stakeholder policy outreach and regulatory analysis targeting California state environmental and resource agencies on Sacramento–San Joaquin Bay-Delta protected-area and endangered Delta Smelt habitat standards.",
+        "zh": "针对加州环境与资源监管机构开展萨克拉门托-圣华金河口三角洲保护区法规追踪、生态影响梳理及保护联盟行动简报撰写。"
       },
       "methods": {
-        "en": ["Statutory Mapping", "Stakeholder Coalition", "Legislative Briefings"],
-        "zh": ["州级法规测绘", "利益相关方协同", "立法简报撰写"]
-      }
-    },
-    {
-      "id": "maritime-industrial-shifts",
-      "year": "2022",
-      "venue": {
-        "en": "UC Davis Brick Seminar · Geopolitical Economy",
-        "zh": "UC Davis Brick Seminar · 地缘政治经济研究"
-      },
-      "title": {
-        "en": "Maritime Industrial Shifts & Geopolitical Security",
-        "zh": "海事工业格局变迁与地缘安全架构"
-      },
-      "abstract": {
-        "en": "Comparative historical and strategic study tracing global shipbuilding consolidation, port logistics choke points, and state maritime industrial policy across East Asia and the Atlantic.",
-        "zh": "从比较历史与战略视角梳理东亚及大西洋地区造船工业集中度演变、关键港口物流咽喉及国家海事产业政策的互动关系。"
-      },
-      "methods": {
-        "en": ["Geopolitical Economy", "Industrial Policy History", "Choke-Point Analysis"],
-        "zh": ["地缘政治经济学", "产业政策史", "航运咽喉分析"]
+        "en": ["Statutory Mapping", "Stakeholder Coalition", "Habitat Conservation"],
+        "zh": ["州级法规测绘", "利益相关方协同", "濒危栖息地保护"]
       }
     }
   ]
