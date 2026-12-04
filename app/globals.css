@@ -3,11 +3,11 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  --font-display: var(--font-display), var(--font-serif-sc), Georgia, "Songti SC", serif;
-  --font-serif: var(--font-display), var(--font-serif-sc), Georgia, "Songti SC", serif;
-  --font-sans: var(--font-sans-body), -apple-system, BlinkMacSystemFont, "PingFang SC",
+  --font-display: "Instrument Serif", "Noto Serif SC", Georgia, "Songti SC", serif;
+  --font-serif: "Instrument Serif", "Noto Serif SC", Georgia, "Songti SC", serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC",
     "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
-  --font-mono: var(--font-mono-code), ui-monospace, Consolas, Menlo, monospace;
+  --font-mono: "JetBrains Mono", ui-monospace, Consolas, Menlo, monospace;
 }
 
 :root {
