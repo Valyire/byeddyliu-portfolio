@@ -1,34 +1,39 @@
 import type { MetadataRoute } from "next";
 import { siteConfig } from "@/config/site";
-import { getAllDispatchPosts } from "@/lib/dispatch";
+import researchData from "@/data/research.json";
+import venturesData from "@/data/ventures.json";
+import labData from "@/data/lab.json";
+import { getAllNotes } from "@/lib/notes";
 
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = siteConfig.siteUrl.replace(/\/$/, "");
-  const posts = getAllDispatchPosts();
+  const now = new Date();
 
-  const staticRoutes: MetadataRoute.Sitemap = [
-    {
-      url: `${baseUrl}/`,
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 1,
-    },
-    {
-      url: `${baseUrl}/dispatch/`,
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
+  const staticPaths = [
+    "/",
+    "/research/",
+    "/research/papers/",
+    "/ventures/",
+    "/lab/",
+    "/notes/",
+    "/notes/essays/",
+    "/notes/curations/",
+    "/about/",
   ];
 
-  const postRoutes: MetadataRoute.Sitemap = posts.map((post) => ({
-    url: `${baseUrl}/dispatch/${post.slug}/`,
-    lastModified: post.date ? new Date(post.date) : new Date(),
-    changeFrequency: "monthly",
-    priority: 0.8,
-  }));
+  const dynamicPaths = [
+    ...researchData.caseStudies.map((c) => `/research/${c.slug}/`),
+    ...venturesData.projects.map((p) => `/ventures/${p.slug}/`),
+    ...labData.artifacts.map((a) => `/lab/${a.slug}/`),
+    ...getAllNotes().map((n) => `/notes/essays/${n.slug}/`),
+  ];
 
-  return [...staticRoutes, ...postRoutes];
+  return [...staticPaths, ...dynamicPaths].map((routePath) => ({
+    url: `${baseUrl}${routePath}`,
+    lastModified: now,
+    changeFrequency: routePath === "/" ? "weekly" : "monthly",
+    priority: routePath === "/" ? 1 : 0.8,
+  }));
 }

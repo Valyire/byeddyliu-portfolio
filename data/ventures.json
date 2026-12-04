@@ -1,0 +1,181 @@
+{
+  "overview": {
+    "eyebrow": { "en": "02 / VENTURES & FIELDWORK", "zh": "02 / 商业实践与田野调研" },
+    "title": {
+      "en": "Cross-Border Systems, Primary Fieldwork & Operational Execution",
+      "zh": "跨境系统构建、一线产业田野与跨国交付实践"
+    },
+    "subtitle": {
+      "en": "Building durable trust networks, conducting primary consumer and founder fieldwork across North America, and coordinating physical medical logistics in Central Africa.",
+      "zh": "横跨美英高校与硅谷湾区及非洲刚果的实地商业构建、田野调研与供应链协同实践。"
+    },
+    "coverImage": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=80"
+  },
+  "projects": [
+    {
+      "slug": "ucircle",
+      "index": "01",
+      "category": { "en": "Cross-Border Platform", "zh": "跨境校园平台" },
+      "title": {
+        "en": "Ucircle Cross-Border Platform",
+        "zh": "Ucircle 跨境学生生态与商业网络"
+      },
+      "tagline": {
+        "en": "0-to-1 verified student infrastructure spanning 7 US universities and UCL, built around organic search compounding and local commercial partnerships.",
+        "zh": "从 0 到 1 搭建覆盖美国 7 所高校及伦敦大学学院（UCL）的实名学生社区，依托自然搜索复利与本地商业化实现生态闭环。"
+      },
+      "period": "2021 – 2025",
+      "location": {
+        "en": "7 US Campuses & London (UCL)",
+        "zh": "美国 7 所高校 & 英国伦敦 (UCL)"
+      },
+      "coverImage": "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=1800&q=80",
+      "highlights": [
+        {
+          "value": "15,000+",
+          "label": { "en": "Verified Campus Users", "zh": "学术邮箱实名认证用户" }
+        },
+        {
+          "value": "97.41%",
+          "label": { "en": "Organic Traffic Share", "zh": "自然搜索与裂变流量占比" }
+        },
+        {
+          "value": "100+",
+          "label": { "en": "Boston & London Merchants", "zh": "波士顿与伦敦商业体合作" }
+        }
+      ],
+      "sections": [
+        {
+          "heading": {
+            "en": "Trust Architecture as the Primary Moat",
+            "zh": "以学术邮箱实名门槛构筑社区信任护城河"
+          },
+          "body": {
+            "en": "Overseas student ecosystems routinely fail when grey-market brokers flood open channels. At Ucircle, every account passed mandatory .edu or .ac.uk email verification before accessing subleasing, peer Q&A, or city-level survival guides—turning a fragmented newcomer audience into a verified, multi-cohort community across seven US campuses and UCL.",
+            "zh": "海外留学生社群最常因灰产中介泛滥而失去信任。Ucircle 在底层设计中强制要求通过 .edu 或 .ac.uk 学术邮箱认证，方可进入转租、选课互助与城市落地指南板块，从而将松散的新生流量沉淀为横跨美英 8 校的高信任度实名网络。"
+          }
+        },
+        {
+          "heading": {
+            "en": "Compounding Search Discovery & Offline Commercialization",
+            "zh": "自然搜索复利与本地 B2B 商业闭环"
+          },
+          "body": {
+            "en": "By structuring arrival guides around recurring seasonal search intent—housing, banking, telecommunications, and course selection—the platform achieved 97.41% organic acquisition without paid dependency. That engaged student graph later anchored standardized onboarding and retention partnerships with over 100 commercial merchants across Boston and London.",
+            "zh": "围绕新生行前租房、开户、通信与选课等高频长尾检索意图沉淀结构化内容，使平台实现了 97.41% 的自然流量获取。基于高度活跃的真实校园需求，团队进一步在波士顿与伦敦构建起覆盖 100+ 本地商户的标准化联名合作与核销商业体系。"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "fieldwork",
+      "index": "02",
+      "category": { "en": "Primary Fieldwork", "zh": "产业田野调研" },
+      "title": {
+        "en": "North America & Bay Area Fieldwork",
+        "zh": "北美消费与旧金山湾区 AI 产业田野"
+      },
+      "tagline": {
+        "en": "Primary consumer research in North America packaged food, Bay Area commercial dining economics, and first-hand founder interviews across the San Francisco AI ecosystem.",
+        "zh": "横跨北美预包装食品消费一线调研、湾区商业餐饮供应链分析与旧金山湾区 AI 创始人一手深度访谈。"
+      },
+      "period": "2024 – 2025",
+      "location": {
+        "en": "San Francisco Bay Area & North America",
+        "zh": "旧金山湾区与北美多城"
+      },
+      "coverImage": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1800&q=80",
+      "highlights": [
+        {
+          "value": "Primary",
+          "label": { "en": "Founder & Operator Interviews", "zh": "一线创始人结构化访谈" }
+        },
+        {
+          "value": "FDA / Retail",
+          "label": { "en": "Cross-Border Food Compliance", "zh": "北美商超准入与合规拆解" }
+        },
+        {
+          "value": "Unit Econ",
+          "label": { "en": "AI & Dining Margin Analysis", "zh": "AI 推理与线下门店毛利模型" }
+        }
+      ],
+      "sections": [
+        {
+          "heading": {
+            "en": "San Francisco Bay Area AI Ecosystem Interviews",
+            "zh": "旧金山湾区 AI 生态一手创始人访谈"
+          },
+          "body": {
+            "en": "Conducted structured primary interviews with Bay Area AI founders and product operators to diagnose why promising pilots stall before enterprise procurement. Across interviews, security audit readiness, unhedged inference gross margins, and integration into systems of record mattered far more than raw model benchmarks.",
+            "zh": "通过对旧金山湾区多位 AI 初创创始人及核心运营者开展一对一田野访谈，系统剖析了产品在 30 天 POC 试点后卡在企业正式采购环节的深层原因：数据零留存承诺、推理毛利结构及对核心业务流系统的深度嵌入，远比单一模型跑分更具决定性。"
+          }
+        },
+        {
+          "heading": {
+            "en": "North America Packaged-Food & Bay Area Dining Economics",
+            "zh": "北美预包装食品消费与湾区餐饮供应链研究"
+          },
+          "body": {
+            "en": "Mapped consumer willingness-to-pay, ethnic-to-mainstream retail shelf transitions, and FDA labeling hurdles for cross-border packaged-food brands alongside unit-level labor, commissary, and foot-traffic diagnostics for Bay Area commercial dining operators.",
+            "zh": "针对跨太平洋预包装食品进入北美商超渠道的路径开展消费者一线调研，厘清 FDA 标签规范与冷链/常温渠道毛利分配；同时深入湾区商业餐饮一线，拆解中央厨房供应链、人力成本结构与商圈坪效逻辑。"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "dheafrica",
+      "index": "03",
+      "category": { "en": "Global Supply Chain", "zh": "跨国供应链协同" },
+      "title": {
+        "en": "DHEAfrica Medical Supply-Chain Initiative",
+        "zh": "DHEAfrica 跨国医疗物资供应链项目"
+      },
+      "tagline": {
+        "en": "Cross-institutional partnership linking UC Davis student and faculty entities with NGO DHEAfrica through on-site clinic assessments in Brazzaville and end-to-end freight execution.",
+        "zh": "联动加州大学戴维斯分校校内机构与非政府组织 DHEAfrica，深入刚果共和国布拉柴维尔开展诊所实地评估并完成跨国清关与货运交付。"
+      },
+      "period": "2022 – 2023",
+      "location": {
+        "en": "Davis, CA ↔ Brazzaville, Republic of the Congo",
+        "zh": "美国戴维斯 ↔ 刚果共和国布拉柴维尔"
+      },
+      "coverImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1800&q=80",
+      "highlights": [
+        {
+          "value": "Brazzaville",
+          "label": { "en": "On-Site Clinic Assessments", "zh": "布拉柴维尔诊所实地评估" }
+        },
+        {
+          "value": "Customs",
+          "label": { "en": "Cross-Border Freight & Clearance", "zh": "跨国海空运与清关合规" }
+        },
+        {
+          "value": "Multi-Org",
+          "label": { "en": "UC Davis ↔ DHEAfrica Alignment", "zh": "高校与国际 NGO 跨区协同" }
+        }
+      ],
+      "sections": [
+        {
+          "heading": {
+            "en": "Field Assessment Before Procurement",
+            "zh": "先田野、后采购：布拉柴维尔一线需求校准"
+          },
+          "body": {
+            "en": "Medical aid shipments often fail when equipment arrives incompatible with local clinic voltage, sterilization infrastructure, or spare-part availability. Working directly with DHEAfrica, on-site clinic assessments in Brazzaville established strict hardware and consumable specifications prior to US sourcing.",
+            "zh": "跨国医疗援助常因设备电压、消毒条件或耗材配件不匹配而在落地后闲置。项目团队与 DHEAfrica 协作，先在布拉柴维尔当地诊所完成基础设施与一线临床需求勘察，再反向锁定北美采购清单。"
+          }
+        },
+        {
+          "heading": {
+            "en": "Customs Documentation & Accountability Protocols",
+            "zh": "跨时区采购核验与国际清关执行"
+          },
+          "body": {
+            "en": "Coordinated institutional compliance across UC Davis partners, freight forwarders, and destination customs authorities—standardizing donor manifests, commercial invoices, and handover logs so every crate cleared port and reached its designated clinic intact.",
+            "zh": "统筹协调 UC Davis 校内协作单元、国际货代与目的港清关合规文件，建立标准化的捐赠清单、商业发票与签收台账，确保跨国医疗物资完整清关并交付至指定社区诊所。"
+          }
+        }
+      ]
+    }
+  ]
+}

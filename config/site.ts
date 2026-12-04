@@ -3,25 +3,28 @@ export type BilingualText = {
   zh: string;
 };
 
+export interface NavChildItem {
+  id: string;
+  href: string;
+  label: BilingualText;
+  caption?: BilingualText;
+}
+
 export interface NavItem {
+  id: string;
+  href: string;
+  label: BilingualText;
+  children?: NavChildItem[];
+}
+
+export interface HomePortal {
   id: string;
   index: string;
   href: string;
-  label: BilingualText;
-}
-
-export interface AdvisoryTrack {
-  id: "track-a" | "track-b";
-  code: string;
-  badge: BilingualText;
+  imageUrl: string;
   title: BilingualText;
   subtitle: BilingualText;
-  highlights: {
-    en: string[];
-    zh: string[];
-  };
-  cta: BilingualText;
-  accent: "crimson" | "gold";
+  kicker: BilingualText;
 }
 
 export interface SiteConfig {
@@ -30,48 +33,29 @@ export interface SiteConfig {
   heroImageUrl: string;
   person: {
     name: BilingualText;
+    shortBrand: string;
+    heroTitle: string;
     brandDisplay: string;
-    monogram: string;
+    baseLocation: BilingualText;
     positioning: BilingualText;
-    credentials: {
-      en: string[];
-      zh: string[];
-    };
-    heroTagline: BilingualText;
-    heroHeadline: BilingualText;
-    heroSubheadline: BilingualText;
-    statusPill: BilingualText;
-    availabilityBadge: BilingualText;
-    locationTag: BilingualText;
   };
+  marquee: {
+    en: string;
+    zh: string;
+  };
+  portals: HomePortal[];
   contacts: {
     email: string;
-    secondaryEmail: string;
     linkedin: string;
     linkedinLabel: string;
-    /**
-     * Anti-scraper phone tuples: never rendered as plaintext in SSR HTML.
-     * Assembled client-side only after explicit click-to-reveal.
-     */
-    phones: {
-      cn: {
-        label: BilingualText;
-        parts: readonly [string, string, string, string];
-      };
-      us: {
-        label: BilingualText;
-        parts: readonly [string, string, string, string];
-      };
-    };
   };
   downloads: {
     cvEnUrl: string;
     cvZhUrl: string;
-    portfolioUrl: string;
   };
   /**
    * Paste your live Esri ArcGIS StoryMaps embed URL here (e.g. "https://storymaps.arcgis.com/stories/...")
-   * Leave empty "" to render the interactive 3-Part executive spatial preview fallback.
+   * Leave empty "" to render the interactive 3-Part spatial chapter preview.
    */
   arcgisEmbedUrl: string;
   /**
@@ -81,7 +65,6 @@ export interface SiteConfig {
   web3formsAccessKey: string;
   web3formsEndpoint: string;
   nav: NavItem[];
-  advisoryTracks: AdvisoryTrack[];
   seo: {
     title: string;
     ogTitle: string;
@@ -105,195 +88,264 @@ export const siteConfig: SiteConfig = {
       en: "Haoyi (Eddy) Liu",
       zh: "刘浩一",
     },
+    shortBrand: "Eddy Liu",
+    heroTitle: "Eddy Liu · 刘浩一",
     brandDisplay: "Haoyi (Eddy) Liu · 刘浩一",
-    monogram: "EL",
+    baseLocation: {
+      en: "APAC & North America",
+      zh: "亚太与北美",
+    },
     positioning: {
-      en: "Bilingual Cross-Border Growth Strategist & Market/Policy Intelligence Consultant | Brown University MPA | UC Davis BA (IR) | Ucircle Co-Founder & Equity Partner",
-      zh: "中英双语跨境增长策略师 & 市场与政策情报顾问 | 布朗大学 MPA | 加州大学戴维斯分校国际关系学士 | Ucircle 联合创始人及权益合伙人",
-    },
-    credentials: {
-      en: [
-        "Brown University MPA",
-        "UC Davis BA (IR)",
-        "Ucircle Co-Founder & Equity Partner",
-      ],
-      zh: [
-        "布朗大学公共事务硕士 (MPA)",
-        "UC Davis 国际关系学士",
-        "Ucircle 联合创始人 & 权益合伙人",
-      ],
-    },
-    heroTagline: {
-      en: "Haoyi (Eddy) Liu · 刘浩一 — Cross-Border Growth Strategy, Market & Spatial Intelligence.",
-      zh: "刘浩一 · Haoyi (Eddy) Liu — 跨境增长策略、市场情报与空间数据叙事。",
-    },
-    heroHeadline: {
-      en: "Bridging Cross-Border Growth Funnels, Policy Intelligence & Geospatial Storytelling.",
-      zh: "连接跨境商业增长漏斗、政策情报分析与空间数据叙事。",
-    },
-    heroSubheadline: {
-      en: "From 0-to-1 scaling 15,000+ verified overseas users and 97.41% organic acquisition funnels to Capitol Hill policy briefs, Esri ArcGIS StoryMaps, and Bay Area AI ecosystem due diligence.",
-      zh: "兼具从0到1构建15,000+真实海外用户生态与97.41%自然流量增长引擎的实战操盘经验，以及国会山政策简报、Esri ArcGIS 空间叙事与硅谷 AI 生态一手尽调能力。",
-    },
-    statusPill: {
-      en: "HK TTPS Visa Approved (No Sponsorship Required)",
-      zh: "香港高才通（TTPS）签证已获批（无需雇主担保）",
-    },
-    availabilityBadge: {
-      en: "HK TTPS Visa Approved · Available in 1 Week",
-      zh: "香港高才通已获批 · 1周内可到岗",
-    },
-    locationTag: {
-      en: "Hong Kong · Greater Bay Area · Global Remote",
-      zh: "中国香港 · 大湾区 · 全球远程协同",
+      en: "Policy Researcher, AI Builder & Cross-Border Strategist — APAC & North America",
+      zh: "政策研究者、AI 构建者与跨境策略师 — 亚太与北美",
     },
   },
+  marquee: {
+    en: "POLICY & EMPIRICAL RESEARCH  ·  AI & OSINT TOOLING  ·  CROSS-BORDER VENTURES  ·  APAC & NORTH AMERICA",
+    zh: "实证与公共政策研究  ·  AI 与开源情报工具  ·  跨境商业与社群实践  ·  亚太与北美",
+  },
+  portals: [
+    {
+      id: "research",
+      index: "01 /",
+      href: "/research",
+      kicker: { en: "Empirical & Spatial Policy", zh: "实证政策与空间研究" },
+      title: { en: "Research", zh: "学术与政策研究" },
+      subtitle: {
+        en: "Spatial conflict cartography at Brown Watson Institute alongside quantitative environmental and industrial policy archives.",
+        zh: "布朗大学沃森研究所空间叙事地图，以及环境治理、供应链与宏观实证研究档案。",
+      },
+      imageUrl:
+        "https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1800&q=80",
+    },
+    {
+      id: "ventures",
+      index: "02 /",
+      href: "/ventures",
+      kicker: { en: "Platforms & Fieldwork", zh: "商业实践与田野调研" },
+      title: { en: "Ventures", zh: "商业实践与田野" },
+      subtitle: {
+        en: "Cross-border community systems across 7 US campuses and UCL, Bay Area ecosystem interviews, and Congo supply-chain coordination.",
+        zh: "横跨美英高校的 Ucircle 跨境生态、旧金山湾区产业田野访谈及刚果医疗供应链协调。",
+      },
+      imageUrl:
+        "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=80",
+    },
+    {
+      id: "lab",
+      index: "03 /",
+      href: "/lab",
+      kicker: { en: "Software & Craft", zh: "工具构建与空间工艺" },
+      title: { en: "Lab", zh: "数字实验室" },
+      subtitle: {
+        en: "Diplosync for IR synthesis, OSINT Nexus intelligence workflows, and editorial craft across spatial and academic journals.",
+        zh: "面向国际关系研究的 Diplosync、OSINT Nexus 开源情报工作流及空间出版工艺。",
+      },
+      imageUrl:
+        "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1800&q=80",
+    },
+    {
+      id: "notes",
+      index: "04 /",
+      href: "/notes",
+      kicker: { en: "Essays & Marginalia", zh: "随笔、书评与策展" },
+      title: { en: "Notes", zh: "随笔与阅读策展" },
+      subtitle: {
+        en: "Bilingual long-form essays from North America and APAC fieldwork alongside museum reflections and strategy marginalia.",
+        zh: "来自北美与亚太田野的双语随笔、艺术展览笔记、博弈论框架与个人阅读书目。",
+      },
+      imageUrl:
+        "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1800&q=80",
+    },
+  ],
   contacts: {
     email: "hello@byeddyliu.com",
-    secondaryEmail: "toread001s@gmail.com",
     linkedin: "https://linkedin.com/in/Liuhy20",
     linkedinLabel: "linkedin.com/in/Liuhy20",
-    phones: {
-      cn: {
-        label: { en: "CN Mobile / WeChat", zh: "中国内地手机 / 微信" },
-        parts: ["+86", "188", "6751", "4971"],
-      },
-      us: {
-        label: { en: "US Direct", zh: "美国直线" },
-        parts: ["+1", "814", "954", "9079"],
-      },
-    },
   },
   downloads: {
-    // Place your exported PDF files inside /public/docs/ or paste external CDN/Drive links
     cvEnUrl: "/docs/Haoyi-Liu-CV-EN.pdf",
     cvZhUrl: "/docs/Haoyi-Liu-CV-ZH.pdf",
-    portfolioUrl: "/docs/Haoyi-Liu-Executive-Brief.pdf",
   },
   arcgisEmbedUrl: ARCGIS_EMBED_URL,
   web3formsAccessKey: WEB3FORMS_ACCESS_KEY,
   web3formsEndpoint: WEB3FORMS_ENDPOINT,
   nav: [
     {
-      id: "dashboard",
-      index: "01",
-      href: "/#dashboard",
-      label: { en: "Profile", zh: "履历与实证" },
+      id: "research",
+      href: "/research",
+      label: { en: "Research", zh: "研究" },
+      children: [
+        {
+          id: "costs-of-war",
+          href: "/research/costs-of-war",
+          label: {
+            en: "Costs of War & Spatial GIS",
+            zh: "战争代价项目与空间 GIS",
+          },
+          caption: {
+            en: "Brown Watson Institute · ArcGIS StoryMap",
+            zh: "布朗大学沃森研究所 · 空间故事地图",
+          },
+        },
+        {
+          id: "papers",
+          href: "/research/papers",
+          label: {
+            en: "Empirical Papers & Policy",
+            zh: "实证论文与政策档案",
+          },
+          caption: {
+            en: "CSA 2023, R Econometrics & Bay-Delta",
+            zh: "CSA 会议论文、R 计量与加州流域治理",
+          },
+        },
+        {
+          id: "agenda",
+          href: "/research#agenda",
+          label: { en: "Research Agenda", zh: "核心研究议程" },
+          caption: {
+            en: "Environmental governance & green infrastructure",
+            zh: "环境治理、绿色基建与跨区域实证政策",
+          },
+        },
+      ],
     },
     {
-      id: "playbooks",
-      index: "02",
-      href: "/#playbooks",
-      label: { en: "Playbooks", zh: "增长操盘" },
+      id: "ventures",
+      href: "/ventures",
+      label: { en: "Ventures", zh: "实践" },
+      children: [
+        {
+          id: "ucircle",
+          href: "/ventures/ucircle",
+          label: {
+            en: "Ucircle Cross-Border Platform",
+            zh: "Ucircle 跨境校园平台",
+          },
+          caption: {
+            en: "7 US campuses & UCL · 15,000+ verified users",
+            zh: "美英 8 校网络 · 15,000+ 实名用户",
+          },
+        },
+        {
+          id: "fieldwork",
+          href: "/ventures/fieldwork",
+          label: {
+            en: "NA & Bay Area Fieldwork",
+            zh: "北美消费与湾区 AI 田野",
+          },
+          caption: {
+            en: "Packaged food research & AI founder interviews",
+            zh: "北美快消研究与旧金山 AI 创始人访谈",
+          },
+        },
+        {
+          id: "dheafrica",
+          href: "/ventures/dheafrica",
+          label: {
+            en: "DHEAfrica Supply Chain",
+            zh: "DHEAfrica 跨国医疗供应链",
+          },
+          caption: {
+            en: "UC Davis & Brazzaville clinic execution",
+            zh: "戴维斯分校与刚果布拉柴维尔医疗项目",
+          },
+        },
+      ],
     },
     {
-      id: "spatial",
-      index: "03",
-      href: "/#spatial",
-      label: { en: "Spatial", zh: "空间与情报" },
+      id: "lab",
+      href: "/lab",
+      label: { en: "Lab", zh: "实验室" },
+      children: [
+        {
+          id: "diplosync",
+          href: "/lab/diplosync",
+          label: {
+            en: "Diplosync (IR AI Platform)",
+            zh: "Diplosync 国际关系 AI 平台",
+          },
+          caption: {
+            en: "Search-grounded geopolitical synthesis",
+            zh: "基于检索增强的地缘研究与写作流",
+          },
+        },
+        {
+          id: "osint-nexus",
+          href: "/lab/osint-nexus",
+          label: { en: "OSINT Nexus", zh: "OSINT Nexus 开源情报" },
+          caption: {
+            en: "Global financial, security & social signals",
+            zh: "全球金融、安全与社会动态追踪代理",
+          },
+        },
+        {
+          id: "artifacts",
+          href: "/lab/artifacts",
+          label: {
+            en: "Spatial & Editorial Craft",
+            zh: "空间叙事与学术编辑工艺",
+          },
+          caption: {
+            en: "Esri ArcGIS & peer-reviewed editorial work",
+            zh: "Esri ArcGIS 制图与同行评审期刊编务",
+          },
+        },
+      ],
     },
     {
-      id: "dispatch",
-      index: "04",
-      href: "/dispatch",
-      label: { en: "Dispatch", zh: "深度专栏" },
+      id: "notes",
+      href: "/notes",
+      label: { en: "Notes", zh: "随笔" },
+      children: [
+        {
+          id: "essays",
+          href: "/notes/essays",
+          label: { en: "Essays & Book Reviews", zh: "随笔与深度书评" },
+          caption: {
+            en: "Bilingual MDX long-form dispatches",
+            zh: "田野观察、空间叙事与思想札记",
+          },
+        },
+        {
+          id: "curations",
+          href: "/notes/curations",
+          label: { en: "Curations & Marginalia", zh: "策展、艺评与书单" },
+          caption: {
+            en: "Art exhibitions, systems & reading list",
+            zh: "艺术与展览、博弈策略及个人阅读书单",
+          },
+        },
+      ],
     },
     {
-      id: "advisory",
-      index: "05",
-      href: "/#advisory",
-      label: { en: "Advisory", zh: "合作矩阵" },
-    },
-  ],
-  advisoryTracks: [
-    {
-      id: "track-a",
-      code: "TRACK A",
-      badge: {
-        en: "HK TTPS Approved · 1-Week Onboarding",
-        zh: "香港高才通已获批 · 1周内到岗",
-      },
-      title: {
-        en: "Full-Time Strategic, Growth & Public Affairs Roles",
-        zh: "全职战略、跨境增长及公共事务/市场情报岗位",
-      },
-      subtitle: {
-        en: "Hong Kong / Greater Bay Area / Global Hybrid",
-        zh: "中国香港 / 粤港澳大湾区 / 全球混合办公",
-      },
-      highlights: {
-        en: [
-          "Cross-border user acquisition, funnel architecture & high-ticket conversion SOPs",
-          "Public affairs, regulatory intelligence, ESG policy & executive briefings",
-          "Zero visa sponsorship friction — immediate Hong Kong work authorization",
-        ],
-        zh: [
-          "擅长跨境增长漏斗架构、自然流量 SEO 与高客单私域转化 SOP",
-          "具备公共事务、合规政策情报、ESG 实证研究与高管简报输出能力",
-          "持有香港高才通签证，无需雇主担保，可 1 周内快速入职",
-        ],
-      },
-      cta: {
-        en: "Schedule Executive Interview",
-        zh: "预约高管面试 / 岗位沟通",
-      },
-      accent: "crimson",
-    },
-    {
-      id: "track-b",
-      code: "TRACK B",
-      badge: {
-        en: "Project & Retainer Advisory",
-        zh: "独立项目制 / 顾问制合作",
-      },
-      title: {
-        en: "Cross-Border GTM, OSINT Due Diligence & ArcGIS Data Storytelling",
-        zh: "跨境 GTM 出海咨询、开源情报尽调与 ArcGIS 空间数据叙事",
-      },
-      subtitle: {
-        en: "For Founders, Venture Funds, Think Tanks & Education Brands",
-        zh: "面向出海品牌、风险投资基金、研究智库及国际教育机构",
-      },
-      highlights: {
-        en: [
-          "HK Mandarin & North America GTM playbooks, Xiaohongshu & WeCom MQL architecture",
-          "Primary founder interviews, AI/consumer competitive mapping & regulatory risk briefs",
-          "Executive Esri ArcGIS StoryMaps & board-ready policy/market visualization",
-        ],
-        zh: [
-          "香港及北美市场 GTM 策略、小红书搜索拦截与企微 MQL 筛客系统搭建",
-          "AI 及消费赛道一手创始人访谈、竞品矩阵与 FDA/跨境合规风控简报",
-          "Esri ArcGIS StoryMaps 交互式空间叙事与决策层可视化报告定制",
-        ],
-      },
-      cta: {
-        en: "Scope an Advisory Mandate",
-        zh: "发起项目合作 / 咨询委托",
-      },
-      accent: "gold",
+      id: "about",
+      href: "/about",
+      label: { en: "About", zh: "关于" },
     },
   ],
   seo: {
     title:
-      "By Eddy Liu | Cross-Border Growth Strategy, Market & Spatial Intelligence",
+      "By Eddy Liu | Policy Researcher, AI Builder & Cross-Border Strategist",
     ogTitle:
-      "By Eddy Liu | Cross-Border Growth Strategy, Market & Spatial Intelligence",
+      "By Eddy Liu | Policy Researcher, AI Builder & Cross-Border Strategist",
     description:
-      "Haoyi (Eddy) Liu (刘浩一) — Bilingual Cross-Border Growth Strategist & Market/Policy Intelligence Consultant. Brown University MPA, UC Davis BA (IR), Ucircle Co-Founder & Equity Partner. HK TTPS Visa Approved.",
+      "Haoyi (Eddy) Liu (刘浩一) — Policy Researcher, AI Builder & Cross-Border Strategist based across APAC & North America. Brown University MPA & UC Davis BA.",
     keywords: [
       "By Eddy Liu",
       "byeddyliu.com",
-      "Haoyi Liu",
       "Eddy Liu",
+      "Haoyi Liu",
       "刘浩一",
-      "Cross-Border Growth Strategist",
-      "Policy Intelligence",
-      "Spatial Intelligence",
+      "Policy Researcher",
+      "AI Builder",
+      "Cross-Border Strategist",
       "Brown University MPA",
       "UC Davis",
-      "Ucircle",
-      "HK TTPS",
-      "ArcGIS StoryMaps",
+      "Diplosync",
+      "OSINT Nexus",
+      "Costs of War",
     ],
   },
 };

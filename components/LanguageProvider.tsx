@@ -4,7 +4,6 @@ import React, { createContext, useContext, useEffect, useState } from "react";
 
 export type Lang = "en" | "zh";
 export type Theme = "dark" | "light";
-export type TrackChoice = "track-a" | "track-b";
 
 interface LanguageContextValue {
   lang: Lang;
@@ -12,10 +11,6 @@ interface LanguageContextValue {
   toggleLang: () => void;
   theme: Theme;
   toggleTheme: () => void;
-  contactOpen: boolean;
-  contactTrack: TrackChoice;
-  openContactModal: (track?: TrackChoice) => void;
-  closeContactModal: () => void;
 }
 
 const LanguageContext = createContext<LanguageContextValue | undefined>(
@@ -25,8 +20,6 @@ const LanguageContext = createContext<LanguageContextValue | undefined>(
 export function LanguageProvider({ children }: { children: React.ReactNode }) {
   const [lang, setLangState] = useState<Lang>("en");
   const [theme, setThemeState] = useState<Theme>("light");
-  const [contactOpen, setContactOpen] = useState(false);
-  const [contactTrack, setContactTrack] = useState<TrackChoice>("track-a");
 
   useEffect(() => {
     try {
@@ -68,15 +61,6 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
     }
   };
 
-  const openContactModal = (track: TrackChoice = "track-a") => {
-    setContactTrack(track);
-    setContactOpen(true);
-  };
-
-  const closeContactModal = () => {
-    setContactOpen(false);
-  };
-
   return (
     <LanguageContext.Provider
       value={{
@@ -85,10 +69,6 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
         toggleLang,
         theme,
         toggleTheme,
-        contactOpen,
-        contactTrack,
-        openContactModal,
-        closeContactModal,
       }}
     >
       {children}

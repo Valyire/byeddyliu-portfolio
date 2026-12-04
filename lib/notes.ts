@@ -9,7 +9,7 @@ export interface TocItem {
   level: 2 | 3;
 }
 
-export interface DispatchPostMeta {
+export interface NoteMeta {
   slug: string;
   title_en: string;
   title_zh: string;
@@ -22,14 +22,14 @@ export interface DispatchPostMeta {
   featured: boolean;
 }
 
-export interface DispatchPost extends DispatchPostMeta {
+export interface NoteArticle extends NoteMeta {
   contentEn: string;
   contentZh: string;
   tocEn: TocItem[];
   tocZh: TocItem[];
 }
 
-const DISPATCH_DIR = path.join(process.cwd(), "content", "dispatch");
+const NOTES_DIR = path.join(process.cwd(), "content", "notes");
 
 function extractToc(markdown: string): TocItem[] {
   const slugger = new GithubSlugger();
@@ -91,9 +91,9 @@ function splitBilingualContent(rawBody: string): {
   };
 }
 
-function parsePostFile(fileName: string): DispatchPost {
+function parseNoteFile(fileName: string): NoteArticle {
   const slug = fileName.replace(/\.mdx?$/, "");
-  const fullPath = path.join(DISPATCH_DIR, fileName);
+  const fullPath = path.join(NOTES_DIR, fileName);
   const fileContents = fs.readFileSync(fullPath, "utf8");
   const { data, content } = matter(fileContents);
   const { contentEn, contentZh } = splitBilingualContent(content);
@@ -103,8 +103,8 @@ function parsePostFile(fileName: string): DispatchPost {
     title_en: String(data.title_en ?? slug),
     title_zh: String(data.title_zh ?? data.title_en ?? slug),
     date: String(data.date ?? ""),
-    category: String(data.category ?? "Insights"),
-    category_zh: String(data.category_zh ?? data.category ?? "深度洞察"),
+    category: String(data.category ?? "Essay"),
+    category_zh: String(data.category_zh ?? data.category ?? "随笔"),
     summary_en: String(data.summary_en ?? ""),
     summary_zh: String(data.summary_zh ?? data.summary_en ?? ""),
     readingTime: String(data.readingTime ?? "5 min"),
@@ -116,14 +116,14 @@ function parsePostFile(fileName: string): DispatchPost {
   };
 }
 
-export function getAllDispatchPosts(): DispatchPostMeta[] {
-  if (!fs.existsSync(DISPATCH_DIR)) return [];
+export function getAllNotes(): NoteMeta[] {
+  if (!fs.existsSync(NOTES_DIR)) return [];
   const files = fs
-    .readdirSync(DISPATCH_DIR)
+    .readdirSync(NOTES_DIR)
     .filter((file) => file.endsWith(".mdx") || file.endsWith(".md"));
 
   const posts = files.map((file) => {
-    const parsed = parsePostFile(file);
+    const parsed = parseNoteFile(file);
     return {
       slug: parsed.slug,
       title_en: parsed.title_en,
@@ -141,22 +141,16 @@ export function getAllDispatchPosts(): DispatchPostMeta[] {
   return posts.sort((a, b) => (a.date < b.date ? 1 : -1));
 }
 
-export function getFeaturedDispatchPosts(limit = 3): DispatchPostMeta[] {
-  const all = getAllDispatchPosts();
-  const featured = all.filter((post) => post.featured);
-  return (featured.length > 0 ? featured : all).slice(0, limit);
-}
-
-export function getDispatchPostBySlug(slug: string): DispatchPost | null {
-  if (!fs.existsSync(DISPATCH_DIR)) return null;
-  const mdxPath = path.join(DISPATCH_DIR, `${slug}.mdx`);
-  const mdPath = path.join(DISPATCH_DIR, `${slug}.md`);
+export function getNoteBySlug(slug: string): NoteArticle | null {
+  if (!fs.existsSync(NOTES_DIR)) return null;
+  const mdxPath = path.join(NOTES_DIR, `${slug}.mdx`);
+  const mdPath = path.join(NOTES_DIR, `${slug}.md`);
 
   if (fs.existsSync(mdxPath)) {
-    return parsePostFile(`${slug}.mdx`);
+    return parseNoteFile(`${slug}.mdx`);
   }
   if (fs.existsSync(mdPath)) {
-    return parsePostFile(`${slug}.md`);
+    return parseNoteFile(`${slug}.md`);
   }
   return null;
 }

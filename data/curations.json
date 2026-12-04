@@ -1,0 +1,158 @@
+{
+  "overview": {
+    "eyebrow": { "en": "04 / CURATIONS & MARGINALIA", "zh": "04 / 策展、艺评与书单" },
+    "title": {
+      "en": "Curations & Marginalia",
+      "zh": "艺术展览、策略思考与个人书架"
+    },
+    "subtitle": {
+      "en": "An evolving shelf of museum exhibitions, systems-thinking mental models, and books that shape how I read cities, policy, and craft.",
+      "zh": "记录美术馆观察、系统与博弈策略框架，以及持续影响我观察城市、制度与工艺的书单。"
+    }
+  },
+  "shelves": [
+    {
+      "id": "art",
+      "index": "01",
+      "title": { "en": "Art & Exhibitions", "zh": "艺术与展览笔记" },
+      "intro": {
+        "en": "Informed by my minor in History & Art Management at UC Davis—examining how curatorial pacing, spatial architecture, and archival provenance shape public memory.",
+        "zh": "源于在 UC Davis 修读历史与艺术管理辅修专业的训练——关注策展节奏、展厅空间尺度与藏品流转史如何塑造公共记忆。"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "RISD Museum & Negative-Space Display",
+            "zh": "罗德岛设计学院美术馆：留白与展陈尺度"
+          },
+          "note": {
+            "en": "Providence galleries demonstrate how generous wall intervals slow visitor cadence—a direct inspiration for quiet digital typography.",
+            "zh": "普罗维登斯展厅中极克制的留白间距刻意放慢了观展节奏，也是数字排版设计克制感的重要灵感来源。"
+          },
+          "tag": { "en": "Curatorial Pacing", "zh": "策展空间" }
+        },
+        {
+          "title": {
+            "en": "East Asian Ink Landscapes & Cartographic Perspective",
+            "zh": "东亚山水画中的“散点透视”与地图叙事"
+          },
+          "note": {
+            "en": "Classical scroll painting negotiates shifting vantage points rather than a fixed camera—remarkably close to multi-scale ArcGIS storytelling.",
+            "zh": "传统手卷山水的散点透视并非固定机位，而是随步移景换展开叙事，这与多尺度 ArcGIS 空间故事地图异曲同工。"
+          },
+          "tag": { "en": "Art History", "zh": "艺术史" }
+        },
+        {
+          "title": {
+            "en": "M+ Hong Kong · Architectural Light & Pacific Modernism",
+            "zh": "香港 M+ 视觉文化博物馆：光影与太平洋现代性"
+          },
+          "note": {
+            "en": "Concrete massing tempered by filtered harbor light, framing APAC visual culture as an active dialogue rather than a footnote.",
+            "zh": "粗粝混凝土体量与维港天光的平衡，将亚太现代视觉文化置于跨洋对话的中心而非边缘注脚。"
+          },
+          "tag": { "en": "Architecture", "zh": "建筑与城市" }
+        }
+      ]
+    },
+    {
+      "id": "systems",
+      "index": "02",
+      "title": { "en": "Systems & Strategy", "zh": "系统、博弈与决策框架" },
+      "intro": {
+        "en": "Mental models drawn from international relations game theory, Formula 1 pit-wall telemetry, and cross-border operational execution.",
+        "zh": "源于国际关系博弈论、F1 围场进站策略与跨区域实地执行提炼出的决策模型。"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "F1 Undercut Windows & Asymmetric Information",
+            "zh": "F1 进站窗口（Undercut）与不完全信息博弈"
+          },
+          "note": {
+            "en": "Formula 1 race strategy is live decision theory under tire degradation and safety-car variance: winning depends on pre-committed decision trees, not mid-lap improvisation.",
+            "zh": "F1 比赛本质是轮胎衰退与安全车概率下的动态博弈——真正决定胜负的是赛前预设的决策树，而非临时拍脑袋。"
+          },
+          "tag": { "en": "Decision Theory", "zh": "动态博弈" }
+        },
+        {
+          "title": {
+            "en": "Verification Friction as Quality Filter",
+            "zh": "适度“良性摩擦”作为系统过滤器"
+          },
+          "note": {
+            "en": "Zero-friction networks degrade into noise. Deliberate entry gates—academic email verification or structured intake—preserve signal density over time.",
+            "zh": "毫无门槛的系统终将退化为噪音池；适度的准入验证摩擦反而能长期保护生态内的信号密度。"
+          },
+          "tag": { "en": "Network Design", "zh": "系统设计" }
+        },
+        {
+          "title": {
+            "en": "Two-Level Games (Putnam) in Cross-Border Execution",
+            "zh": "跨境协同中的“双层博弈”模型"
+          },
+          "note": {
+            "en": "Every cross-border project negotiates external market/regulatory constraints and internal stakeholder coalitions simultaneously.",
+            "zh": "所有跨国项目都必须在外部监管/市场约束与内部多方利益诉求之间同步寻找交集（Win-Set）。"
+          },
+          "tag": { "en": "Political Economy", "zh": "政治经济学" }
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "index": "03",
+      "title": { "en": "Reading List", "zh": "近期书架与荐读" },
+      "intro": {
+        "en": "Books and monographs kept within arm's reach across history, visual display of quantitative information, and urban political economy.",
+        "zh": "手边常翻阅的几部著作，涵盖历史社会学、定量信息视觉化与城市政治经济学。"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "Seeing Like a State — James C. Scott",
+            "zh": "《国家的视角》（Seeing Like a State）— James C. Scott"
+          },
+          "note": {
+            "en": "Essential reading on why high-modernist legibility schemes fail when they erase local mētis and informal context.",
+            "zh": "理解为什么自上而下的抽象简化规划往往在抹除地方性实践智慧（Mētis）后走向失灵。"
+          },
+          "tag": { "en": "Governance", "zh": "制度研究" }
+        },
+        {
+          "title": {
+            "en": "The Visual Display of Quantitative Information — Edward R. Tufte",
+            "zh": "《定量信息的视觉展示》— Edward R. Tufte"
+          },
+          "note": {
+            "en": "The timeless manifesto for removing chartjunk and letting data-ink ratios speak with quiet authority.",
+            "zh": "信息设计的常青准则：剔除冗余装饰（Chartjunk），让克制的线条与留白承载定量判断。"
+          },
+          "tag": { "en": "Information Craft", "zh": "视觉叙事" }
+        },
+        {
+          "title": {
+            "en": "The Power Broker — Robert A. Caro",
+            "zh": "《权力掮客》（The Power Broker）— Robert A. Caro"
+          },
+          "note": {
+            "en": "Unmatched portrait of how infrastructure, public authorities, and quiet statutory clauses reshape physical cities for generations.",
+            "zh": "剖析基础设施、公共机构与隐蔽法规条款如何在数十年尺度上重塑一座城市的真实肌理。"
+          },
+          "tag": { "en": "Infrastructure", "zh": "城市与基建" }
+        },
+        {
+          "title": {
+            "en": "Man's Search for Meaning — Viktor E. Frankl",
+            "zh": "《活出生命的意义》— Viktor E. Frankl"
+          },
+          "note": {
+            "en": "A steady reminder to cultivate inner stillness and intellectual autonomy amid external volatility.",
+            "zh": "在外部高度不确定性的周期中，提醒自己保有一份不被裹挟的内在秩序与定力。"
+          },
+          "tag": { "en": "Philosophy", "zh": "人文随想" }
+        }
+      ]
+    }
+  ]
+}

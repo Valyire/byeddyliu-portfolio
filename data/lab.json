@@ -1,0 +1,127 @@
+{
+  "overview": {
+    "eyebrow": { "en": "03 / LAB & ARTIFACTS", "zh": "03 / 数字实验室与工艺" },
+    "title": {
+      "en": "AI Research Tooling, Intelligence Agents & Editorial Craft",
+      "zh": "AI 学术工具、开源情报代理与空间出版工艺"
+    },
+    "subtitle": {
+      "en": "Independent software prototypes and editorial disciplines built to compress how researchers synthesize primary sources, geopolitical signals, and spatial narratives.",
+      "zh": "面向国际关系研究、开源情报追踪与空间叙事构建的独立数字原型与编辑出版实践。"
+    },
+    "coverImage": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1800&q=80"
+  },
+  "artifacts": [
+    {
+      "slug": "diplosync",
+      "index": "01",
+      "kind": { "en": "AI Research Platform", "zh": "国际关系 AI 研究平台" },
+      "title": {
+        "en": "Diplosync",
+        "zh": "Diplosync · 国际关系 AI 研究工作台"
+      },
+      "tagline": {
+        "en": "An AI academic research environment tailored for International Relations—pairing search-grounded geopolitical reasoning with structured policy writing workflows.",
+        "zh": "专为国际关系与公共政策学者打造的 AI 研究平台，将实时检索增强的地缘政治推理与结构化学术写作流深度融合。"
+      },
+      "coverImage": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=1800&q=80",
+      "stack": ["TypeScript", "Next.js", "Search-Grounded LLM", "Citation Graph"],
+      "sections": [
+        {
+          "heading": {
+            "en": "Why Generic Chatbots Fail Geopolitical Analysis",
+            "zh": "为何通用对话模型难以胜任严肃地缘分析"
+          },
+          "body": {
+            "en": "Policy and IR scholars cannot rely on unverified parametric memory. Diplosync enforces search-grounded source retrieval across primary treaties, think-tank briefs, and dated news wires before synthesizing comparative regional perspectives.",
+            "zh": "国际关系与政策研究无法容忍脱离史料与时效性的模型幻觉。Diplosync 在推理前强制接入一手条约文本、智库简报与带时间戳的实时信源检索，确保每一条观点均可溯源校验。"
+          }
+        },
+        {
+          "heading": {
+            "en": "Structured Synthesis & Bilingual Drafting",
+            "zh": "结构化论证与双语写作工作流"
+          },
+          "body": {
+            "en": "Built around multi-pane literature comparison, hypothesis mapping, and structured memo drafting—allowing researchers to move smoothly from raw primary documents to publication-ready briefs.",
+            "zh": "围绕多文献对照、理论假设推演与政策备忘录起草构建交互界面，帮助研究者更从容地完成从原始档案梳理到高质量简报成稿的全过程。"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "osint-nexus",
+      "index": "02",
+      "kind": { "en": "Intelligence Agent", "zh": "开源情报代理" },
+      "title": {
+        "en": "OSINT Nexus",
+        "zh": "OSINT Nexus · 全球开源情报追踪系统"
+      },
+      "tagline": {
+        "en": "An interactive open-source intelligence agent monitoring cross-border financial filings, security developments, and social-signal inflection points.",
+        "zh": "持续监测全球金融监管、安全态势与社会舆论拐点的交互式开源情报（OSINT）信号聚合与研判系统。"
+      },
+      "coverImage": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1800&q=80",
+      "stack": ["Python", "OSINT Feeds", "Signal Triage", "Geospatial Tagging"],
+      "sections": [
+        {
+          "heading": {
+            "en": "Separating Structural Signals from Headline Noise",
+            "zh": "在信息噪音中识别结构性拐点"
+          },
+          "body": {
+            "en": "OSINT Nexus ingests heterogeneous public feeds—regulatory gazettes, maritime and logistics advisories, financial disclosures, and regional discourse—clustering anomalies by region and thematic domain.",
+            "zh": "OSINT Nexus 自动汇集多语种监管公报、海事航运通告、金融披露及区域社会信号，按地理区域与议题维度进行去噪聚类与异常识别。"
+          }
+        },
+        {
+          "heading": {
+            "en": "Human-in-the-Loop Verification",
+            "zh": "人机协同的交叉核验闭环"
+          },
+          "body": {
+            "en": "Designed as an analyst's workbench rather than an automated feed: every synthesized alert links directly back to timestamped primary sources for rapid cross-examination.",
+            "zh": "定位为情报研究员的高效工作台而非盲目推送流：每一条聚合研判均保留原始信源与时间锚点，便于快速交叉核验。"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "artifacts",
+      "index": "03",
+      "kind": { "en": "Spatial & Editorial Craft", "zh": "空间与编辑工艺" },
+      "title": {
+        "en": "Spatial Storytelling & Academic Editorial Craft",
+        "zh": "Esri ArcGIS 空间叙事与学术期刊编辑实践"
+      },
+      "tagline": {
+        "en": "Bridging cartographic clarity in Esri ArcGIS with peer-reviewed academic publishing discipline at the Asian Journal of Urology and UC Davis Brick Seminar Club.",
+        "zh": "将 Esri ArcGIS 的空间制图逻辑与《Asian Journal of Urology》学术期刊及 UC Davis Brick Seminar Club 的严谨编务传统融为一体。"
+      },
+      "coverImage": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1800&q=80",
+      "stack": ["Esri ArcGIS", "StoryMaps", "Academic Peer Review", "Editorial Design"],
+      "sections": [
+        {
+          "heading": {
+            "en": "Cartographic Discipline in Policy Communication",
+            "zh": "政策传播中的空间制图克制"
+          },
+          "body": {
+            "en": "Good spatial storytelling strips away decorative clutter so projection, hierarchy, and annotation carry the analytical argument—honed through multi-chapter Esri ArcGIS StoryMaps built with R-cleaned datasets.",
+            "zh": "优秀的地图叙事应当剥离多余装饰，让投影比例、色彩层级与图注直接承担论证职责。这一方法论在基于 R 语言清洗数据的多章节 ArcGIS StoryMaps 实践中得以反复打磨。"
+          }
+        },
+        {
+          "heading": {
+            "en": "Editorial Rigor Across Journals & Seminars",
+            "zh": "学术期刊与跨学科研讨社的编辑训练"
+          },
+          "body": {
+            "en": "Experience spanning manuscript screening and publication workflows at the Asian Journal of Urology alongside seminar curation at the UC Davis Brick Seminar Club instilled an enduring respect for citation precision, typography, and unhurried prose.",
+            "zh": "曾参与《Asian Journal of Urology》稿件审校与出版流程，并在 UC Davis Brick Seminar Club 负责研讨策展与文集编辑——这些经历塑造了我对引文规范、版式呼吸感与克制文字的长期坚持。"
+          }
+        }
+      ]
+    }
+  ]
+}

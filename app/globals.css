@@ -48,7 +48,7 @@ body {
   font-family: var(--font-display);
 }
 
-/* Continuous gentle Ken Burns motion for the 100vh gallery hero */
+/* Gentle continuous slow-zoom for full-bleed Hero photography */
 @keyframes kenBurns {
   0% {
     transform: scale(1) translate3d(0, 0, 0);
@@ -58,7 +58,7 @@ body {
   }
 }
 
-/* Subtle topographic drift */
+/* Subtle topographic contour drift */
 @keyframes contourDrift {
   0% {
     transform: translate3d(0, 0, 0);
@@ -68,19 +68,30 @@ body {
   }
 }
 
+/* Slow kinetic serif marquee */
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
 .animate-ken-burns {
-  animation: kenBurns 26s ease-in-out infinite alternate;
+  animation: kenBurns 28s ease-in-out infinite alternate;
 }
 
 .animate-contour-drift {
   animation: contourDrift 30s ease-in-out infinite alternate;
 }
 
-/* Hide scrollbars gracefully on horizontal timeline strips */
-.no-scrollbar::-webkit-scrollbar {
-  display: none;
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 42s linear infinite;
 }
-.no-scrollbar {
-  -ms-overflow-style: none;
-  scrollbar-width: none;
+
+.animate-marquee:hover {
+  animation-play-state: paused;
 }

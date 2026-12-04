@@ -1,0 +1,64 @@
+{
+  "eyebrow": { "en": "05 / ABOUT", "zh": "05 / 关于与联络" },
+  "title": {
+    "en": "Haoyi (Eddy) Liu · 刘浩一",
+    "zh": "刘浩一 · Haoyi (Eddy) Liu"
+  },
+  "subtitle": {
+    "en": "Policy Researcher, AI Builder & Cross-Border Strategist based across APAC & North America.",
+    "zh": "往返于亚太与北美之间的政策研究者、AI 构建者与跨境策略师。"
+  },
+  "portraitImage": "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=1600&q=80",
+  "narrative": {
+    "en": [
+      "Born in Hangzhou and educated across California and New England, my work sits at the intersection of empirical policy research, cross-border commercial strategy, and software tooling. Whether harmonizing multi-decade conflict datasets at Brown University's Watson Institute, studying Bay-Delta watershed governance in California, or building verified campus networks across Boston and London, I care about turning messy real-world complexity into legible, durable systems.",
+      "Across APAC and North America—from Hangzhou and Hong Kong to Providence, the San Francisco Bay Area, and field assignments in Brazzaville—I divide my time between spatial cartography, primary industry fieldwork, and building AI-assisted research workflows such as Diplosync and OSINT Nexus."
+    ],
+    "zh": [
+      "出生于杭州，求学于美国加利福尼亚与新英格兰地区，我的实践始终处于实证政策研究、跨境商业策略与数字工具构建的交汇处。无论是在布朗大学沃森研究所梳理跨年代防务财政数据集、在加州追踪海湾三角洲环境监管，还是在波士顿与伦敦从零搭建实名校园社区网络，我始终关注如何将高度复杂的现实系统转化为清晰、可持续运转的架构。",
+      "如今我的研究与工作轨迹横跨亚太与北美——从杭州、香港延伸至普罗维登斯、旧金山湾区以及刚果布拉柴维尔的实地项目——在空间地理叙事、一手产业田野访谈以及 Diplosync、OSINT Nexus 等 AI 研究工具开发之间持续探索。"
+    ]
+  },
+  "timeline": {
+    "en": ["Hangzhou", "Davis, CA", "Brazzaville", "Providence, RI", "SF Bay Area", "Hong Kong"],
+    "zh": ["杭州", "加州戴维斯", "布拉柴维尔", "普罗维登斯", "旧金山湾区", "中国香港"]
+  },
+  "education": [
+    {
+      "degree": {
+        "en": "Master of Public Affairs (MPA)",
+        "zh": "公共事务硕士 (MPA)"
+      },
+      "institution": {
+        "en": "Brown University · Watson Institute for International and Public Affairs",
+        "zh": "布朗大学 · 沃森国际与公共事务研究所"
+      },
+      "note": {
+        "en": "Spatial policy analysis, Costs of War research, quantitative methods.",
+        "zh": "聚焦空间政策分析、战争代价项目研究与计量实证方法。"
+      }
+    },
+    {
+      "degree": {
+        "en": "B.A. in International Relations · Minor in History & Art Management",
+        "zh": "国际关系文学士 · 辅修历史与艺术管理"
+      },
+      "institution": {
+        "en": "University of California, Davis",
+        "zh": "加州大学戴维斯分校 (UC Davis)"
+      },
+      "note": {
+        "en": "Comparative political economy, Brick Seminar editorial leadership, DHEAfrica partnership.",
+        "zh": "比较政治经济学、Brick Seminar 学术社团编务及 DHEAfrica 跨国医疗协作。"
+      }
+    }
+  ],
+  "stack": {
+    "en": ["R / RStudio", "Python", "Esri ArcGIS & StoryMaps", "Excel Quantitative Modeling", "Next.js & MDX"],
+    "zh": ["R / RStudio 计量分析", "Python", "Esri ArcGIS & StoryMaps", "Excel 定量建模", "Next.js & MDX"]
+  },
+  "languages": {
+    "en": ["Mandarin (Native)", "English (Bilingual / Academic)", "Cantonese (Conversational)", "Spanish (Conversational)"],
+    "zh": ["中文普通话（母语）", "英文（双语 / 学术工作流）", "粤语（日常交流）", "西班牙语（日常交流）"]
+  }
+}

@@ -26,7 +26,6 @@ export default function OpenGraphImage() {
           border: "1px solid rgba(22, 22, 21, 0.14)",
         }}
       >
-        {/* Top Row */}
         <div
           style={{
             display: "flex",
@@ -45,7 +44,7 @@ export default function OpenGraphImage() {
               letterSpacing: "0.22em",
             }}
           >
-            BYEDDYLIU.COM · HONG KONG · GLOBAL
+            BYEDDYLIU.COM
           </div>
           <div
             style={{
@@ -55,15 +54,14 @@ export default function OpenGraphImage() {
               color: "#6B6862",
             }}
           >
-            HK TTPS Visa Approved · Available in 1 Week
+            APAC &amp; North America
           </div>
         </div>
 
-        {/* Center Editorial Display */}
         <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
           <div
             style={{
-              fontSize: "84px",
+              fontSize: "88px",
               fontWeight: 400,
               letterSpacing: "-0.02em",
               lineHeight: 1.0,
@@ -81,8 +79,7 @@ export default function OpenGraphImage() {
               maxWidth: "960px",
             }}
           >
-            Haoyi (Eddy) Liu — Cross-Border Growth Strategy, Market & Spatial
-            Intelligence
+            Policy Researcher, AI Builder &amp; Cross-Border Strategist
           </div>
           <div
             style={{
@@ -91,68 +88,26 @@ export default function OpenGraphImage() {
               color: "#7C2D36",
             }}
           >
-            Brown University MPA · UC Davis BA (IR) · Ucircle Co-Founder &
-            Equity Partner
+            Brown University MPA · UC Davis BA
           </div>
         </div>
 
-        {/* Bottom Hairline Telemetry Strip */}
         <div
           style={{
             display: "flex",
-            gap: "44px",
+            justifyContent: "space-between",
             borderTop: "1px solid rgba(22, 22, 21, 0.14)",
-            paddingTop: "26px",
+            paddingTop: "24px",
+            fontFamily: "monospace",
+            fontSize: "16px",
+            color: "#6B6862",
           }}
         >
-          <div style={{ display: "flex", flexDirection: "column" }}>
-            <span style={{ fontSize: "36px", color: "#161615" }}>15,000+</span>
-            <span
-              style={{
-                fontFamily: "sans-serif",
-                fontSize: "14px",
-                color: "#6B6862",
-              }}
-            >
-              Verified Cross-Border Users
-            </span>
-          </div>
-          <div style={{ display: "flex", flexDirection: "column" }}>
-            <span style={{ fontSize: "36px", color: "#7C2D36" }}>97.41%</span>
-            <span
-              style={{
-                fontFamily: "sans-serif",
-                fontSize: "14px",
-                color: "#6B6862",
-              }}
-            >
-              Organic Traffic Share
-            </span>
-          </div>
-          <div style={{ display: "flex", flexDirection: "column" }}>
-            <span style={{ fontSize: "36px", color: "#161615" }}>+31%</span>
-            <span
-              style={{
-                fontFamily: "sans-serif",
-                fontSize: "14px",
-                color: "#6B6862",
-              }}
-            >
-              Brand Engagement Lift
-            </span>
-          </div>
-          <div style={{ display: "flex", flexDirection: "column" }}>
-            <span style={{ fontSize: "36px", color: "#161615" }}>100+</span>
-            <span
-              style={{
-                fontFamily: "sans-serif",
-                fontSize: "14px",
-                color: "#6B6862",
-              }}
-            >
-              B2B Commercial Merchants
-            </span>
-          </div>
+          <span>01 / Research</span>
+          <span>02 / Ventures</span>
+          <span>03 / Lab</span>
+          <span>04 / Notes</span>
+          <span>05 / About</span>
         </div>
       </div>
     ),

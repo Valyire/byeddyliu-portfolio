@@ -3,16 +3,14 @@ import { notFound } from "next/navigation";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import remarkGfm from "remark-gfm";
 import rehypeSlug from "rehype-slug";
-import { getAllDispatchPosts, getDispatchPostBySlug } from "@/lib/dispatch";
+import { getAllNotes, getNoteBySlug } from "@/lib/notes";
 import { mdxComponents } from "@/components/MdxComponents";
-import { DispatchArticleView } from "@/components/DispatchArticleView";
-import { AdvisoryFooter } from "@/components/AdvisoryFooter";
+import { EssayArticleView } from "@/components/EssayArticleView";
 
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  const posts = getAllDispatchPosts();
-  return posts.map((post) => ({ slug: post.slug }));
+  return getAllNotes().map((post) => ({ slug: post.slug }));
 }
 
 export async function generateMetadata({
@@ -21,10 +19,8 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const post = getDispatchPostBySlug(slug);
-  if (!post) {
-    return { title: "Dispatch Not Found" };
-  }
+  const post = getNoteBySlug(slug);
+  if (!post) return { title: "Essay Not Found" };
 
   return {
     title: `${post.title_en} · ${post.title_zh}`,
@@ -38,17 +34,14 @@ export async function generateMetadata({
   };
 }
 
-export default async function DispatchArticlePage({
+export default async function EssayDetailPage({
   params,
 }: {
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const post = getDispatchPostBySlug(slug);
-
-  if (!post) {
-    notFound();
-  }
+  const post = getNoteBySlug(slug);
+  if (!post) notFound();
 
   const mdxOptions = {
     mdxOptions: {
@@ -74,26 +67,23 @@ export default async function DispatchArticlePage({
   );
 
   return (
-    <>
-      <DispatchArticleView
-        meta={{
-          slug: post.slug,
-          title_en: post.title_en,
-          title_zh: post.title_zh,
-          date: post.date,
-          category: post.category,
-          category_zh: post.category_zh,
-          summary_en: post.summary_en,
-          summary_zh: post.summary_zh,
-          readingTime: post.readingTime,
-          featured: post.featured,
-        }}
-        tocEn={post.tocEn}
-        tocZh={post.tocZh}
-        enNode={enNode}
-        zhNode={zhNode}
-      />
-      <AdvisoryFooter />
-    </>
+    <EssayArticleView
+      meta={{
+        slug: post.slug,
+        title_en: post.title_en,
+        title_zh: post.title_zh,
+        date: post.date,
+        category: post.category,
+        category_zh: post.category_zh,
+        summary_en: post.summary_en,
+        summary_zh: post.summary_zh,
+        readingTime: post.readingTime,
+        featured: post.featured,
+      }}
+      tocEn={post.tocEn}
+      tocZh={post.tocZh}
+      enNode={enNode}
+      zhNode={zhNode}
+    />
   );
 }
