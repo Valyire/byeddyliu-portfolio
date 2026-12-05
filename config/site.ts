@@ -80,6 +80,59 @@ export interface SiteConfig {
   };
 }
 
+export interface GalleryImageItem {
+  src: string;
+  caption_en: string;
+  caption_zh: string;
+}
+
+export const UCIRCLE_GALLERY_IMAGES: GalleryImageItem[] = [
+  {
+    src: "/images/ventures/ucircle-email-gate.jpg",
+    caption_en:
+      "Mandatory academic email verification screen (@ucl.ac.uk / .edu) keeping commercial spam bots out of campus mutual-aid channels.",
+    caption_zh:
+      "Ucircle 小程序学术邮箱（@ucl.ac.uk / .edu）强制验证码登录界，拦截非在校商业号与刷屏机器人。",
+  },
+  {
+    src: "/images/ventures/ucircle-517-post.jpg",
+    caption_en:
+      "Authentic campus plaza feed showing a single second-hand post reaching 517 organic views within 5 days inside the UCL cohort.",
+    caption_zh:
+      "UCL 校区广场页实景：一条学生闲置二手帖在发布 5 天内获得 517 次纯自然校内浏览。",
+  },
+  {
+    src: "/images/ventures/ucircle-merchants-ucl.jpg",
+    caption_en:
+      "Location-sorted London Bloomsbury merchant directory (<300m to 561m from UCL) paired with £3/yr digital CSSA card perks.",
+    caption_zh:
+      "按距 UCL 步行距离（<300m–561m）排序的伦敦 Bloomsbury 周边商家目录与 £3/年数字学联卡核销入口。",
+  },
+  {
+    src: "/images/ventures/ucircle-course-groups.jpg",
+    caption_en:
+      "Course-code and A–Z faculty group index (AMER0010–0039) replacing fragmented ad-hoc WeChat group QR hunts.",
+    caption_zh:
+      "按具体课程号（如 AMER0010–0039）组织的课友群索引，解决新生人工爬群查找同课同学的痛点。",
+  },
+  {
+    src: "/images/ventures/ucircle-modular-poster.jpg",
+    caption_en:
+      "In-house modular Swiss/Bauhaus campus poster system built for zero-agency-spend, 1-minute localization across campuses.",
+    caption_zh:
+      "自研瑞士/包豪斯风格模块化校园海报系统，零外包预算实现 1 分钟跨校本地化复用。",
+  },
+  {
+    src: "/images/ventures/ucircle-organic-index.jpg",
+    caption_en:
+      "WeChat Index telemetry across peak enrollment waves showing a 97.41% organic traffic mix (73.58% Official Account + 23.83% Search + 2.59% Video).",
+    caption_zh:
+      "开学高峰周期下的微信指数与数据来源后台：73.58% 公众号 + 23.83% 搜一搜 + 2.59% 视频号（累计 97.41% 纯自然流量）。",
+  },
+];
+
+export const DIPLOSYNC_SCREENSHOTS: GalleryImageItem[] = [];
+
 export const HERO_IMAGE_URL = "/images/editorial/hero-pacific-harbor.jpg";
 export const ARCGIS_EMBED_URL =
   "https://storymaps.arcgis.com/stories/56bdb2b46f6f4d4488da74331e7dd6a6";
@@ -200,13 +253,13 @@ export const siteConfig: SiteConfig = {
       href: "/ventures/ucircle",
       title: {
         en: "Ucircle Cross-Border Campus Network",
-        zh: "Ucircle 美英高校实名学生社区网络",
+        zh: "Ucircle 跨境高校实名生态复盘",
       },
-      domain: { en: "Venture · Hangzhou, Boston & London", zh: "实践 · 杭州、波士顿与伦敦" },
-      year: "2023–Present",
+      domain: { en: "Venture · 7 US Campuses & UCL", zh: "实践 · 美英 8 校实名网络" },
+      year: "2023–2025+",
       summary: {
-        en: "In 2023 I co-founded Ucircle behind mandatory .edu / .ac.uk email verification, growing it to 15,000+ verified students across seven US universities and UCL with 100+ local merchants.",
-        zh: "2023 年我参与创立 Ucircle，坚持 .edu / .ac.uk 学术邮箱实名准入，在美英 8 所高校积累了 15,000+ 认证学生与 100+ 本地合作商户。",
+        en: "0-to-1 cross-border student community behind .edu/.ac.uk gates scaling to 15,000+ users via a 97.41% organic engine—and an honest Aug 2025 unit-economics sunset retrospective.",
+        zh: "用学术邮箱准入从 0 到 1 搭建覆盖 15,000+ 实名学生的美英高校网络（97.41% 自然流量引擎），以及 2025 年 8 月因单位经济不可规模化而主动战略归档的真实复盘。",
       },
       imageUrl: "/images/editorial/research-brown-campus.jpg",
       caption: {
@@ -237,14 +290,14 @@ export const siteConfig: SiteConfig = {
       slug: "diplosync",
       href: "/lab/diplosync",
       title: {
-        en: "Diplosync — Search-Grounded IR Workspace",
-        zh: "Diplosync · 面向国际关系研究的检索增强工作台",
+        en: "Diplosync — IR Academic Research Workspace",
+        zh: "Diplosync · 国际关系研究与长文写作台",
       },
-      domain: { en: "Software · AI Research Tooling", zh: "软件 · 国际关系研究工具" },
-      year: "2025–2026",
+      domain: { en: "Prototype · Google AI Studio", zh: "原型 · Google AI Studio" },
+      year: "Jan 2026",
       summary: {
-        en: "I built Diplosync because generic chat models fabricate treaty clauses; it forces primary-source web and treaty lookup before drafting bilingual comparative memos.",
-        zh: "因为通用大模型常杜撰条约条款，我开发了 Diplosync：强制在推理前挂载一手条约与智库文献检索，再进入双语对照起草。",
+        en: "A personal search-grounded IR research and context-aware policy writing workspace built in Google AI Studio—paired upstream with OSINT Nexus for live open-source collection.",
+        zh: "基于 Google AI Studio 搭建的国际关系学术工作台：聚焦检索锚定减少引文幻觉、地缘战略深层推理与长文上下文组织，并与上游 OSINT Nexus 组成双工具研究栈。",
       },
       imageUrl: "/images/editorial/lab-cartography-desk.jpg",
       caption: {

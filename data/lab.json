@@ -15,20 +15,20 @@
     {
       "slug": "diplosync",
       "index": "01",
-      "kind": { "en": "AI Research Platform", "zh": "国际关系研究工作台" },
-      "role": { "en": "Product Architect & Full-Stack Builder", "zh": "产品设计与全栈开发" },
-      "period": "2025 – 2026",
-      "location": { "en": "Next.js · TypeScript", "zh": "跨区域远程研发" },
+      "kind": { "en": "AI Research Workspace", "zh": "国际关系研究工作台" },
+      "role": { "en": "Personal AI Prototype (Google AI Studio)", "zh": "个人原型（Google AI Studio）" },
+      "period": "Jan 2026",
+      "location": { "en": "International Relations & Policy Writing", "zh": "国际关系研究与政策写作" },
       "title": {
-        "en": "Diplosync",
-        "zh": "Diplosync · 基于一手信源检索的国际关系写作台"
+        "en": "Diplosync: IR Academic Assistant",
+        "zh": "Diplosync · 国际关系研究与政策写作工作台"
       },
       "tagline": {
-        "en": "I built Diplosync because generic chat models fabricate UN resolutions and historical treaty clauses; it forces primary-source lookup before synthesizing bilingual comparative drafts.",
-        "zh": "因为通用聊天模型总爱凭记忆杜撰联合国决议编号或条约措辞，我写了 Diplosync：强制先检索一手条约与智库简报再辅助对比写作。"
+        "en": "Built in Google AI Studio (Jan 2026) to counter general LLM citation drift and surface-level summaries—pairing Search-Grounded Analysis, Deep Geopolitical Reasoning, and Context-Aware Writing.",
+        "zh": "2026 年 1 月在 Google AI Studio 搭建的国际关系学术工作台：直面通用大模型引文漂移与泛化总结问题，将检索锚定、战略深度推理与上下文写作组织整合进同一工作流。"
       },
       "coverImage": "/images/editorial/lab-cartography-desk.jpg",
-      "stack": ["TypeScript", "Next.js", "Search-Grounded LLM", "Citation Graph"],
+      "stack": ["Google AI Studio", "Search-Grounded Retrieval", "IR Strategic Framing", "Context-Aware Outlining"],
       "narrative": {
         "context": {
           "en": "Writing policy memos at Brown made one limitation of standard chat LLMs immediately obvious: ask a model about a regional maritime ruling or UN Security Council resolution from memory, and it will invent plausible-sounding article numbers without blinking. I wanted a calmer workspace built specifically around verifiable source provenance before a single paragraph is drafted.",
@@ -124,58 +124,58 @@
         "zh": "用 Python 写的一套开源情报聚合脚本：将多语种监管公报、海事航运通告与金融披露按区域归档，试着把真正的结构性变化从每日热搜噪音里挑出来。"
       },
       "coverImage": "/images/editorial/research-maritime-dusk.jpg",
-      "stack": ["Python", "OSINT Feeds", "Signal Triage", "Geospatial Tagging"],
+      "stack": ["Official Portals / Telegram / X", "Personal Knowledge Base", "Maltego", "Esri ArcGIS"],
       "narrative": {
         "context": {
-          "en": "Tracking shipping corridors, port disruptions, or regional regulatory filings usually collapses into thirty open browser tabs and duplicate wire alerts. Most commercial dashboards charge enterprise retainers simply to re-broadcast the same headlines. I built OSINT Nexus to aggregate primary notices first—harbor advisories, trade-ministry gazettes, and public filings—into one quiet daily ledger.",
-          "zh": "追踪航运通道风险或跨国监管动态时，研究人员的浏览器很快就会挂满三四十个标签页，被同一条快讯的不同转述反复轰炸。我不想为了看一手港务通告和贸易公报去买昂贵的商情看板，于是自己写了个轻量的日汇总工作台，只按地理坐标和信源类别归档原始公告。"
+          "en": "Tracking shipping corridors, port advisories, or geopolitical developments quickly collapses into thirty open browser tabs and duplicate wire alerts. I built OSINT Nexus as the upstream collection layer beside Diplosync: pulling primary notices from Official Portals, Telegram channels, and X directly into a personal knowledge base.",
+          "zh": "追踪海上通道、港口通告或地缘事态演化时，研究人员的浏览器很快会被几十个零散网页和重复快讯淹没。我把 OSINT Nexus 设计为 Diplosync 上游的情报采集底座，将官方门户、Telegram 频道与 X 的公开一手动态汇入个人知识库。"
         },
         "methodology": {
-          "en": "Python collectors ingest heterogeneous RSS feeds, maritime notices, and bilingual public gazettes, tagging each document with geographic coordinates, sector labels, and anomaly triggers. Instead of pushing real-time popups, batches run on scheduled intervals and surface clustered changes beside direct links back to the original announcement.",
-          "zh": "后台由 Python 定时脚本采集跨语种公共订阅源、海事航道通告与监管公报，自动打上地理标签与领域权重。系统刻意不推即时弹窗，而是按周期把同区域多源交叉出现的异动聚类成一张极简清单，每条摘要都附直达官方公告原页的链接。"
+          "en": "Collected records move sequentially through a personal knowledge base, entity-relationship mapping in Maltego and spatial plotting in Esri ArcGIS, and finally structured human-in-the-loop review via a custom research skill before anything passes downstream into Diplosync for formal IR drafting.",
+          "zh": "所有原始线索依次经过“个人知识库沉淀 → Maltego 实体关联与 Esri ArcGIS 空间映射 → 配合自定义研究技能（Research Skill）的人机协同研判”，经人工核验后方才进入下游 Diplosync 启动正式研究写作。"
         },
         "findings": {
-          "en": "Slowing the cadence down from instant alerts to structured daily digests revealed patterns a live ticker hides—quiet technical rule changes in port customs or export licensing that precede mainstream news coverage by weeks.",
-          "zh": "把阅读节奏从每秒刷新的快讯慢下来之后，很多被实时弹窗掩盖的线索反而浮出来了：比如港口清关细则或出口许可门槛的微调，往往比主流媒体的长篇报道早几周出现。"
+          "en": "Slowing collection down from real-time ticker noise to spatially mapped daily digests brings recurring entity connections and quiet regulatory shifts into view well before they reach commentary threads.",
+          "zh": "把阅读节奏从滚动快讯放慢到可空间映射的每日台账后，实体间反复浮现的链路与不起眼的政策口径微调会在进入舆论热搜前提前显现。"
         },
         "reflection": {
-          "en": "OSINT software works best when it acts like a disciplined filing clerk rather than an autonomous oracle. Keeping a human reviewer in charge of final judgment prevents automated false alarms from compounding.",
-          "zh": "开源情报工具最好的状态是做一名守纪律的档案员，而不是装成全知先知。把最终判断权留给人工交叉复核，才能避免脚本放大误报。"
+          "en": "OSINT tooling works best as a disciplined filing clerk paired with explicit entity and spatial mapping—leaving final strategic interpretation cleanly with the human analyst and Diplosync.",
+          "zh": "开源情报工具最稳妥的角色是做一名纪律严明的档案整理员，搭配实体与地图辅助，把最终判断和长文推演留给研究者本人及下游的 Diplosync。"
         }
       },
       "methodologySteps": [
         {
-          "title": { "en": "Primary Gazette Ingestion", "zh": "多语种一手公告采集" },
+          "title": { "en": "Open-Source Signal Capture", "zh": "多源公开信号采集" },
           "detail": {
-            "en": "Pulls public maritime bulletins, regulatory filings, and regional advisories rather than secondary social commentary.",
-            "zh": "优先抓海事局通告、金融监管备案与官方公报，尽量过滤二手社媒转述。"
+            "en": "Gathers primary updates across Official Portals, Telegram channels, and X into a local Personal Knowledge Base.",
+            "zh": "聚合官方门户网站、Telegram 与 X 的一手公开发布并沉淀至个人知识库。"
           }
         },
         {
-          "title": { "en": "Geospatial & Theme Clustering", "zh": "空间与主题聚类降噪" },
+          "title": { "en": "Maltego & Esri ArcGIS Mapping", "zh": "Maltego 与 Esri ArcGIS 实体空间映射" },
           "detail": {
-            "en": "Groups overlapping notices along the same sea lane or jurisdiction so duplicate coverage collapses into one ledger line.",
-            "zh": "对同一航道或同一司法辖区内的重复信号合并去重，按异动密度排序。"
+            "en": "Links institutional actors in Maltego and places cross-border incidents onto Esri ArcGIS layers.",
+            "zh": "借助 Maltego 梳理行为体关系网络，并在 Esri ArcGIS 中进行地理空间标注。"
           }
         },
         {
-          "title": { "en": "Timestamped Verification Trail", "zh": "时间戳可追溯核验" },
+          "title": { "en": "Human-in-the-Loop Skill Judgment", "zh": "自定义研究技能人机协同研判" },
           "detail": {
-            "en": "Stores original links and archive snapshots so analysts verify every alert at the source before citing it.",
-            "zh": "每条归档保留原始发布时间与来源链接，引用前可一键核对全文。"
+            "en": "Runs human-verified synthesis through a custom research skill before handing verified briefs to Diplosync (/lab/diplosync).",
+            "zh": "经自定义研究工作流人工交叉核验后，向下游 Diplosync 输送可靠素材。"
           }
         }
       ],
       "keyFindings": {
         "en": [
-          "Batching signals by corridor rather than breaking-news timestamps eliminates ~80% of repetitive headline chatter.",
-          "Official technical gazettes often forecast logistics friction two to four weeks earlier than financial press wires.",
-          "Transparent source links keep analysts in control instead of trusting opaque risk scores."
+          "Clustering signals across Official Portals, Telegram, and X inside a single knowledge base removes duplicate aggregator chatter.",
+          "Pairing entity graphs (Maltego) with spatial context (ArcGIS) exposes cross-border continuity hidden in isolated text feeds.",
+          "Explicit human-in-the-loop judgment prevents unverified upstream rumors from entering downstream Diplosync policy drafts."
         ],
         "zh": [
-          "按地理走廊而非即时热搜时间戳归档信息，可滤除约八成重复报道噪声。",
-          "港务与技术性监管公报往往比财经媒体早两到四周预示真实供应链摩擦。",
-          "用透明原文链接替代黑箱“风险分”，才经得起真实研究推敲。"
+          "将官方门户、Telegram 与 X 动态统一收口进个人知识库，能大幅压低二手转述带来的重复噪声。",
+          "把实体关系图（Maltego）与空间底图（Esri ArcGIS）叠加后，文字动态里看不出的跨区联动轨迹会清楚得多。",
+          "强制经过人工交叉研判闸口，杜绝未经核实的早期传闻流入下游 Diplosync 的正式政策文稿。"
         ]
       },
       "pullQuote": {

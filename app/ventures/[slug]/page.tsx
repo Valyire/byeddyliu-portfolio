@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import venturesData from "@/data/ventures.json";
 import { VentureDetailView } from "@/components/VentureDetailView";
 import { FieldworkDetailView } from "@/components/FieldworkDetailView";
+import { UcircleDetailView } from "@/components/UcircleDetailView";
 
 export const dynamicParams = false;
 
@@ -31,6 +32,9 @@ export default async function VentureDetailPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
+  if (slug === "ucircle") {
+    return <UcircleDetailView />;
+  }
   if (slug === "fieldwork") {
     return <FieldworkDetailView />;
   }

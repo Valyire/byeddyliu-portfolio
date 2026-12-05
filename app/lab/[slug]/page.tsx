@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import labData from "@/data/lab.json";
 import { LabDetailView } from "@/components/LabDetailView";
+import { DiplosyncDetailView } from "@/components/DiplosyncDetailView";
 
 export const dynamicParams = false;
 
@@ -30,6 +31,10 @@ export default async function LabDetailPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
+  if (slug === "diplosync") {
+    return <DiplosyncDetailView />;
+  }
+
   const artifact = labData.artifacts.find((a) => a.slug === slug);
   if (!artifact) notFound();
 
