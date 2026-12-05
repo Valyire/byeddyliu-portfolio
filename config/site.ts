@@ -43,6 +43,8 @@ export interface SiteConfig {
   siteUrl: string;
   domain: string;
   heroImageUrl: string;
+  heroBackdrop: string;
+  heroBackdropAlt: BilingualText;
   heroDiptych: {
     primary: string;
     primaryAlt: BilingualText;
@@ -149,6 +151,11 @@ export const siteConfig: SiteConfig = {
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://byeddyliu.com",
   domain: "byeddyliu.com",
   heroImageUrl: HERO_IMAGE_URL,
+  heroBackdrop: "/images/editorial/hero-twilight-harbor.jpg",
+  heroBackdropAlt: {
+    en: "Victoria Harbour skyline in twilight mist across calm slate water",
+    zh: "暮霭与静水映衬下的维多利亚港天际线",
+  },
   heroDiptych: {
     primary: "/images/editorial/hk-street.jpg",
     primaryAlt: {

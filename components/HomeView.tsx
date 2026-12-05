@@ -15,85 +15,62 @@ export function HomeView() {
 
   return (
     <div>
-      {/* 1. Asymmetric Gallery Hero on Fine-Paper Alabaster Canvas */}
-      <section className="mx-auto max-w-7xl px-6 sm:px-10 py-14 sm:py-20 min-h-[88vh] flex items-center border-b border-[var(--hairline)]">
-        <div className="w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-          {/* Left Column: Generous Whitespace, Quiet Serif Heading & Locked Bio */}
-          <motion.div
-            initial={{ opacity: 0, y: 8 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.65, ease: EDITORIAL_EASE }}
-            className="lg:col-span-5 space-y-6"
-          >
-            <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#6B6862] dark:text-[#9B968E]">
-              {siteConfig.person.baseLocation[lang]}
-            </p>
+      {/* 1. Full-Viewport Editorial Gallery Hero */}
+      <section className="relative min-h-[100svh] w-full overflow-hidden flex flex-col justify-end bg-[#12161D] text-[#F7F5F0]">
+        <motion.img
+          src={siteConfig.heroBackdrop}
+          alt={siteConfig.heroBackdropAlt[lang]}
+          initial={{ scale: 1.04, opacity: 0.92 }}
+          animate={{ scale: 1, opacity: 1 }}
+          transition={{ duration: 1.35, ease: EDITORIAL_EASE }}
+          className="absolute inset-0 h-full w-full object-cover object-center"
+        />
 
-            <h1 className="font-editorial text-4xl sm:text-5xl leading-[1.08] tracking-[-0.015em] text-[#161615] dark:text-[#EFECE6]">
-              Eddy Liu · 刘浩一
-            </h1>
+        {/* Atmospheric Gradient Scrim — preserves serene sky while anchoring bottom editorial typography */}
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 bg-gradient-to-b from-[#0B0E14]/45 via-[#0B0E14]/15 to-[#0B0E14]/82 pointer-events-none"
+        />
 
-            <p className="max-w-md text-[15.5px] leading-[1.75] text-[#6B6862] dark:text-[#9B968E]">
-              {siteConfig.person.heroIntro[lang]}
-            </p>
-
-            <div className="pt-2 flex flex-wrap items-center gap-6 text-xs">
-              <a
-                href="#index"
-                className="text-[#161615] dark:text-[#EFECE6] border-b border-[var(--hairline)] pb-0.5 hover:border-[#7C2D36] dark:hover:border-[#C05A66] transition-colors"
-              >
-                {lang === "en" ? "Selected works ↓" : "工作与研究索引 ↓"}
-              </a>
-              <Link
-                href="/about"
-                className="text-[#6B6862] dark:text-[#9B968E] hover:text-[#161615] dark:hover:text-[#EFECE6] transition-colors"
-              >
-                {lang === "en" ? "About & CV" : "关于与履历"}
-              </Link>
+        {/* Bottom-Anchored Editorial Masthead */}
+        <motion.div
+          initial={{ opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.85, delay: 0.12, ease: EDITORIAL_EASE }}
+          className="relative z-10 mx-auto w-full max-w-7xl px-6 sm:px-10 pt-32 pb-12 sm:pb-16"
+        >
+          <div className="border-t border-white/20 pt-8 sm:pt-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end">
+            <div className="lg:col-span-7 space-y-3">
+              <p className="font-mono text-[11px] uppercase tracking-[0.24em] text-[#E6E2DA]/80">
+                {siteConfig.person.baseLocation[lang]}
+              </p>
+              <h1 className="font-editorial text-4xl sm:text-5xl lg:text-[3.75rem] leading-[1.04] tracking-[-0.015em] text-[#FAF8F4]">
+                Eddy Liu · 刘浩一
+              </h1>
             </div>
-          </motion.div>
 
-          {/* Right Column: Dual-Region Portrait Diptych */}
-          <div className="lg:col-span-7 grid grid-cols-2 gap-4 sm:gap-7 items-start">
-            <motion.figure
-              initial={{ opacity: 0, scale: 0.985 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.75, ease: EDITORIAL_EASE }}
-              className="space-y-2"
-            >
-              <div className="aspect-[3/4] w-full overflow-hidden bg-[#ECE8E0] dark:bg-[#1A1917]">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={siteConfig.heroDiptych.primary}
-                  alt={siteConfig.heroDiptych.primaryAlt[lang]}
-                  className="h-full w-full object-cover saturate-[0.94] contrast-[0.98]"
-                />
-              </div>
-              <figcaption className="text-[11px] text-[#6B6862] dark:text-[#9B968E]">
-                {lang === "en" ? "Hong Kong" : "香港"}
-              </figcaption>
-            </motion.figure>
+            <div className="lg:col-span-5 flex flex-col justify-end space-y-5">
+              <p className="max-w-md text-[15px] sm:text-[15.5px] leading-[1.75] text-[#ECE8E0]/90">
+                {siteConfig.person.heroIntro[lang]}
+              </p>
 
-            <motion.figure
-              initial={{ opacity: 0, scale: 0.985 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.75, delay: 0.1, ease: EDITORIAL_EASE }}
-              className="mt-10 sm:mt-16 space-y-2"
-            >
-              <div className="aspect-[3/4] w-full overflow-hidden bg-[#ECE8E0] dark:bg-[#1A1917]">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={siteConfig.heroDiptych.secondary}
-                  alt={siteConfig.heroDiptych.secondaryAlt[lang]}
-                  className="h-full w-full object-cover saturate-[0.94] contrast-[0.98]"
-                />
+              <div className="flex flex-wrap items-center gap-6 text-xs">
+                <a
+                  href="#index"
+                  className="text-[#FAF8F4] border-b border-white/35 pb-0.5 hover:border-white transition-colors"
+                >
+                  {lang === "en" ? "Selected works ↓" : "工作与研究索引 ↓"}
+                </a>
+                <Link
+                  href="/about"
+                  className="text-[#E6E2DA]/80 hover:text-white transition-colors"
+                >
+                  {lang === "en" ? "About & CV" : "关于与履历"}
+                </Link>
               </div>
-              <figcaption className="text-[11px] text-[#6B6862] dark:text-[#9B968E]">
-                {lang === "en" ? "Providence, RI" : "普罗维登斯"}
-              </figcaption>
-            </motion.figure>
+            </div>
           </div>
-        </div>
+        </motion.div>
       </section>
 
       {/* 2. Asymmetric Two-Column Editorial Index */}
