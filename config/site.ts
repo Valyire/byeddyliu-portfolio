@@ -17,14 +17,20 @@ export interface NavItem {
   children?: NavChildItem[];
 }
 
-export interface HomePortal {
-  id: string;
-  index: string;
+export interface FeaturedWorkItem {
+  slug: string;
   href: string;
-  imageUrl: string;
   title: BilingualText;
-  subtitle: BilingualText;
-  kicker: BilingualText;
+  domain: BilingualText;
+  year: string;
+  summary: BilingualText;
+  imageUrl: string;
+  caption: BilingualText;
+}
+
+export interface NowEntry {
+  label: BilingualText;
+  value: BilingualText;
 }
 
 export interface SiteConfig {
@@ -38,12 +44,13 @@ export interface SiteConfig {
     brandDisplay: string;
     baseLocation: BilingualText;
     positioning: BilingualText;
+    heroIntro: BilingualText;
   };
-  marquee: {
-    en: string;
-    zh: string;
+  now: {
+    updated: string;
+    items: NowEntry[];
   };
-  portals: HomePortal[];
+  featuredWorks: FeaturedWorkItem[];
   contacts: {
     email: string;
     linkedin: string;
@@ -96,61 +103,191 @@ export const siteConfig: SiteConfig = {
     },
     positioning: {
       en: "Policy Researcher, AI Builder & Cross-Border Strategist — APAC & North America",
-      zh: "政策研究者、AI 构建者与跨境策略师 — 亚太与北美",
+      zh: "政策研究者、AI 工具开发者与跨境策略师 — 亚太与北美",
+    },
+    heroIntro: {
+      en: "I study what happens to public policy, cross-border trade, and institutions once they leave the briefing room. Lately I split my weeks between empirical research, primary fieldwork, and small software tools across APAC and North America.",
+      zh: "我关注公共政策、跨国贸易与地方机构离开会议室之后的真实运转。这些年往返于亚太与北美之间，做实证研究、产业田野访谈，也顺手写一些自己日常要用的研究小工具。",
     },
   },
-  marquee: {
-    en: "POLICY & EMPIRICAL RESEARCH  ·  AI & OSINT TOOLING  ·  CROSS-BORDER VENTURES  ·  APAC & NORTH AMERICA",
-    zh: "实证与公共政策研究  ·  AI 与开源情报工具  ·  跨境商业与社群实践  ·  亚太与北美",
+  now: {
+    updated: "Dec 2026",
+    items: [
+      {
+        label: { en: "Reading", zh: "近期在读" },
+        value: {
+          en: "Seeing Like a State — James C. Scott",
+          zh: "《国家的视角》— James C. Scott",
+        },
+      },
+      {
+        label: { en: "Researching", zh: "手头研究" },
+        value: {
+          en: "Bay Area AI enterprise adoption & California watershed mandates",
+          zh: "旧金山湾区 AI 企业采购门槛与加州流域保护法规",
+        },
+      },
+      {
+        label: { en: "Building", zh: "正在开发" },
+        value: {
+          en: "Diplosync (search-grounded IR synthesis) & OSINT Nexus",
+          zh: "Diplosync 国际关系检索工作台与 OSINT Nexus",
+        },
+      },
+    ],
   },
-  portals: [
+  featuredWorks: [
     {
-      id: "research",
-      index: "01 /",
-      href: "/research",
-      kicker: { en: "Empirical & Spatial Policy", zh: "实证政策与空间研究" },
-      title: { en: "Research", zh: "学术与政策研究" },
-      subtitle: {
-        en: "Spatial conflict cartography at Brown Watson Institute alongside quantitative environmental and industrial policy archives.",
-        zh: "布朗大学沃森研究所空间叙事地图，以及环境治理、供应链与宏观实证研究档案。",
+      slug: "costs-of-war",
+      href: "/research/costs-of-war",
+      title: {
+        en: "Costs of War: Federal Spending & Employment",
+        zh: "战争代价项目：联邦军费与就业乘数空间档案",
+      },
+      domain: { en: "Research · Brown Watson Institute", zh: "研究 · 布朗大学沃森研究所" },
+      year: "2025",
+      summary: {
+        en: "I audited 1,500+ R records and 500+ Excel tables with our MPA team to turn Dr. Heidi Peltier's defense-spending findings into a three-part ArcGIS StoryMap and eight Capitol Hill policy one-pagers.",
+        zh: "我和布朗 MPA 小组核对了 1,500 多条 R 数据与 500 余张 Excel 表格，把军费与就业效应研究做成三部曲 ArcGIS StoryMap 和八份单页国会简报。",
       },
       imageUrl: "/images/editorial/research-brown-campus.jpg",
+      caption: {
+        en: "Providence campus fieldwork & Watson Institute empirical outreach.",
+        zh: "罗德岛普罗维登斯校园与沃森研究所实证传播工作。",
+      },
     },
     {
-      id: "ventures",
-      index: "02 /",
-      href: "/ventures",
-      kicker: { en: "Platforms & Fieldwork", zh: "商业实践与田野调研" },
-      title: { en: "Ventures", zh: "商业实践与田野" },
-      subtitle: {
-        en: "Cross-border community systems across 7 US campuses and UCL, Bay Area ecosystem interviews, and Congo supply-chain coordination.",
-        zh: "横跨美英高校的 Ucircle 跨境生态、旧金山湾区产业田野访谈及刚果医疗供应链协调。",
+      slug: "ucircle",
+      href: "/ventures/ucircle",
+      title: {
+        en: "Ucircle Cross-Border Campus Network",
+        zh: "Ucircle 美英高校实名学生社区网络",
+      },
+      domain: { en: "Venture · Hangzhou, Boston & London", zh: "实践 · 杭州、波士顿与伦敦" },
+      year: "2023–Present",
+      summary: {
+        en: "In 2023 I co-founded Ucircle behind mandatory .edu / .ac.uk email verification, growing it to 15,000+ verified students across seven US universities and UCL with 100+ local merchants.",
+        zh: "2023 年我参与创立 Ucircle，坚持 .edu / .ac.uk 学术邮箱实名准入，在美英 8 所高校积累了 15,000+ 认证学生与 100+ 本地合作商户。",
+      },
+      imageUrl: "/images/editorial/research-brown-campus.jpg",
+      caption: {
+        en: "Built across seven US university towns and UCL in Bloomsbury.",
+        zh: "从七所美国大学城延伸至伦敦 UCL 的新生与本地生活网络。",
+      },
+    },
+    {
+      slug: "fieldwork",
+      href: "/ventures/fieldwork",
+      title: {
+        en: "San Francisco Bay Area & Consumer Fieldwork",
+        zh: "旧金山湾区 AI 与北美消费品牌一线田野",
+      },
+      domain: { en: "Fieldwork · SF Bay Area & North America", zh: "田野 · 旧金山湾区与北美" },
+      year: "2025–Present",
+      summary: {
+        en: "I interviewed Bay Area AI founders on procurement hurdles alongside retail and FDA compliance audits for packaged-food brands preparing to enter North American supermarkets.",
+        zh: "在旧金山湾区访谈 AI 初创创始人了解企业采购与推理毛利，同时为中国预包装食品出海拆解 FDA 合规与北美商超账期。",
       },
       imageUrl: "/images/editorial/ventures-sf-bay.jpg",
+      caption: {
+        en: "Marin Headlands morning fog — notes written between SF interviews.",
+        zh: "马林岬角晨雾——两次旧金山访谈间隙记录下的田野笔记。",
+      },
     },
     {
-      id: "lab",
-      index: "03 /",
-      href: "/lab",
-      kicker: { en: "Software & Craft", zh: "工具构建与空间工艺" },
-      title: { en: "Lab", zh: "数字实验室" },
-      subtitle: {
-        en: "Diplosync for IR synthesis, OSINT Nexus intelligence workflows, and editorial craft across spatial and academic journals.",
-        zh: "面向国际关系研究的 Diplosync、OSINT Nexus 开源情报工作流及空间出版工艺。",
+      slug: "diplosync",
+      href: "/lab/diplosync",
+      title: {
+        en: "Diplosync — Search-Grounded IR Workspace",
+        zh: "Diplosync · 面向国际关系研究的检索增强工作台",
+      },
+      domain: { en: "Software · AI Research Tooling", zh: "软件 · 国际关系研究工具" },
+      year: "2025–2026",
+      summary: {
+        en: "I built Diplosync because generic chat models fabricate treaty clauses; it forces primary-source web and treaty lookup before drafting bilingual comparative memos.",
+        zh: "因为通用大模型常杜撰条约条款，我开发了 Diplosync：强制在推理前挂载一手条约与智库文献检索，再进入双语对照起草。",
       },
       imageUrl: "/images/editorial/lab-cartography-desk.jpg",
+      caption: {
+        en: "Built for slower, source-verifiable policy drafting.",
+        zh: "为可溯源核验的政策长文与比较阅读而写的研究工具。",
+      },
     },
     {
-      id: "notes",
-      index: "04 /",
-      href: "/notes",
-      kicker: { en: "Essays & Marginalia", zh: "随笔、书评与策展" },
-      title: { en: "Notes", zh: "随笔与阅读策展" },
-      subtitle: {
-        en: "Bilingual long-form essays from North America and APAC fieldwork alongside museum reflections and strategy marginalia.",
-        zh: "来自北美与亚太田野的双语随笔、艺术展览笔记、博弈论框架与个人阅读书目。",
+      slug: "south-china-sea",
+      href: "/research/south-china-sea",
+      title: {
+        en: "South China Sea Non-Military Mediation Proposal",
+        zh: "致联合国 UNDPPA：南海局势双轨非军事化提案",
       },
-      imageUrl: "/images/editorial/notes-gallery-corridor.jpg",
+      domain: { en: "Policy Memo · UNDPPA Brief", zh: "政策备忘录 · 联合国研究" },
+      year: "2024",
+      summary: {
+        en: "A policy memorandum evaluating neutral UN mediation paired with functional maritime confidence-building measures across a $3.4T/year shipping corridor.",
+        zh: "围绕年过境贸易额 3.4 万亿美元的海运走廊，对比双边外交、联合国—东盟中立斡旋与功能性信任建立措施的可行空间。",
+      },
+      imageUrl: "/images/editorial/research-maritime-dusk.jpg",
+      caption: {
+        en: "Blue hour across Pacific shipping lanes.",
+        zh: "太平洋航道上的蓝调时刻与远海货轮剪影。",
+      },
+    },
+    {
+      slug: "dheafrica",
+      href: "/ventures/dheafrica",
+      title: {
+        en: "Brazzaville Medical Supply-Chain Coordination",
+        zh: "刚果（布）布拉柴维尔跨国医疗物资交付",
+      },
+      domain: { en: "Operations · UC Davis & DHEAfrica", zh: "执行 · UC Davis 与 DHEAfrica" },
+      year: "2022–2023",
+      summary: {
+        en: "I worked with UC Davis partners and NGO DHEAfrica to assess clinic equipment compatibility on the ground in Brazzaville before handling freight manifests and customs clearance.",
+        zh: "联合加州大学戴维斯分校校内机构与 DHEAfrica，先在布拉柴维尔诊所实地核验电压与耗材规格，再统筹越洋货代与清关交接。",
+      },
+      imageUrl: "/images/editorial/venture-maritime-port.jpg",
+      caption: {
+        en: "Coastal freight logistics and port customs paperwork.",
+        zh: "越洋医疗物资配载、商业发票核对与目的港清关协同。",
+      },
+    },
+    {
+      slug: "fast-fashion-framing",
+      href: "/research/fast-fashion-framing",
+      title: {
+        en: "Environmental Framing of Fast Fashion (Pre/Post Covid)",
+        zh: "疫情前后全球快时尚的环境媒介叙事变迁",
+      },
+      domain: { en: "Empirical Study · CSA Conference", zh: "实证论文 · CSA 学术年会" },
+      year: "2023",
+      summary: {
+        en: "With Brianna Rubalcava and Molly McDaniel, I coded 18 international news reports across 20 indicators to track how offshored textile pollution shifted media tone after 2020.",
+        zh: "与合作者依据 4 大框架 20 项指标逐句编码 18 篇全球新闻报道，追踪纺织离岸污染议题如何推动媒体在 2020 年后转向严厉批评。",
+      },
+      imageUrl: "/images/editorial/research-textile-archive.jpg",
+      caption: {
+        en: "Raw linen and wool study accompanying textile supply-chain coding.",
+        zh: "伴随纺织业供应链研究拍摄的原色亚麻与羊毛静物。",
+      },
+    },
+    {
+      slug: "osint-nexus",
+      href: "/lab/osint-nexus",
+      title: {
+        en: "OSINT Nexus — Multilingual Signal Workbench",
+        zh: "OSINT Nexus · 多语种开源情报监测工作台",
+      },
+      domain: { en: "Software · Signal Triage", zh: "软件 · 开源情报追踪" },
+      year: "2025–2026",
+      summary: {
+        en: "A Python-backed triage tool I wrote to cluster regulatory gazettes, shipping advisories, and financial disclosures by region without burying analysts in raw feeds.",
+        zh: "用 Python 编写的多语种信号聚合台，将各地监管公报、海事通告与金融披露按区域和异常度归档，尽量过滤无意义的标题噪音。",
+      },
+      imageUrl: "/images/editorial/research-maritime-dusk.jpg",
+      caption: {
+        en: "Tracking shipping advisories and regulatory inflections across regions.",
+        zh: "面向跨境监管与海运异常信号的轻量研判界面。",
+      },
     },
   ],
   contacts: {

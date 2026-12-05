@@ -1,13 +1,13 @@
 {
   "overview": {
-    "eyebrow": { "en": "02 / VENTURES & FIELDWORK", "zh": "02 / 商业实践与田野调研" },
+    "eyebrow": { "en": "Ventures & Fieldwork", "zh": "商业实践与田野调研" },
     "title": {
-      "en": "Cross-Border Systems, Primary Fieldwork & Operational Execution",
-      "zh": "跨境系统构建、一线产业田野与跨国交付实践"
+      "en": "Platforms Built, Retailers Studied, Shipments Cleared",
+      "zh": "搭建过的平台、访谈过的店长与走完的清关单"
     },
     "subtitle": {
-      "en": "Building durable trust networks, conducting primary consumer and founder fieldwork across North America, and coordinating physical medical logistics in Central Africa.",
-      "zh": "横跨美英高校、旧金山湾区与非洲刚果的实地商业构建、田野调研与供应链协同实践。"
+      "en": "Notes from co-founding a campus community across Boston and London, interviewing Bay Area AI operators, and shipping clinical supplies to Brazzaville.",
+      "zh": "记录美英高校实名学生社区的从零搭建、旧金山湾区 AI 与北美消费品牌一线田野，以及刚果布拉柴维尔跨国医疗物资交付。"
     },
     "coverImage": "/images/editorial/ventures-sf-bay.jpg"
   },
@@ -15,21 +15,26 @@
     {
       "slug": "ucircle",
       "index": "01",
-      "category": { "en": "Hangzhou Quan'an Technology Ltd.", "zh": "杭州全岸科技 · 跨境平台" },
+      "category": { "en": "Hangzhou Quan'an Technology Ltd.", "zh": "杭州全岸科技 · 跨境学生平台" },
+      "role": { "en": "Co-Founder, Equity Partner & Growth Lead", "zh": "联合创始人、权益合伙人兼增长负责人" },
       "title": {
-        "en": "Ucircle Cross-Border Platform",
-        "zh": "Ucircle 跨境学生生态与商业网络"
+        "en": "Ucircle Cross-Border Campus Network",
+        "zh": "Ucircle 美英高校实名学生社区网络"
       },
       "tagline": {
-        "en": "Co-founded and scaled 0-to-1 verified campus infrastructure across 7 US universities and UK G5 (UCL)—combining 97.41% organic search compounding, +31% cross-channel engagement lift, and 100+ commercial merchants across Boston and London.",
-        "zh": "作为杭州全岸科技联合创始人及权益合伙人，从 0 到 1 搭建覆盖美国 7 所高校及英国 G5（UCL）的实名学生社区，实现 97.41% 自然搜索流量占比、+31% 全渠道互动提升与波士顿及伦敦 100+ 本地商业体合作。"
+        "en": "In early 2023 I co-founded Ucircle behind mandatory .edu and .ac.uk email checks across seven US universities and UCL—growing to 15,000+ verified students, 97.41% organic traffic, and 100+ local commercial partners in Boston and London.",
+        "zh": "2023 年初我参与创立 Ucircle，坚持通过 .edu 与 .ac.uk 学术邮箱认证筛选真实学生，覆盖美英 8 所高校与 15,000+ 认证用户，沉淀出 97.41% 自然搜索流量与波士顿、伦敦 100+ 合作商业体。"
       },
       "period": "Jan 2023 – Present (Active Ops 2023–2024; Ongoing Advisory)",
       "location": {
-        "en": "Hangzhou · 7 US Campuses & London (UCL)",
-        "zh": "杭州 · 美国 7 所高校 & 英国伦敦 (UCL)"
+        "en": "Hangzhou · Boston · London (UCL)",
+        "zh": "杭州 · 波士顿 · 伦敦 (UCL)"
       },
       "coverImage": "/images/editorial/research-brown-campus.jpg",
+      "methods": {
+        "en": [".edu/.ac.uk Auth Gate", "Bilingual Search SEO", "B2B Merchant SOPs", "Cross-Channel Editorial"],
+        "zh": ["学术邮箱准入校验", "双语搜索复利", "B2B 商户签约 SOP", "跨平台编辑分发"]
+      },
       "highlights": [
         {
           "value": "15,000+",
@@ -41,43 +46,100 @@
         },
         {
           "value": "100+",
-          "label": { "en": "Boston & London Merchants", "zh": "波士顿与伦敦商业体合作" }
+          "label": { "en": "Boston & London Merchants", "zh": "波士顿与伦敦合作商户" }
         }
       ],
-      "sections": [
+      "narrative": {
+        "context": {
+          "en": "Every September, new international cohorts in Boston, California, and London ran into the same problem: open social feeds and group chats around campus housing were full of unverified middlemen, inflated sublease markups, and copy-pasted city advice. With my co-founders in Hangzhou, I wanted to test whether forcing every member to verify an active .edu or .ac.uk address before posting could keep brokers out without killing growth.",
+          "zh": "每年秋季学期开学前，刚飞往波士顿、加州或伦敦的中国新生都会遇到同样的困境：各类公开社交群和贴吧里的租房转租信息几乎被不透明中介占满，真假难辨。2023 年初，我和杭州的合伙人决定做一个笨测试：如果强制要求所有用户先绑定有效的 .edu 或 .ac.uk 学术邮箱才能发帖和查攻略，把灰产关在门外，社区还会不会长大？"
+        },
+        "methodology": {
+          "en": "Instead of buying short-lived ad bursts during peak orientation weeks, I organized our content calendar around the exact recurring questions incoming students typed into search engines—apartments near specific transit stops, phone plans, bank account documentation, and introductory course selection—while distributing short bilingual field guides across WeChat, Xiaohongshu, TikTok, and Google Ads. On the commercial side, we turned merchant signups into a repeatable intake checklist rather than ad-hoc favors.",
+          "zh": "我们没有把预算耗在迎新季短暂的竞价投流上，而是按新生的真实检索习惯重写了落地指南——细到某个地铁站周边的老旧公寓避坑、手机卡与银行卡预约材料清单、以及基础课选课节奏——并同步分发在微信公众号、小红书、TikTok 与 Google Ads 上。商户端则把波士顿与伦敦餐饮、生活服务合作拆成标准排期表和复购对账流程。"
+        },
+        "findings": {
+          "en": "Tightening the front door actually improved retention. Because sublease posts and peer answers stayed trustworthy across cohorts, new users came through search and word of mouth rather than paid ads—97.41% of traffic arrived organically alongside a +31% engagement lift across social channels, eventually anchoring 15,000+ verified students across seven US universities and UCL plus over 100 local merchants in Boston and London.",
+          "zh": "事后看，在门口加一道看似劝退的邮箱门槛反而保住了长期留存。当转租信息和选课问答维持在同校学长学姐之间流通时，新生自然更愿意推荐给下一届：平台最终积累了 15,000+ 认证校园用户，自然搜索与口碑流量占到 97.41%，多渠道互动率上升 31%，并支撑起波士顿和伦敦超过 100 家本地商户的常态化合作。"
+        },
+        "reflection": {
+          "en": "By late 2024 I stepped back from day-to-day operations to focus on graduate school and research, staying on as an equity partner advising strategy. Running Ucircle taught me more about community trust than any digital-marketing case study: modest entry friction removes noise faster than moderation teams ever can.",
+          "zh": "2024 年下半年我退出了日常一线运营去专注研究生课业与研究，继续以权益合伙人身份参与方向判断。做 Ucircle 最大的收获，比任何互联网增长书都直接：用清晰的规则摩擦过滤噪声，远比事后雇一队人删广告有效得多。"
+        }
+      },
+      "methodologySteps": [
         {
-          "heading": {
-            "en": "Trust Architecture as the Primary Moat",
-            "zh": "以学术邮箱实名门槛构筑社区信任护城河"
-          },
-          "body": {
-            "en": "Overseas student ecosystems routinely fail when grey-market brokers flood open channels. At Ucircle, every account passed mandatory .edu or .ac.uk email verification before accessing subleasing, peer Q&A, or city-level survival guides—turning a fragmented newcomer audience into a verified, multi-cohort community across seven US campuses and UCL.",
-            "zh": "海外留学生社群最常因灰产中介泛滥而失去信任。Ucircle 在底层设计中强制要求通过 .edu 或 .ac.uk 学术邮箱认证，方可进入转租、选课互助与城市落地指南板块，从而将松散的新生流量沉淀为横跨美英 8 校的高信任度实名网络。"
+          "title": { "en": "Academic Email Gate", "zh": "校园邮箱实名过滤" },
+          "detail": {
+            "en": "Required .edu or .ac.uk domain verification prior to posting housing or academic threads, keeping third-party brokers out of peer channels.",
+            "zh": "发帖及查看同校群组须经 .edu / .ac.uk 域名验证，从源头隔绝非本校灰产号与刷屏中介。"
           }
         },
         {
-          "heading": {
-            "en": "Compounding Search Discovery & Offline Commercialization",
-            "zh": "自然搜索复利与本地 B2B 商业闭环"
-          },
-          "body": {
-            "en": "By structuring bilingual arrival guides around recurring seasonal search intent—housing, banking, telecommunications, and course selection—the platform achieved 97.41% organic acquisition and a +31% engagement lift across WeChat, Xiaohongshu, TikTok, and Google Ads. That engaged student graph anchored standardized onboarding and retention SOPs with over 100 commercial merchants across Boston and London, where I continue to advise corporate strategy as an ongoing equity partner.",
-            "zh": "围绕新生行前租房、开户、通信与选课等高频长尾检索意图沉淀双语内容矩阵，平台实现了 97.41% 的自然流量获取与跨平台 +31% 的互动提升。基于高度活跃的真实校园需求，团队在波士顿与伦敦建立起覆盖 100+ 本地商户的标准化联名合作、排期与续约 SOP；目前我仍作为权益合伙人持续提供战略顾问支持。"
+          "title": { "en": "Search-Indexed Arrival Guides", "zh": "长尾意图驱动的双语指南" },
+          "detail": {
+            "en": "Mapped recurring May–August student questions into structured guides that compounded every admissions cycle instead of expiring like feeds.",
+            "zh": "围绕每年 5–8 月行前高频问题沉淀结构化城市指南，使流量跨学年复利而非随信息流沉底。"
+          }
+        },
+        {
+          "title": { "en": "Local Merchant Playbooks", "zh": "波士顿与伦敦本地商户 SOP" },
+          "detail": {
+            "en": "Standardized onboarding packages, seasonal calendar slots, and redemption tracking for 100+ neighborhood businesses around Boston and Bloomsbury.",
+            "zh": "围绕开学季、期中与假期窗口为两地百余家餐饮与生活商户设计标准化联合权益及核销追踪。"
           }
         }
-      ]
+      ],
+      "keyFindings": {
+        "en": [
+          "97.41% of acquisition compounded organically when trustworthy peer housing & arrival answers lived in indexed pages rather than disappearing inside chat threads.",
+          "Enforcing .edu / .ac.uk verification lowered noise early enough that cross-channel social engagement rose +31% without inflating moderation overhead.",
+          "Commercial partners renewed more reliably once campus traffic was organized around verified local zip codes rather than broad overseas impressions."
+        ],
+        "zh": [
+          "将可靠的租房、办卡与选课经验沉淀为可检索页面而非消逝在微信群里，使平台 97.41% 流量来自自然搜索与口碑。",
+          ".edu / .ac.uk 准入验证显著压低社区噪声，使跨渠道互动自然提升 31%，团队不必陷入无穷尽的日常删帖。",
+          "本地商户看重精准邮编与真实在读身份，按校区与入学季排期合作远比笼统买曝光更易续约。"
+        ]
+      },
+      "pullQuote": {
+        "text": {
+          "en": "Zero-friction communities turn into noise within a single semester. A modest verification step at the door is often what keeps useful people in the room.",
+          "zh": "毫无门槛的海外社群不出一个学期就会被广告淹没；门口那道温和却严格的验证，往往才是大家愿意留下来认真说话的原因。"
+        }
+      },
+      "marginNotes": [
+        {
+          "label": { "en": "Footprint", "zh": "覆盖高校" },
+          "text": {
+            "en": "Seven US university campuses plus University College London (UCL) across Boston, California, and London.",
+            "zh": "涵盖加州与波士顿地区 7 所美国高校及英国伦敦大学学院（UCL）。"
+          }
+        },
+        {
+          "label": { "en": "Current Role", "zh": "当前角色" },
+          "text": {
+            "en": "Active operating role 2023–2024; continuing corporate strategy advisory as equity partner.",
+            "zh": "2023–2024 年负责一线运营与增长；目前作为权益合伙人继续提供战略顾问支持。"
+          }
+        }
+      ],
+      "galleryImages": [],
+      "externalLinks": [],
+      "pdfUrl": ""
     },
     {
       "slug": "fieldwork",
       "index": "02",
       "category": { "en": "Primary Fieldwork & Strategy", "zh": "产业田野与战略调研" },
+      "role": { "en": "Independent Research & Strategy Consultant", "zh": "独立研究与策略顾问" },
       "title": {
         "en": "North America & Bay Area Fieldwork",
-        "zh": "北美消费与旧金山湾区 AI 产业田野"
+        "zh": "北美消费品牌准入与旧金山湾区 AI 一线田野"
       },
       "tagline": {
-        "en": "Project-based research practice (Jun 2025 – Present) delivering North American market-entry feasibility, FDA/import compliance mapping for packaged-food brands, and primary founder interviews across the San Francisco Bay Area AI ecosystem.",
-        "zh": "自 2025 年 6 月起的独立项目制研究实践：交付北美消费品及预包装食品市场准入与 FDA 合规测绘，并开展旧金山湾区 AI 生态一线创始人深度访谈。"
+        "en": "From June 2025 onward, I split my project fieldwork between North American FDA/retail market-entry research for packaged-food brands and face-to-face interviews with AI founders across the San Francisco Bay Area.",
+        "zh": "2025 年 6 月起开展独立项目制田野工作：一面为中国消费及预包装食品品牌梳理北美零售与 FDA 标签合规，一面在旧金山湾区约访一线 AI 创业创始人与商业餐饮门店主理人。"
       },
       "period": "Jun 2025 – Present",
       "location": {
@@ -85,54 +147,115 @@
         "zh": "旧金山湾区与北美多城"
       },
       "coverImage": "/images/editorial/ventures-sf-bay.jpg",
+      "methods": {
+        "en": ["Founder Interviews", "FDA Label Audits", "Shelf Margin Modeling", "Commissary Unit Econ"],
+        "zh": ["创始人一对一访谈", "FDA 合规测绘", "商超账期毛利拆解", "餐饮单店单位经济"]
+      },
       "highlights": [
         {
           "value": "Primary",
-          "label": { "en": "Founder & Operator Interviews", "zh": "一线创始人结构化访谈" }
+          "label": { "en": "SF AI Founder Interviews", "zh": "旧金山 AI 创始人面访" }
         },
         {
           "value": "FDA / Retail",
-          "label": { "en": "Cross-Border Food Compliance", "zh": "北美商超准入与合规拆解" }
+          "label": { "en": "Packaged-Food Compliance", "zh": "北美商超准入与合规拆解" }
         },
         {
           "value": "Unit Econ",
-          "label": { "en": "AI & Dining Margin Analysis", "zh": "AI 推理与线下门店毛利模型" }
+          "label": { "en": "Dining & Inference Margins", "zh": "线下门店与 AI 推理毛利" }
         }
       ],
-      "sections": [
+      "narrative": {
+        "context": {
+          "en": "Reading market reports from abroad tends to produce clean PowerPoint arrows and terribly misleading assumptions. Starting in mid-2025, I took on project-based research in two seemingly unrelated rooms: sitting with AI startup founders in San Francisco, and walking North American Asian and mainstream grocery aisles with packaged-food operators planning overseas expansion.",
+          "zh": "隔着太平洋写市场报告，很容易画出整齐漂亮、却与货架或买家脱节的增长曲线。2025 年中开始，我把田野拆进两个看起来毫不相干的现场：一边约旧金山湾区的 AI 创业者喝咖啡聊真实成单阻碍，一边带着中国预包装食品企业的产品清单跑北美华人及主流商超冷柜。"
+        },
+        "methodology": {
+          "en": "In San Francisco, I ran semi-structured interviews focusing not on model demos, but on procurement calendars, SOC-2 and zero-data-retention clauses, and whether heavy reasoning queries ate up flat monthly seat fees. On the consumer side, I mapped FDA nutrition-panel and ingredient compliance gaps, wholesale distributor slotting discounts, and ambient versus cold-chain spoilage for packaged-food SKUs—alongside floor observations inside Bay Area commercial restaurants.",
+          "zh": "在湾区和创业者深聊时，我刻意绕开模型跑分演示，专问大客户法务卡在哪条条款、零数据留存协议怎么签，以及重度用户的推理账单是否击穿固定月费毛利。食品与餐饮端则对照 FDA 营养标签法规逐项排查配方盲区，实地测算常温/冷链头程、批发商扣点以及湾区商圈门店的中餐厨房翻台和排班人效。"
+        },
+        "findings": {
+          "en": "Both worlds ran into the exact same wall: hidden mid-chain economics matter far more than top-of-funnel hype. For packaged-food companies, domestic e-commerce hits often burned margin once pallet minimums, slotting fees, and 60-day broker terms kicked in. For Bay Area AI teams, enterprise expansion stalled unless tools integrated cleanly into existing systems of record and routed routine tasks to cheap models before invoking frontier reasoning.",
+          "zh": "跑完两个完全不同的行业，结论惊人相似：决定生意能不能走通的，几乎都在中游看不见的账期、合规与毛利夹缝里。国内卖爆的零食品牌一旦加上托盘起订量、商超进场费（Slotting Fee）和六十天经销回款周期，原有定价往往失灵；而湾区 AI 产品即便演示惊艳，若没有嵌入客户原有的记录账本并做好大小模型分层路由，试点期过后依然会被退订。"
+        },
+        "reflection": {
+          "en": "Alternating between software founders and warehouse aisles keeps both domains honest. Whenever an enterprise memo sounds abstract, thinking in terms of cold-chain pallets or compliance sign-offs brings the real bottleneck back into focus quickly.",
+          "zh": "同时看软件公司与实体供应链有个意想不到的好处：只要某份商业计划写得太飘，拿冷链货柜周转率或一线合规签字链路对照一下，真正的瓶颈立刻就会露出来。"
+        }
+      },
+      "methodologySteps": [
         {
-          "heading": {
-            "en": "San Francisco Bay Area AI Ecosystem Interviews",
-            "zh": "旧金山湾区 AI 生态一手创始人访谈"
-          },
-          "body": {
-            "en": "Conducted structured primary interviews with Bay Area AI founders and product operators to map product positioning, monetization models, governance exposure, and enterprise adoption bottlenecks. Across interviews, security audit readiness, unhedged inference gross margins, and integration into systems of record mattered far more than raw model benchmarks.",
-            "zh": "通过对旧金山湾区多位 AI 初创创始人及核心运营者开展一对一田野访谈，系统剖析了产品定位、商业化定价、治理合规风险以及企业级采购阻力：数据零留存承诺、推理毛利结构及对核心业务流系统的深度嵌入，远比单一模型跑分更具决定性。"
+          "title": { "en": "Regulatory & Label Screening", "zh": "FDA 标签与进口合规排查" },
+          "detail": {
+            "en": "Checked additive lists, bilingual nutrition formatting, and CBP clearance prerequisites before projecting retail price ladders.",
+            "zh": "先行排查食品添加剂清单、英文营养成分表规范与清关前提条件，再反推零售建议价与利润空间。"
           }
         },
         {
-          "heading": {
-            "en": "North America Packaged-Food & Bay Area Dining Economics",
-            "zh": "北美预包装食品消费与湾区餐饮供应链研究"
-          },
-          "body": {
-            "en": "Delivered retail channel benchmarking, FDA/import regulatory compliance mapping, and consumer willingness-to-pay diagnostics for mainland Chinese consumer and packaged-food enterprises evaluating North American expansion—alongside unit-level supply-chain analysis across Bay Area commercial dining.",
-            "zh": "针对计划进入北美市场的中国消费品与预包装食品品牌开展消费者一线调研、FDA 进口标签合规测绘与主流商超渠道毛利拆解；同时深入湾区商业餐饮一线，分析中央厨房供应链、人力排班与商圈复购逻辑。"
+          "title": { "en": "SF AI Operator Interviews", "zh": "旧金山 AI 团队访谈" },
+          "detail": {
+            "en": "Documented enterprise security review delays, usage-tier unit economics, and workflow retention mechanics from founders.",
+            "zh": "围绕企业安全审计周期、阶梯模型路由毛利与日常留存机制开展一线创始人访谈并整理笔记。"
+          }
+        },
+        {
+          "title": { "en": "Distributor & Kitchen Unit Economics", "zh": "渠道毛利与商圈餐饮实测" },
+          "detail": {
+            "en": "Benchmarked regional distributor margins against direct-to-restaurant commissary delivery and neighborhood repeat cadence.",
+            "zh": "对比区域食品批发商分级利润、中央厨房配送半径以及湾区本地商圈餐饮的复购密度。"
           }
         }
-      ]
+      ],
+      "keyFindings": {
+        "en": [
+          "Packaged-food margins frequently collapse mid-chain unless slotting allowances, broker cuts, and shelf-life rotation are baked in before export.",
+          "Enterprise AI teams win renewal budgets by owning compliance logs and core record workflows—not by beating generic benchmarks by three points.",
+          "Bay Area dining survival relies heavily on commissary scheduling discipline and weekday repeat customers rather than grand-opening social hype."
+        ],
+        "zh": [
+          "消费食品出海若只算 FOB 离岸价与终端零售价，极易在进场费、分销回款期和临期折价环节亏损。",
+          "企业级 AI 能否续约取决于是否接管核心审计台账与合规记录，而非单次基准测试多出几个百分点。",
+          "湾区商业餐饮的抗周期能力几乎完全依赖后厨备餐人效和工作日常客密度，而不是开业首月排队热度。"
+        ]
+      },
+      "pullQuote": {
+        "text": {
+          "en": "Whether looking at enterprise AI procurement or a jar of chili crisp waiting for a grocery endcap, middle-of-chain friction decides what actually stays.",
+          "zh": "不管是企业采购 AI 软件，还是辣椒酱试图摆上北美商超货架，决定生死的从来不是开头有多热闹，而是中游那些枯燥的规则与账期。"
+        }
+      },
+      "marginNotes": [
+        {
+          "label": { "en": "Geography", "zh": "田野范围" },
+          "text": {
+            "en": "Primary interviews in San Francisco & South Bay; retail benchmarking across California & Northeast supermarkets.",
+            "zh": "主要访谈集中在旧金山及南湾，零售与商超标的对标覆盖加州及美东主流亚超与连锁店。"
+          }
+        },
+        {
+          "label": { "en": "Related Essay", "zh": "延伸笔记" },
+          "text": {
+            "en": "Expanded field observations published in /notes/essays/bay-area-fieldwork-notes.",
+            "zh": "完整田野复盘详见随笔专栏《原型与货架之间》。"
+          }
+        }
+      ],
+      "galleryImages": [],
+      "externalLinks": [],
+      "pdfUrl": ""
     },
     {
       "slug": "dheafrica",
       "index": "03",
       "category": { "en": "Global Supply Chain", "zh": "跨国供应链协同" },
+      "role": { "en": "Field Project & Supply-Chain Coordinator", "zh": "实地项目与供应链协调人" },
       "title": {
         "en": "DHEAfrica Medical Supply-Chain Initiative",
-        "zh": "DHEAfrica 跨国医疗物资供应链项目"
+        "zh": "DHEAfrica 跨国医疗物资供应链与诊所交付"
       },
       "tagline": {
-        "en": "Cross-institutional partnership bridging UC Davis entities (ASUCD, Student Health, AggieSurplus) with NGO DHEAfrica through on-site clinic assessments in Brazzaville and end-to-end customs & freight execution.",
-        "zh": "联动加州大学戴维斯分校校内机构（ASUCD、Student Health、AggieSurplus）与非政府组织 DHEAfrica，深入刚果共和国布拉柴维尔开展诊所实地评估并完成跨国清关与货运交付。"
+        "en": "In 2022–2023 I bridged UC Davis campus partners (ASUCD, Student Health, AggieSurplus) and NGO DHEAfrica—running on-site clinic assessments in Brazzaville before clearing international freight into designated clinics.",
+        "zh": "2022 至 2023 年间，我负责衔接加州大学戴维斯分校校内机构（ASUCD、Student Health、AggieSurplus）与 NGO DHEAfrica，先赴刚果共和国布拉柴维尔核查诊所设备需求，再完成越洋货代与清关落地。"
       },
       "period": "Dec 2022 – Sep 2023",
       "location": {
@@ -140,6 +263,10 @@
         "zh": "美国戴维斯 ↔ 刚果共和国布拉柴维尔"
       },
       "coverImage": "/images/editorial/venture-maritime-port.jpg",
+      "methods": {
+        "en": ["Clinic Site Assessment", "Donor Compliance", "Freight Manifests", "Port Clearance"],
+        "zh": ["诊所实地勘察", "校内捐赠合规", "国际货运清单", "目的港清关交接"]
+      },
       "highlights": [
         {
           "value": "Brazzaville",
@@ -154,28 +281,84 @@
           "label": { "en": "Cross-Border Freight & Clearance", "zh": "跨国海空运与清关合规" }
         }
       ],
-      "sections": [
+      "narrative": {
+        "context": {
+          "en": "Well-intentioned medical donations often end up sitting uselessly in hospital storage yards—because someone shipped 110V North American equipment to a 220V clinic, or sent machines whose proprietary consumables cannot be bought locally. When bridging UC Davis surplus resources with NGO DHEAfrica in late 2022, our core commitment was simple: do not pack a single crate until we inspect the receiving clinics in person.",
+          "zh": "国际医疗物资捐赠最常见的失败并不在善意不足，而在于错配：把北美 110V 电压设备寄给 220V 电网的诊所，或者送去一台当地永远买不到配套耗材的机器。2022 年底协调 UC Davis 校内盈余物资对接非洲 NGO DHEAfrica 时，我们定下的第一条规则就是：实地勘察诊所条件之前，不打任何一箱货。"
+        },
+        "methodology": {
+          "en": "On the ground in Brazzaville, we audited voltage stability, autoclave and sterilization setups, storage humidity, and spare-part realities directly with local clinic staff. Back in Davis, I translated those strict physical specs into requisition lists across ASUCD, Student Health, and AggieSurplus—then assembled standardized packing manifests, harmonized customs codes, and bilingual handover sheets for freight forwarders and Congolese port clearance.",
+          "zh": "在刚果（布）布拉柴维尔现场，我们与当地医护逐项核对供电稳定性、高压灭菌条件、仓储防潮以及易损配件的可替代性。回到戴维斯后，我把这套现场硬性规格反推成 ASUCD、Student Health 与 AggieSurplus 三个校内渠道的调拨白名单，并亲自校对国际货代要求的箱单重量、海关 HS 编码与法文/英文免税捐赠核销单据。"
+        },
+        "findings": {
+          "en": "Walking the port paperwork backwards from clinic realities saved weeks of demurrage risk. Having itemized university donor sign-offs matched 1:1 against commercial invoice lines allowed the shipments to clear customs cleanly and arrive intact at their designated clinics in Brazzaville with zero stranded hardware.",
+          "zh": "从最终使用场景倒推清关文书的做法，帮团队避开了大量滞港拆箱查验风险。校方资产注销批件、捐助清单与目的港清关发票做到逐条 1:1 对账后，整批医疗耗材与适配器械顺利完成清关并交接至指定社区诊所。"
+        },
+        "reflection": {
+          "en": "No classroom policy seminar compares with standing beside a customs folder when physical goods cross two continents. It permanently cured me of judging aid or logistics projects by total boxes shipped rather than what actually plugs in and works six months later.",
+          "zh": "没有任何课堂上的“全球治理”讲座，能比盯着跨境货代清关单更能教人敬畏细节。这段经历让我彻底戒掉了只看“捐了多少箱”的视角——半年后依然能插上电正常转起来的设备，才算真正送达。"
+        }
+      },
+      "methodologySteps": [
         {
-          "heading": {
-            "en": "Field Assessment Before Procurement",
-            "zh": "先田野、后采购：布拉柴维尔一线需求校准"
-          },
-          "body": {
-            "en": "Medical aid shipments often fail when equipment arrives incompatible with local clinic voltage, sterilization infrastructure, or spare-part availability. Working directly with DHEAfrica, on-site clinic assessments in Brazzaville established strict hardware and consumable specifications prior to sourcing through UC Davis partners.",
-            "zh": "跨国医疗援助常因设备电压、消毒条件或耗材配件不匹配而在落地后闲置。项目团队与 DHEAfrica 协作，先在布拉柴维尔当地诊所完成基础设施与一线临床需求勘察，再反向锁定 UC Davis 校内物资调拨清单。"
+          "title": { "en": "Clinic Specs Audit in Brazzaville", "zh": "布拉柴维尔现场规格校准" },
+          "detail": {
+            "en": "Inspected grid voltage, sterilization workflow, and clinician priorities on site prior to locking procurement items.",
+            "zh": "先行核查当地电压、灭菌设施与基层医生急需清单，剔除当地无法维护的冗余机型。"
           }
         },
         {
-          "heading": {
-            "en": "Customs Documentation & Accountability Protocols",
-            "zh": "跨时区采购核验与国际清关执行"
-          },
-          "body": {
-            "en": "Coordinated institutional compliance across ASUCD, Student Health, AggieSurplus, international freight forwarders, and destination customs authorities—standardizing donor manifests, commercial invoices, and handover logs so every shipment cleared port and reached its designated clinic intact.",
-            "zh": "统筹协调 ASUCD、Student Health、AggieSurplus、国际货代与目的港清关合规文件，建立标准化的捐赠清单、商业发票与签收台账，确保跨国医疗物资完整清关并交付至指定社区诊所。"
+          "title": { "en": "Multi-Office UC Davis Coordination", "zh": "加州大学戴维斯三机构调拨" },
+          "detail": {
+            "en": "Aligned ASUCD, Student Health, and AggieSurplus property-transfer rules into one consolidated outward inventory.",
+            "zh": "逐一走通校内学生会、健康中心与校产余物处审批口径，形成统一可出境台账。"
+          }
+        },
+        {
+          "title": { "en": "Customs Manifests & Handover", "zh": "跨境清关单证与签收" },
+          "detail": {
+            "en": "Prepared harmonized HS classifications, donor affidavits, and signed receiving protocols across freight partners.",
+            "zh": "核对关税豁免声明、商业发票与装箱单细节，直至诊所签署点收台账。"
           }
         }
-      ]
+      ],
+      "keyFindings": {
+        "en": [
+          "Pre-shipment site inspection prevents up to half of typical medical-donation incompatibility (voltage, plugs, missing consumables).",
+          "Aligning donor-institution asset write-off letters early avoids week-long delays once goods reach freight consolidation.",
+          "Clear 1:1 manifest line matching between English donor forms and destination customs classifications keeps port clearance predictable."
+        ],
+        "zh": [
+          "先勘察、后配货能提前规避绝大多数因电压、插头制式及耗材断供导致的设备闲置。",
+          "把校方资产核销文件与货代截关时间线绑定，可避免货物在起运仓滞留。",
+          "起运清单与目的港海关申报品名保持逐条对应，是保证援助物资不被扣关的核心门槛。"
+        ]
+      },
+      "pullQuote": {
+        "text": {
+          "en": "The measure of an international shipment isn't how many crates leave California—it's whether the clinic can plug it in safely six months later.",
+          "zh": "衡量跨国医疗协作的标尺，从来不是加州仓库发出了多少箱，而是半年后诊所里的医护能不能安全通电用起来。"
+        }
+      },
+      "marginNotes": [
+        {
+          "label": { "en": "Partners", "zh": "协作方" },
+          "text": {
+            "en": "UC Davis ASUCD, Student Health & Counseling Services, AggieSurplus, and DHEAfrica.",
+            "zh": "UC Davis 学生会 (ASUCD)、校医院、AggieSurplus 资产平台及 NGO DHEAfrica。"
+          }
+        },
+        {
+          "label": { "en": "Field Note", "zh": "执行注记" },
+          "text": {
+            "en": "Site visits conducted in Brazzaville (Republic of the Congo) before finalizing shipment crates.",
+            "zh": "所有调拨清单均于布拉柴维尔现场确认诊所配套条件后最终锁定。"
+          }
+        }
+      ],
+      "galleryImages": [],
+      "externalLinks": [],
+      "pdfUrl": ""
     }
   ]
 }

@@ -26,6 +26,9 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
       const savedLang = window.localStorage.getItem("portfolio_lang");
       if (savedLang === "en" || savedLang === "zh") {
         setLangState(savedLang);
+        document.documentElement.lang = savedLang === "zh" ? "zh-CN" : "en";
+      } else {
+        document.documentElement.lang = "en";
       }
       const savedTheme = window.localStorage.getItem("byeddyliu_theme");
       const activeTheme: Theme =
@@ -39,6 +42,7 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
 
   const setLang = (nextLang: Lang) => {
     setLangState(nextLang);
+    document.documentElement.lang = nextLang === "zh" ? "zh-CN" : "en";
     try {
       window.localStorage.setItem("portfolio_lang", nextLang);
     } catch {

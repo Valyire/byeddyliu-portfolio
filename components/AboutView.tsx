@@ -63,9 +63,9 @@ export function AboutView() {
   };
 
   return (
-    <PageFade className="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-10">
+    <PageFade className="mx-auto max-w-7xl px-6 py-16 sm:px-10 sm:py-24">
       {/* Portrait & Narrative Split */}
-      <section className="grid grid-cols-1 lg:grid-cols-12 gap-12 pb-20 border-b border-[var(--hairline)]">
+      <section className="grid grid-cols-1 lg:grid-cols-12 gap-12 pb-16 border-b border-[var(--hairline)]">
         <div className="lg:col-span-5">
           <div className="aspect-[4/5] w-full overflow-hidden border border-[var(--hairline)] bg-[#ECE8E0] dark:bg-[#1A1917]">
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -75,7 +75,7 @@ export function AboutView() {
               className="h-full w-full object-cover"
             />
           </div>
-          <div className="mt-4 flex flex-wrap gap-2 font-mono text-[11px] text-[#6B6862] dark:text-[#9B968E]">
+          <div className="mt-4 flex flex-wrap gap-2 text-xs text-[#6B6862] dark:text-[#9B968E]">
             {aboutData.timeline[lang].map((city, idx) => (
               <React.Fragment key={city}>
                 <span>{city}</span>
@@ -87,21 +87,21 @@ export function AboutView() {
 
         <div className="lg:col-span-7 flex flex-col justify-between space-y-8">
           <div>
-            <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-[#7C2D36] dark:text-[#C05A66] mb-3">
+            <p className="text-xs text-[#7C2D36] dark:text-[#C05A66] mb-3">
               {aboutData.eyebrow[lang]}
             </p>
-            <h1 className="font-editorial text-4xl sm:text-6xl text-[#161615] dark:text-[#EFECE6] leading-[1.04] mb-4">
+            <h1 className="font-editorial text-3xl sm:text-4xl text-[#161615] dark:text-[#EFECE6] leading-[1.12] mb-4">
               {aboutData.title[lang]}
             </h1>
-            <p className="text-base sm:text-lg text-[#6B6862] dark:text-[#9B968E] mb-8">
+            <p className="text-[15.5px] text-[#6B6862] dark:text-[#9B968E] mb-8">
               {aboutData.subtitle[lang]}
             </p>
 
-            <div className="space-y-5">
+            <div className="max-w-[65ch] space-y-5">
               {aboutData.narrative[lang].map((para, i) => (
                 <p
                   key={i}
-                  className="text-sm sm:text-base leading-8 text-[#161615]/85 dark:text-[#EFECE6]/85"
+                  className="text-[15.5px] leading-[1.75] text-[#161615]/85 dark:text-[#EFECE6]/85"
                 >
                   {para}
                 </p>
@@ -109,7 +109,7 @@ export function AboutView() {
             </div>
           </div>
 
-          <div className="pt-6 border-t border-[var(--hairline)] flex flex-wrap items-center gap-4 text-xs font-mono">
+          <div className="pt-6 border-t border-[var(--hairline)] flex flex-wrap items-center gap-4 text-xs">
             <a
               href={`mailto:${siteConfig.contacts.email}`}
               className="inline-flex items-center gap-2 text-[#161615] dark:text-[#EFECE6] hover:text-[#7C2D36] dark:hover:text-[#C05A66]"
@@ -148,9 +148,9 @@ export function AboutView() {
       </section>
 
       {/* Education, Distinctions, Technical Stack & Languages */}
-      <section className="grid grid-cols-1 lg:grid-cols-12 gap-12 py-20 border-b border-[var(--hairline)]">
+      <section className="grid grid-cols-1 lg:grid-cols-12 gap-12 py-16 border-b border-[var(--hairline)]">
         <div className="lg:col-span-6 space-y-6">
-          <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-[#7C2D36] dark:text-[#C05A66]">
+          <h2 className="text-xs font-medium text-[#7C2D36] dark:text-[#C05A66]">
             {lang === "en" ? "Education & Distinctions" : "教育背景与学术认证"}
           </h2>
           <div className="divide-y divide-[var(--hairline)] border-y border-[var(--hairline)]">
@@ -160,26 +160,24 @@ export function AboutView() {
                   <div className="font-editorial text-2xl text-[#161615] dark:text-[#EFECE6]">
                     {edu.degree[lang]}
                   </div>
-                  <span className="font-mono text-[11px] text-[#6B6862] dark:text-[#9B968E]">
+                  <span className="text-xs text-[#6B6862] dark:text-[#9B968E]">
                     {edu.period}
                   </span>
                 </div>
                 <div className="text-xs font-medium text-[#7C2D36] dark:text-[#C05A66] mt-1">
                   {edu.institution[lang]} · {edu.location[lang]}
                 </div>
-                <div className="text-xs text-[#6B6862] dark:text-[#9B968E] mt-2">
+                <div className="text-xs leading-relaxed text-[#6B6862] dark:text-[#9B968E] mt-2">
                   {edu.note[lang]}
                 </div>
               </div>
             ))}
           </div>
 
-          <ul className="space-y-2 pt-2 text-xs text-[#6B6862] dark:text-[#9B968E]">
+          <ul className="space-y-2 pt-2 text-xs leading-relaxed text-[#6B6862] dark:text-[#9B968E]">
             {aboutData.distinctions[lang].map((d, i) => (
               <li key={i} className="flex items-start gap-2.5">
-                <span className="font-mono text-[#7C2D36] dark:text-[#C05A66]">
-                  —
-                </span>
+                <span className="text-[#7C2D36] dark:text-[#C05A66]">—</span>
                 <span>{d}</span>
               </li>
             ))}
@@ -187,14 +185,14 @@ export function AboutView() {
         </div>
 
         <div className="lg:col-span-3 space-y-5">
-          <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-[#7C2D36] dark:text-[#C05A66]">
+          <h2 className="text-xs font-medium text-[#7C2D36] dark:text-[#C05A66]">
             {lang === "en" ? "Technical Stack" : "技术与工具栈"}
           </h2>
           <ul className="divide-y divide-[var(--hairline)] border-y border-[var(--hairline)]">
             {aboutData.stack[lang].map((item) => (
               <li
                 key={item}
-                className="py-3.5 text-sm text-[#161615] dark:text-[#EFECE6]"
+                className="py-3 text-sm text-[#161615] dark:text-[#EFECE6]"
               >
                 {item}
               </li>
@@ -203,14 +201,14 @@ export function AboutView() {
         </div>
 
         <div className="lg:col-span-3 space-y-5">
-          <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-[#7C2D36] dark:text-[#C05A66]">
+          <h2 className="text-xs font-medium text-[#7C2D36] dark:text-[#C05A66]">
             {lang === "en" ? "Languages" : "工作语言"}
           </h2>
           <ul className="divide-y divide-[var(--hairline)] border-y border-[var(--hairline)]">
             {aboutData.languages[lang].map((item) => (
               <li
                 key={item}
-                className="py-3.5 text-sm text-[#161615] dark:text-[#EFECE6]"
+                className="py-3 text-sm text-[#161615] dark:text-[#EFECE6]"
               >
                 {item}
               </li>
@@ -219,31 +217,29 @@ export function AboutView() {
         </div>
       </section>
 
-      {/* Three-Lens Experience Dossier (Synthesizing 3 Oriented CVs) */}
-      <section className="py-20 border-b border-[var(--hairline)]">
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 border-b border-[var(--hairline)] mb-10">
+      {/* Three-Lens Experience Dossier */}
+      <section className="py-16 border-b border-[var(--hairline)]">
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 border-b border-[var(--hairline)] mb-8">
           <div>
-            <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#7C2D36] dark:text-[#C05A66] mb-2">
-              {lang === "en"
-                ? "EXPERIENCE · THREE LENSES"
-                : "多维履历 · 三个切面"}
+            <p className="text-xs text-[#7C2D36] dark:text-[#C05A66] mb-2">
+              {lang === "en" ? "Experience · Three Tracks" : "工作履历 · 三个面向"}
             </p>
-            <h2 className="font-editorial text-3xl sm:text-4xl text-[#161615] dark:text-[#EFECE6]">
+            <h2 className="font-editorial text-2xl sm:text-3xl text-[#161615] dark:text-[#EFECE6]">
               {lang === "en"
-                ? "Selected Institutional & Field Roles"
-                : "机构研究、商业构建与学术编务脉络"}
+                ? "Institutional, Field & Editorial Roles"
+                : "机构研究、商业实践与学术编务经历"}
             </h2>
           </div>
 
-          <div className="flex flex-wrap gap-5">
+          <div className="flex flex-wrap gap-6">
             {aboutData.experienceLenses.map((lens, idx) => (
               <button
                 key={lens.id}
                 type="button"
                 onClick={() => setActiveLensIdx(idx)}
-                className={`pb-2 text-xs font-medium border-b-2 transition-colors cursor-pointer ${
+                className={`pb-1.5 text-xs border-b transition-colors cursor-pointer ${
                   activeLensIdx === idx
-                    ? "border-[#7C2D36] dark:border-[#C05A66] text-[#161615] dark:text-[#EFECE6]"
+                    ? "border-[#7C2D36] dark:border-[#C05A66] text-[#161615] dark:text-[#EFECE6] font-medium"
                     : "border-transparent text-[#6B6862] dark:text-[#9B968E] hover:text-[#161615] dark:hover:text-[#EFECE6]"
                 }`}
               >
@@ -253,7 +249,7 @@ export function AboutView() {
           </div>
         </div>
 
-        <p className="text-sm text-[#6B6862] dark:text-[#9B968E] max-w-3xl mb-8">
+        <p className="text-[14.5px] leading-[1.7] text-[#6B6862] dark:text-[#9B968E] max-w-3xl mb-8">
           {activeLens.summary[lang]}
         </p>
 
@@ -264,18 +260,18 @@ export function AboutView() {
               className="py-7 grid grid-cols-1 lg:grid-cols-12 gap-4 items-start"
             >
               <div className="lg:col-span-4 space-y-1">
-                <div className="font-mono text-xs text-[#7C2D36] dark:text-[#C05A66]">
+                <div className="text-xs text-[#7C2D36] dark:text-[#C05A66]">
                   {entry.period}
                 </div>
                 <div className="font-medium text-sm text-[#161615] dark:text-[#EFECE6]">
                   {entry.org[lang]}
                 </div>
               </div>
-              <div className="lg:col-span-8 space-y-2">
-                <div className="font-editorial text-2xl text-[#161615] dark:text-[#EFECE6]">
+              <div className="lg:col-span-8 max-w-[65ch] space-y-2">
+                <div className="font-editorial text-xl sm:text-2xl text-[#161615] dark:text-[#EFECE6]">
                   {entry.role[lang]}
                 </div>
-                <p className="text-sm leading-relaxed text-[#6B6862] dark:text-[#9B968E]">
+                <p className="text-[14.5px] leading-[1.75] text-[#6B6862] dark:text-[#9B968E]">
                   {entry.detail[lang]}
                 </p>
               </div>
@@ -285,40 +281,40 @@ export function AboutView() {
       </section>
 
       {/* Understated Correspondence Form */}
-      <section className="pt-20 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+      <section className="pt-16 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
         <div className="lg:col-span-5 space-y-3">
-          <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#7C2D36] dark:text-[#C05A66]">
-            {lang === "en" ? "CORRESPONDENCE" : "通信与交流"}
+          <p className="text-xs text-[#7C2D36] dark:text-[#C05A66]">
+            {lang === "en" ? "Correspondence" : "通信与联络"}
           </p>
-          <h2 className="font-editorial text-3xl sm:text-4xl text-[#161615] dark:text-[#EFECE6]">
+          <h2 className="font-editorial text-2xl sm:text-3xl text-[#161615] dark:text-[#EFECE6]">
             {lang === "en" ? "Write a Note" : "发送邮件留言"}
           </h2>
-          <p className="text-sm leading-relaxed text-[#6B6862] dark:text-[#9B968E]">
+          <p className="text-[14.5px] leading-[1.75] text-[#6B6862] dark:text-[#9B968E]">
             {lang === "en"
-              ? "For research exchanges, speaking, or independent project inquiries across APAC and North America."
-              : "欢迎就实证研究、跨区域商业交流、空间叙事或独立协作致信。"}
+              ? "Welcome notes on empirical research, fieldwork across APAC and North America, or small software collaborations."
+              : "欢迎就实证研究、亚太与北美田野观察或研究工具开发来信交流。"}
           </p>
         </div>
 
         <div className="lg:col-span-7">
           {status === "sent" ? (
-            <div className="border border-[var(--hairline)] bg-[#ECE8E0]/60 dark:bg-[#1A1917] p-8 space-y-4">
-              <CheckCircle2 className="h-7 w-7 text-[#7C2D36] dark:text-[#C05A66]" />
+            <div className="border border-[var(--hairline)] bg-[#ECE8E0]/50 dark:bg-[#1A1917] p-8 space-y-4">
+              <CheckCircle2 className="h-6 w-6 text-[#7C2D36] dark:text-[#C05A66]" />
               <h3 className="font-editorial text-2xl">
                 {lang === "en" ? "Message Prepared" : "留言已就绪"}
               </h3>
               <p className="text-xs sm:text-sm text-[#6B6862] dark:text-[#9B968E]">
                 {isPlaceholderKey
                   ? lang === "en"
-                    ? `Web3Forms is awaiting an ACCESS_KEY in config/site.ts. You may send directly to ${siteConfig.contacts.email} below.`
-                    : `当前表单处于预览模式（在 config/site.ts 配置 Web3Forms ACCESS_KEY 后可直接提交）。点击下方可直接发送邮件至 ${siteConfig.contacts.email}。`
+                    ? `Web3Forms is awaiting an ACCESS_KEY in config/site.ts. You can write directly to ${siteConfig.contacts.email} below.`
+                    : `当前表单处于预览模式（在 config/site.ts 配置 Web3Forms ACCESS_KEY 后即可直发）。也可点击下方直接发送邮件至 ${siteConfig.contacts.email}。`
                   : lang === "en"
-                    ? "Thank you for writing. Your note has been sent via Web3Forms."
-                    : "感谢来信，信息已通过 Web3Forms 发送成功。"}
+                    ? "Thank you for writing. Your note has been sent."
+                    : "感谢来信，留言已发出。"}
               </p>
               <a
                 href={mailtoHref}
-                className="inline-flex items-center gap-2 rounded-full bg-[#161615] dark:bg-[#EFECE6] px-5 py-2 text-xs font-medium text-[#F5F3EE] dark:text-[#111110]"
+                className="inline-flex items-center gap-2 border border-[#161615] dark:border-[#EFECE6] px-5 py-2 text-xs text-[#161615] dark:text-[#EFECE6] hover:bg-[#161615] hover:text-[#F5F3EE] dark:hover:bg-[#EFECE6] dark:hover:text-[#111110] transition-colors"
               >
                 <Mail className="h-3.5 w-3.5" />
                 {siteConfig.contacts.email}
@@ -328,7 +324,7 @@ export function AboutView() {
             <form onSubmit={handleSubmit} className="space-y-4">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block font-mono text-[11px] uppercase tracking-wider text-[#6B6862] dark:text-[#9B968E] mb-1.5">
+                  <label className="block text-xs text-[#6B6862] dark:text-[#9B968E] mb-1.5">
                     {lang === "en" ? "Name *" : "姓名 *"}
                   </label>
                   <input
@@ -340,7 +336,7 @@ export function AboutView() {
                   />
                 </div>
                 <div>
-                  <label className="block font-mono text-[11px] uppercase tracking-wider text-[#6B6862] dark:text-[#9B968E] mb-1.5">
+                  <label className="block text-xs text-[#6B6862] dark:text-[#9B968E] mb-1.5">
                     {lang === "en" ? "Email *" : "邮箱 *"}
                   </label>
                   <input
@@ -354,7 +350,7 @@ export function AboutView() {
               </div>
 
               <div>
-                <label className="block font-mono text-[11px] uppercase tracking-wider text-[#6B6862] dark:text-[#9B968E] mb-1.5">
+                <label className="block text-xs text-[#6B6862] dark:text-[#9B968E] mb-1.5">
                   {lang === "en" ? "Message *" : "内容 *"}
                 </label>
                 <textarea
@@ -370,14 +366,14 @@ export function AboutView() {
                 <p className="text-xs text-[#7C2D36] dark:text-[#C05A66]">
                   {lang === "en"
                     ? `Submission error. Please write directly to ${siteConfig.contacts.email}.`
-                    : `提交失败，请直接发邮件至 ${siteConfig.contacts.email}。`}
+                    : `提交失败，请直接写信至 ${siteConfig.contacts.email}。`}
                 </p>
               )}
 
               <button
                 type="submit"
                 disabled={status === "submitting"}
-                className="inline-flex items-center gap-2 rounded-full bg-[#161615] dark:bg-[#EFECE6] px-6 py-2.5 text-xs font-medium text-[#F5F3EE] dark:text-[#111110] hover:bg-[#7C2D36] dark:hover:bg-[#C05A66] dark:hover:text-white transition-colors cursor-pointer"
+                className="inline-flex items-center gap-2 border border-[#161615] dark:border-[#EFECE6] bg-[#161615] dark:bg-[#EFECE6] px-6 py-2.5 text-xs font-medium text-[#F5F3EE] dark:text-[#111110] hover:bg-[#7C2D36] hover:border-[#7C2D36] dark:hover:bg-[#C05A66] dark:hover:border-[#C05A66] dark:hover:text-white transition-colors cursor-pointer"
               >
                 <Send className="h-3.5 w-3.5" />
                 <span>

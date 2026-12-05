@@ -1,22 +1,22 @@
 {
-  "eyebrow": { "en": "05 / ABOUT", "zh": "05 / 关于与联络" },
+  "eyebrow": { "en": "About", "zh": "关于与履历" },
   "title": {
     "en": "Haoyi (Eddy) Liu · 刘浩一",
     "zh": "刘浩一 · Haoyi (Eddy) Liu"
   },
   "subtitle": {
-    "en": "Policy Researcher, AI Builder & Cross-Border Strategist based across APAC & North America.",
-    "zh": "往返于亚太与北美之间的政策研究者、AI 构建者与跨境策略师。"
+    "en": "Policy researcher, software builder, and cross-border strategist splitting time across APAC and North America.",
+    "zh": "往返于亚太与北美之间的政策研究者、软件工具开发者与跨境策略实践者。"
   },
   "portraitImage": "/images/editorial/about-editorial-portrait.jpg",
   "narrative": {
     "en": [
-      "Born in Hangzhou and educated across California and New England, my work sits at the intersection of empirical policy research, cross-border commercial strategy, and software tooling. Whether harmonizing multi-decade conflict datasets at Brown University's Watson Institute, tracking Bay-Delta watershed governance in California, or building verified campus networks across Boston and London, I care about turning messy real-world complexity into legible, durable systems.",
-      "Across APAC and North America—from Hangzhou and Hong Kong to Providence, the San Francisco Bay Area, and field assignments in Brazzaville—I divide my time between spatial cartography, primary industry fieldwork, and building AI-assisted research workflows such as Diplosync and OSINT Nexus."
+      "I grew up in Hangzhou and studied in California and New England. Most of my work asks a straightforward question: why do well-written policies or product plans behave differently once they hit customs forms, grocery distributors, or state agency desks? At Brown University's Watson Institute, I cleaned multi-decade war-spending spreadsheets alongside scholars so legislative staffers could read them in one sitting; in California, I worked on Bay-Delta endangered habitat mandates; and during undergrad, I co-founded a verified student community that grew across Boston and London.",
+      "Across APAC and North America—moving between Hangzhou, Hong Kong, Providence, the San Francisco Bay Area, and a brief supply-chain assignment in Brazzaville—I spend my time alternating between empirical policy research, primary founder and retail fieldwork, and building small source-grounded software tools like Diplosync and OSINT Nexus."
     ],
     "zh": [
-      "出生于杭州，求学于美国加利福尼亚与新英格兰地区，我的实践始终处于实证政策研究、跨境商业策略与数字工具构建的交汇处。无论是在布朗大学沃森研究所梳理跨年代防务财政数据集、在加州追踪海湾三角洲环境监管，还是在波士顿与伦敦从零搭建实名校园社区网络，我始终关注如何将高度复杂的现实系统转化为清晰、可持续运转的架构。",
-      "如今我的研究与工作轨迹横跨亚太与北美——从杭州、香港延伸至普罗维登斯、旧金山湾区以及刚果布拉柴维尔的实地项目——在空间地理叙事、一手产业田野访谈以及 Diplosync、OSINT Nexus 等 AI 研究工具开发之间持续探索。"
+      "我在杭州长大，后来分别在加州戴维斯与新英格兰求学。过去几年里，我关心的大多是一个很朴素的问题：为什么纸面上严丝合缝的政策条文或商业计划，一旦遇到海关清关表、冷链分销商或州政府环保听证会，往往走样变形？在布朗大学沃森研究所，我和同学一起核验跨年代防务财政表格并做成国会山单页简报；在加州追踪海湾三角洲濒危鱼类保护法规；本科期间也和伙伴搭建了一套覆盖美英八所高校的实名学生社区。",
+      "如今我的日常在杭州、香港、普罗维登斯与旧金山湾区之间切换（也曾因医疗物资项目短期到访刚果布拉柴维尔）。一边继续做政策实证与一线田野访谈，一边自己动手写 Diplosync 和 OSINT Nexus 这类减少文献幻觉的研究小工具。"
     ]
   },
   "timeline": {
@@ -36,8 +36,8 @@
         "zh": "布朗大学 · 沃森国际与公共事务研究所"
       },
       "note": {
-        "en": "Quantitative Policy Analysis, Global Governance, Strategic Communication & Costs of War Capstone.",
-        "zh": "定量政策分析、全球治理、战略传播及 Costs of War 毕业实证项目。"
+        "en": "Quantitative policy analysis, global governance, strategic communication, and the Costs of War MPA Capstone.",
+        "zh": "主修定量政策分析、全球治理与战略传播，完成 Costs of War 毕业实证项目。"
       }
     },
     {
@@ -52,7 +52,7 @@
         "zh": "加州大学戴维斯分校 (UC Davis)"
       },
       "note": {
-        "en": "GPA 3.31 / 4.0 · Brick Seminar Club Co-Founder & VP · DHEAfrica Field Coordinator.",
+        "en": "GPA 3.31 / 4.0 · Co-Founder & VP, Brick Seminar Club · Field Coordinator for DHEAfrica.",
         "zh": "GPA 3.31 / 4.0 · Brick Seminar 学术社团联合创始人兼副主席 · DHEAfrica 实地协调人。"
       }
     }
@@ -61,39 +61,39 @@
     "en": [
       "GRE General Test: 332 / 340 (Verbal 165 — 95th Percentile; Quantitative 167 — 75th Percentile)",
       "Certifications: UNESCO (AI & Rule of Law) · UNODA (United Nations Office for Disarmament Affairs)",
-      "CSA 2023 Annual Conference Presenter · Environmental & Supply-Chain Frameworks in Global Fast Fashion"
+      "CSA 2023 Annual Conference Presenter · Environmental Framing of Global Fast Fashion"
     ],
     "zh": [
       "GRE 成绩：332 / 340（语文 165 — 全球前 5%；数学 167 — 前 25%）",
       "国际认证：联合国教科文组织（UNESCO · AI 与法治）· 联合国裁军事务厅（UNODA）",
-      "2023 加州社会学学会（CSA）年会报告人：全球快时尚环境与供应链治理框架研究"
+      "2023 加州社会学学会（CSA）年会报告人：快时尚环境叙事研究"
     ]
   },
   "experienceLenses": [
     {
       "id": "policy-intel",
-      "label": { "en": "01 / Policy, ESG & Market Intelligence", "zh": "01 / 政策、ESG 与市场情报" },
+      "label": { "en": "Policy, ESG & Market Intelligence", "zh": "政策、ESG 与市场情报" },
       "summary": {
-        "en": "Empirical regulatory mapping, primary stakeholder interviewing, and quantitative ESG/policy analysis across North America and Greater China.",
-        "zh": "聚焦跨区域合规与监管测绘、一手创始人及利益相关方访谈，以及 R/Excel 与空间数据的 ESG 及公共政策实证。"
+        "en": "Regulatory mapping, primary stakeholder interviews, and quantitative ESG and fiscal policy analysis.",
+        "zh": "聚焦跨区域监管合规梳理、创始人与一线经营者访谈，以及基于 R 与空间的实证政策分析。"
       },
       "entries": [
         {
-          "org": { "en": "Cross-Border Strategy, Market & Policy Intelligence Practice", "zh": "跨境策略、市场与政策情报咨询实践" },
-          "role": { "en": "Principal Research & Strategy Consultant (Project-Based)", "zh": "首席研究与策略顾问（项目制）" },
+          "org": { "en": "Independent Research & Strategy Practice", "zh": "独立跨境研究与市场咨询实践" },
+          "role": { "en": "Principal Research & Strategy Consultant", "zh": "独立研究与策略顾问（项目制）" },
           "period": "Jun 2025 – Present",
           "detail": {
-            "en": "Delivered North American market-entry feasibility and FDA/import regulatory mapping for consumer & packaged-food enterprises; conducted structured primary interviews across the San Francisco Bay Area AI ecosystem.",
-            "zh": "为消费品与预包装食品企业交付北美准入可行性与 FDA 监管合规测绘；深度访谈旧金山湾区 AI 创始人与运营者，拆解产品定位、单位经济与采纳瓶颈。"
+            "en": "Conducted North American market-entry and FDA labeling audits for Chinese consumer and packaged-food companies, alongside structured interviews with Bay Area AI founders on procurement friction and inference margins.",
+            "zh": "为中国消费品与预包装食品品牌梳理北美市场准入及 FDA 成分标签合规；在旧金山湾区一线访谈 AI 创业创始人，拆解企业采购审查与推理成本结构。"
           }
         },
         {
           "org": { "en": "Environment California", "zh": "Environment California（加州环境保护组织）" },
-          "role": { "en": "Policy Coordination Contributor — Regulatory & Habitat Governance", "zh": "政策协调研究员 — 环境监管与栖息地治理" },
+          "role": { "en": "Policy Coordination Contributor", "zh": "政策协调研究员 — 流域监管与栖息地保护" },
           "period": "Sep – Oct 2026",
           "detail": {
-            "en": "Coordinated multi-stakeholder outreach and coalition action briefs targeting California environmental agencies on Sacramento–San Joaquin Bay-Delta protected-area and endangered Delta Smelt habitat standards.",
-            "zh": "围绕萨克拉门托-圣华金河口三角洲保护区及濒危 Delta Smelt 栖息地治理标准，协调多方环保联盟撰写面向加州监管机构的政策简报。"
+            "en": "Drafted coalition policy briefs and coordinated multi-stakeholder outreach to California environmental agencies covering Sacramento–San Joaquin Bay-Delta protected-area and Delta Smelt habitat standards.",
+            "zh": "围绕萨克拉门托-圣华金河口三角洲保护区及濒危 Delta Smelt 栖息地治理标准，起草联合行动简报并与加州环境监管机构沟通对齐。"
           }
         },
         {
@@ -101,27 +101,27 @@
           "role": { "en": "Research Event Coordinator & Digital Media Principal", "zh": "研究项目协调人兼数字叙事负责人" },
           "period": "Jan – May 2025",
           "detail": {
-            "en": "Partnered with Dr. Stephanie Savell, Dr. Heidi Peltier & William D. Hartung to audit 1,500+ R records and 500+ Excel series into a 1-page Capitol Hill Policy Brief and 3-part Esri ArcGIS StoryMap.",
-            "zh": "与项目主任 Dr. Stephanie Savell 及资深学者协作核验 1,500+ 条 R 记录与 500+ 份 Excel 表格，输出单页国会山政策简报与三部曲 Esri ArcGIS StoryMap。"
+            "en": "Worked with Dr. Stephanie Savell, Dr. Heidi Peltier, and William D. Hartung to cross-verify 1,500+ R records and 500+ Excel tables into a 1-page Capitol Hill Policy Brief and a 3-part Esri ArcGIS StoryMap.",
+            "zh": "与项目主任 Dr. Stephanie Savell 及多位学者逐表核对 1,500+ 条 R 记录与 500+ 份 Excel 数据，整理成单页国会山政策简报与三部曲 Esri ArcGIS StoryMap。"
           }
         }
       ]
     },
     {
       "id": "ventures-strategy",
-      "label": { "en": "02 / Ventures, Communications & Strategy", "zh": "02 / 商业构建、传播与战略执行" },
+      "label": { "en": "Ventures, Growth & Field Operations", "zh": "商业实践、增长与跨国执行" },
       "summary": {
-        "en": "0-to-1 platform architecture, multi-channel bilingual storytelling, B2B institutional partnerships, and cross-border operations.",
-        "zh": "从 0 到 1 的跨境社群平台搭建、跨平台双语内容传播、本地商业体伙伴网络建设与跨国执行。"
+        "en": "0-to-1 verified platform building, bilingual organic growth, local B2B partnerships, and physical supply-chain execution.",
+        "zh": "从 0 到 1 搭建实名高校社群平台、沉淀自然搜索复利、拓展海外本地商户及执行跨国供应链交付。"
       },
       "entries": [
         {
-          "org": { "en": "Hangzhou Quan'an Technology Ltd. (Ucircle Platform)", "zh": "杭州全岸科技（Ucircle 跨境平台）" },
-          "role": { "en": "Co-Founder, Equity Partner & Strategic Growth Lead", "zh": "联合创始人、权益合伙人兼战略增长负责人" },
+          "org": { "en": "Hangzhou Quan'an Technology Ltd. (Ucircle)", "zh": "杭州全岸科技（Ucircle 跨境平台）" },
+          "role": { "en": "Co-Founder, Equity Partner & Strategic Growth Lead", "zh": "联合创始人、权益合伙人兼增长负责人" },
           "period": "Jan 2023 – Present",
           "detail": {
-            "en": "Built verified campus community across 7 US universities and UK G5 (UCL), scaling to 15,000+ verified users, 97.41% organic acquisition share, +31% multi-channel engagement lift, and 100+ commercial merchants across Boston and London.",
-            "zh": "在美英 8 所高校（含伦敦 UCL）搭建实名制跨境校园网络，沉淀 15,000+ 认证用户、97.41% 自然流量占比、全渠道 +31% 互动提升及波士顿与伦敦 100+ 合作商业体。"
+            "en": "Co-founded a verified overseas student community behind mandatory .edu / .ac.uk email verification across 7 US campuses and UCL—reaching 15,000+ verified users, 97.41% organic acquisition, +31% multi-channel engagement lift, and 100+ commercial merchants across Boston and London.",
+            "zh": "参与联合创立海外实名留学生社群平台，坚持通过 .edu / .ac.uk 学术邮箱认证筛选成员，覆盖美英 8 所高校与 15,000+ 认证用户，实现 97.41% 自然搜索占比、跨渠道互动 +31% 及波士顿与伦敦 100+ 本地商业合作。"
           }
         },
         {
@@ -129,18 +129,18 @@
           "role": { "en": "Field Project & Supply-Chain Coordinator", "zh": "实地项目与供应链协调人" },
           "period": "Dec 2022 – Sep 2023",
           "detail": {
-            "en": "Bridged UC Davis entities (ASUCD, Student Health, AggieSurplus) and NGO DHEAfrica; conducted on-site clinic assessments in Brazzaville (Republic of the Congo) and executed international customs & freight logistics.",
-            "zh": "统筹 UC Davis 校内机构与国际 NGO DHEAfrica 协作，深入刚果共和国布拉柴维尔开展诊所实地评估并完成跨国清关与货运交付。"
+            "en": "Connected UC Davis partners (ASUCD, Student Health, AggieSurplus) with NGO DHEAfrica, ran on-site clinic infrastructure assessments in Brazzaville, and managed freight manifests and customs clearance.",
+            "zh": "衔接 UC Davis 校内三大机构与 NGO DHEAfrica，亲赴刚果（布）布拉柴维尔开展诊所设备与电压适配勘察，并跟进国际货运清单与清关落地。"
           }
         }
       ]
     },
     {
       "id": "academic-editorial",
-      "label": { "en": "03 / Academic, Editorial & Coordination", "zh": "03 / 学术研究、期刊编务与项目协调" },
+      "label": { "en": "Academic Editorial & Coordination", "zh": "学术编务与项目协调" },
       "summary": {
-        "en": "Scholarly manuscript screening, symposium & CRM orchestration, multi-channel academic publishing, and archival research.",
-        "zh": "同行评审学术期刊审校、华盛顿智库研讨会统筹、学术社团多渠道出版与定量档案研究。"
+        "en": "Manuscript screening, Washington D.C. think-tank and media CRM design, and multi-channel academic publishing.",
+        "zh": "英文同行评审期刊初审、华盛顿智库外联数据库构建以及高校学术社团四端出版传播。"
       },
       "entries": [
         {
@@ -148,8 +148,8 @@
           "role": { "en": "Editorial Assistant (Part-Time)", "zh": "英文学术编辑助理" },
           "period": "Apr – Aug 2020",
           "detail": {
-            "en": "Screened English scholarly manuscripts, verified factual and editorial consistency, and supported audience-driven topic planning.",
-            "zh": "负责英文医学学术稿件初筛、事实与体例一致性核验及面向读者的选题策划。"
+            "en": "Screened English scholarly submissions, checked factual and citation consistency, and helped plan reader-oriented special topics.",
+            "zh": "负责英文学术投稿初筛、事实引文核对及面向读者的专栏选题规划。"
           }
         },
         {
@@ -157,17 +157,17 @@
           "role": { "en": "Co-Founder & Vice President", "zh": "联合创始人兼副主席" },
           "period": "Dec 2022 – Apr 2024",
           "detail": {
-            "en": "Organized faculty policy speaker series and managed 4-channel academic digital publishing across Instagram, X/Twitter, WeChat, and Web.",
-            "zh": "策划教授公共政策系列讲座，并主导 Instagram、X/Twitter、微信公众号与网页端四渠道学术传播矩阵。"
+            "en": "Curated faculty policy speaker series and ran four-channel editorial publishing across Instagram, X/Twitter, WeChat, and Web.",
+            "zh": "邀请政策学者举办系列线下沙龙，并统筹 Instagram、X/Twitter、微信公众号与网页四端编辑传播。"
           }
         },
         {
-          "org": { "en": "Brown University · Washington, D.C. Think-Tank & Media CRM", "zh": "布朗大学 · 华盛顿智库与媒体外联数据库" },
-          "role": { "en": "Research Event Coordinator", "zh": "学术活动与外联统筹" },
+          "org": { "en": "Brown University · Washington, D.C. Outreach CRM", "zh": "布朗大学 · 华盛顿智库与媒体外联系统" },
+          "role": { "en": "Research Event Coordinator", "zh": "学术研讨会与外联统筹" },
           "period": "Jan – May 2025",
           "detail": {
-            "en": "Constructed a Washington, D.C. think-tank, legislative aide, and policy-media CRM while managing speaker vetting and 90-minute symposium run-of-show design.",
-            "zh": "构建面向华盛顿智库、立法幕僚与政策媒体的外联 CRM 系统，负责嘉宾背景核验与 90 分钟高规格学术对话流程设计。"
+            "en": "Built a structured outreach CRM covering Washington think-tank researchers, congressional staffers, and policy journalists alongside a 90-minute Educational Effort panel.",
+            "zh": "搭建覆盖华盛顿智库学者、国会幕僚与政策记者的分类外联数据库，并落地 90 分钟专题学术对谈议程。"
           }
         }
       ]
@@ -178,7 +178,7 @@
       "R / RStudio",
       "Python (Basics)",
       "Esri ArcGIS StoryMaps",
-      "Advanced Excel (Pivot Tables, VLOOKUP)",
+      "Excel (Pivot Tables, VLOOKUP)",
       "Adobe Premiere Pro & After Effects",
       "Next.js & MDX"
     ],

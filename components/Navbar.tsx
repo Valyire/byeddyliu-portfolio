@@ -139,10 +139,10 @@ export function Navbar() {
                       initial={{ opacity: 0, y: 6 }}
                       animate={{ opacity: 1, y: 0 }}
                       exit={{ opacity: 0, y: 4 }}
-                      transition={{ duration: 0.22, ease: EASE }}
+                      transition={{ duration: 0.28, ease: EASE }}
                       className="absolute left-0 top-full pt-2 w-72 z-50"
                     >
-                      <div className="border border-[var(--hairline)] bg-[#FAF9F6]/98 dark:bg-[#1A1917]/98 backdrop-blur-md shadow-xl divide-y divide-[var(--hairline)]">
+                      <div className="border border-[var(--hairline)] bg-[#FAF9F6]/98 dark:bg-[#1A1917]/98 backdrop-blur-md divide-y divide-[var(--hairline)]">
                         {item.children.map((child) => (
                           <Link
                             key={child.id}

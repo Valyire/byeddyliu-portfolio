@@ -1,66 +1,92 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { AnimatePresence, motion } from "framer-motion";
 import labData from "@/data/lab.json";
 import { useLanguage } from "./LanguageProvider";
-import { PageFade } from "./EditorialMotion";
+import { EDITORIAL_EASE, PageFade } from "./EditorialMotion";
+
+type LabArtifact = (typeof labData.artifacts)[number];
 
 export function LabIndexView() {
   const { lang } = useLanguage();
   const { overview, artifacts } = labData;
+  const [hovered, setHovered] = useState<LabArtifact | null>(null);
+  const preview = hovered ?? artifacts[0];
 
   return (
-    <PageFade className="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-10">
-      <header className="max-w-3xl pb-12 border-b border-[var(--hairline)] mb-16">
-        <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-[#7C2D36] dark:text-[#C05A66] mb-3">
-          {overview.eyebrow[lang]}
-        </p>
-        <h1 className="font-editorial text-4xl sm:text-6xl text-[#161615] dark:text-[#EFECE6] leading-[1.04] mb-4">
-          {overview.title[lang]}
-        </h1>
-        <p className="text-sm sm:text-base leading-relaxed text-[#6B6862] dark:text-[#9B968E]">
-          {overview.subtitle[lang]}
-        </p>
-      </header>
+    <PageFade className="mx-auto max-w-7xl px-6 py-16 sm:px-10 sm:py-24">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+        {/* Left Sticky Column: Overview + Desktop Hover Preview */}
+        <aside className="lg:col-span-4 lg:sticky lg:top-24 space-y-6">
+          <div className="space-y-3">
+            <p className="text-xs text-[#7C2D36] dark:text-[#C05A66]">
+              {overview.eyebrow[lang]}
+            </p>
+            <h1 className="font-editorial text-3xl sm:text-4xl text-[#161615] dark:text-[#EFECE6] leading-[1.12]">
+              {overview.title[lang]}
+            </h1>
+            <p className="text-[14.5px] leading-[1.75] text-[#6B6862] dark:text-[#9B968E]">
+              {overview.subtitle[lang]}
+            </p>
+          </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
-        {artifacts.map((item) => (
-          <Link
-            key={item.slug}
-            href={`/lab/${item.slug}`}
-            className="group flex flex-col justify-between border-b border-[var(--hairline)] pb-10"
-          >
-            <div>
-              <div className="relative aspect-[4/3] w-full overflow-hidden border border-[var(--hairline)] bg-[#ECE8E0] dark:bg-[#1A1917] mb-6">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={item.coverImage}
-                  alt={item.title[lang]}
-                  className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-                />
+          {preview && (
+            <div className="hidden lg:block border-t border-[var(--hairline)] pt-6">
+              <AnimatePresence mode="wait">
+                <motion.div
+                  key={preview.slug}
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  exit={{ opacity: 0 }}
+                  transition={{ duration: 0.35, ease: EDITORIAL_EASE }}
+                  className="space-y-2.5"
+                >
+                  <div className="aspect-[4/3] w-full overflow-hidden border border-[var(--hairline)] bg-[#ECE8E0] dark:bg-[#1A1917]">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={preview.coverImage}
+                      alt={preview.title[lang]}
+                      className="h-full w-full object-cover"
+                    />
+                  </div>
+                  <p className="text-xs text-[#6B6862] dark:text-[#9B968E]">
+                    {preview.kind[lang]} · {preview.period}
+                  </p>
+                </motion.div>
+              </AnimatePresence>
+            </div>
+          )}
+        </aside>
+
+        {/* Right Column: Hairline Index Rows */}
+        <div className="lg:col-span-8 divide-y divide-[var(--hairline)] border-y border-[var(--hairline)]">
+          {artifacts.map((item) => (
+            <Link
+              key={item.slug}
+              href={`/lab/${item.slug}`}
+              onMouseEnter={() => setHovered(item)}
+              onFocus={() => setHovered(item)}
+              className="group block py-8 px-2 -mx-2 hover:bg-[#ECE8E0]/35 dark:hover:bg-[#1A1917]/40 transition-colors"
+            >
+              <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 sm:gap-6">
+                <h2 className="font-editorial text-2xl sm:text-3xl text-[#161615] dark:text-[#EFECE6] group-hover:text-[#7C2D36] dark:group-hover:text-[#C05A66] transition-colors">
+                  {item.title[lang]}
+                </h2>
+                <span className="text-xs text-[#6B6862] dark:text-[#9B968E] shrink-0">
+                  {item.kind[lang]} · {item.period}
+                </span>
               </div>
-
-              <div className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#7C2D36] dark:text-[#C05A66] mb-2">
-                {item.index} · {item.kind[lang]}
-              </div>
-
-              <h2 className="font-editorial text-3xl text-[#161615] dark:text-[#EFECE6] group-hover:text-[#7C2D36] dark:group-hover:text-[#C05A66] transition-colors mb-3">
-                {item.title[lang]}
-              </h2>
-
-              <p className="text-sm leading-relaxed text-[#6B6862] dark:text-[#9B968E] mb-6">
+              <p className="mt-2.5 max-w-[65ch] text-[15px] leading-[1.75] text-[#6B6862] dark:text-[#9B968E]">
                 {item.tagline[lang]}
               </p>
-            </div>
-
-            <div className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-[#161615] dark:text-[#EFECE6] group-hover:text-[#7C2D36] dark:group-hover:text-[#C05A66] transition-colors">
-              <span>{lang === "en" ? "Explore Artifact" : "查看构建详情"}</span>
-              <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
-            </div>
-          </Link>
-        ))}
+              <div className="mt-3 text-xs text-[#6B6862]/80 dark:text-[#9B968E]/80">
+                {item.stack.join(" · ")}
+              </div>
+            </Link>
+          ))}
+        </div>
       </div>
     </PageFade>
   );

@@ -30,34 +30,35 @@ export function EssayArticleView({
   const activeCategory = lang === "zh" ? meta.category_zh : meta.category;
 
   return (
-    <PageFade className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-10">
-      <div className="flex flex-wrap items-center justify-between gap-4 pb-8 border-b border-[var(--hairline)] mb-12">
+    <PageFade className="mx-auto max-w-7xl px-6 py-14 sm:px-10">
+      <div className="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-[var(--hairline)] mb-12">
         <Link
           href="/notes/essays"
-          className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-[#6B6862] dark:text-[#9B968E] hover:text-[#7C2D36] dark:hover:text-[#C05A66] transition-colors"
+          className="inline-flex items-center gap-2 text-xs text-[#6B6862] dark:text-[#9B968E] hover:text-[#7C2D36] dark:hover:text-[#C05A66] transition-colors"
         >
           <ArrowLeft className="h-3.5 w-3.5" />
           <span>{lang === "en" ? "Back to Essays" : "返回随笔列表"}</span>
         </Link>
 
-        <div className="inline-flex items-center rounded-full border border-[var(--hairline)] p-0.5">
+        <div className="flex items-center gap-3 text-xs">
           <button
             type="button"
             onClick={() => setLang("en")}
-            className={`px-3 py-1 rounded-full text-xs font-mono cursor-pointer ${
+            className={`cursor-pointer ${
               lang === "en"
-                ? "bg-[#161615] text-[#F5F3EE] dark:bg-[#EFECE6] dark:text-[#111110]"
+                ? "text-[#161615] dark:text-[#EFECE6] underline underline-offset-4 font-medium"
                 : "text-[#6B6862] dark:text-[#9B968E]"
             }`}
           >
             English
           </button>
+          <span className="text-[#6B6862]">/</span>
           <button
             type="button"
             onClick={() => setLang("zh")}
-            className={`px-3 py-1 rounded-full text-xs cursor-pointer ${
+            className={`cursor-pointer ${
               lang === "zh"
-                ? "bg-[#161615] text-[#F5F3EE] dark:bg-[#EFECE6] dark:text-[#111110]"
+                ? "text-[#161615] dark:text-[#EFECE6] underline underline-offset-4 font-medium"
                 : "text-[#6B6862] dark:text-[#9B968E]"
             }`}
           >
@@ -66,34 +67,36 @@ export function EssayArticleView({
         </div>
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
         <article className="lg:col-span-8 min-w-0">
-          <header className="mb-10 pb-8 border-b border-[var(--hairline)]">
-            <div className="flex flex-wrap items-center gap-3 font-mono text-xs text-[#6B6862] dark:text-[#9B968E] mb-4">
-              <span className="uppercase tracking-wider text-[#7C2D36] dark:text-[#C05A66]">
-                {activeCategory}
-              </span>
-              <span>·</span>
-              <span>{meta.date}</span>
-              <span>·</span>
-              <span>{meta.readingTime}</span>
-            </div>
+          <div className="max-w-[68ch]">
+            <header className="mb-10 pb-8 border-b border-[var(--hairline)]">
+              <div className="flex flex-wrap items-center gap-2 text-xs text-[#6B6862] dark:text-[#9B968E] mb-4">
+                <span className="text-[#7C2D36] dark:text-[#C05A66]">
+                  {activeCategory}
+                </span>
+                <span>·</span>
+                <span>{meta.date}</span>
+                <span>·</span>
+                <span>{meta.readingTime}</span>
+              </div>
 
-            <h1 className="font-editorial text-3xl sm:text-5xl text-[#161615] dark:text-[#EFECE6] leading-[1.08] mb-5">
-              {activeTitle}
-            </h1>
+              <h1 className="font-editorial text-3xl sm:text-4xl text-[#161615] dark:text-[#EFECE6] leading-[1.12] mb-4">
+                {activeTitle}
+              </h1>
 
-            <p className="text-base sm:text-lg leading-relaxed text-[#6B6862] dark:text-[#9B968E]">
-              {activeSummary}
-            </p>
-          </header>
+              <p className="text-[15.5px] leading-[1.75] text-[#6B6862] dark:text-[#9B968E]">
+                {activeSummary}
+              </p>
+            </header>
 
-          <div className="max-w-none">{lang === "zh" ? zhNode : enNode}</div>
+            <div>{lang === "zh" ? zhNode : enNode}</div>
+          </div>
         </article>
 
         <aside className="lg:col-span-4">
           <div className="lg:sticky lg:top-24 border-t lg:border-t-0 lg:border-l border-[var(--hairline)] pt-6 lg:pt-0 lg:pl-8">
-            <div className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#6B6862] dark:text-[#9B968E] mb-4">
+            <div className="text-xs font-medium text-[#6B6862] dark:text-[#9B968E] mb-4">
               {lang === "en" ? "Contents" : "目录"}
             </div>
 
@@ -107,7 +110,7 @@ export function EssayArticleView({
                   <a
                     key={item.id}
                     href={`#${item.id}`}
-                    className={`block text-xs sm:text-sm leading-snug text-[#6B6862] dark:text-[#9B968E] hover:text-[#7C2D36] dark:hover:text-[#C05A66] transition-colors ${
+                    className={`block text-xs sm:text-[13px] leading-snug text-[#6B6862] dark:text-[#9B968E] hover:text-[#7C2D36] dark:hover:text-[#C05A66] transition-colors ${
                       item.level === 3
                         ? "pl-4 text-xs opacity-85"
                         : "text-[#161615] dark:text-[#EFECE6]"

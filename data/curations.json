@@ -1,55 +1,55 @@
 {
   "overview": {
-    "eyebrow": { "en": "04 / CURATIONS & MARGINALIA", "zh": "04 / 策展、艺评与书单" },
+    "eyebrow": { "en": "Curations & Marginalia", "zh": "展览笔记、方法论与书架" },
     "title": {
       "en": "Curations & Marginalia",
-      "zh": "艺术展览、策略思考与个人书架"
+      "zh": "看展笔记、决策模型与手边书架"
     },
     "subtitle": {
-      "en": "An evolving shelf of museum exhibitions, systems-thinking mental models, and books that shape how I read cities, policy, and craft.",
-      "zh": "记录美术馆观察、系统与博弈策略框架，以及持续影响我观察城市、制度与工艺的书单。"
+      "en": "A quiet notebook for museum visits, recurring decision frameworks, and books I return to when reading cities, policy, and design.",
+      "zh": "用来安放美术馆观察、反复印证的博弈模型，以及书桌手边常翻阅的几本书。"
     }
   },
   "shelves": [
     {
       "id": "art",
       "index": "01",
-      "title": { "en": "Art & Exhibitions", "zh": "艺术与展览笔记" },
+      "title": { "en": "Art & Exhibitions", "zh": "美术馆与空间观察" },
       "intro": {
-        "en": "Informed by my minor in History & Art Management at UC Davis—examining how curatorial pacing, spatial architecture, and archival provenance shape public memory.",
-        "zh": "源于在 UC Davis 修读历史与艺术管理辅修专业的训练——关注策展节奏、展厅空间尺度与藏品流转史如何塑造公共记忆。"
+        "en": "Tracing back to my minor in History & Art Management at UC Davis—how physical wall intervals, museum daylight, and cartographic perspective slow a reader down.",
+        "zh": "延续自 UC Davis 历史与艺术管理辅修训练的观察习惯：墙面留白、天光调度与传统画卷的散点视角如何放慢观看的节奏。"
       },
       "items": [
         {
           "title": {
             "en": "RISD Museum & Negative-Space Display",
-            "zh": "罗德岛设计学院美术馆：留白与展陈尺度"
+            "zh": "罗德岛设计学院美术馆：墙面间隔与观展呼吸"
           },
           "note": {
-            "en": "Providence galleries demonstrate how generous wall intervals slow visitor cadence—a direct inspiration for quiet digital typography.",
-            "zh": "普罗维登斯展厅中极克制的留白间距刻意放慢了观展节奏，也是数字排版设计克制感的重要灵感来源。"
+            "en": "Walking between Providence galleries teaches how wide wall intervals quiet the eye—an instinct I try to keep when setting margins and hairlines online.",
+            "zh": "在普罗维登斯的展厅里走动，会很直观地感到克制的墙面间距能把人稳下来。这直接影响了我后来排网页版式时的留白习惯。"
           },
           "tag": { "en": "Curatorial Pacing", "zh": "策展空间" }
         },
         {
           "title": {
             "en": "East Asian Ink Landscapes & Cartographic Perspective",
-            "zh": "东亚山水画中的“散点透视”与地图叙事"
+            "zh": "东亚山水手卷里的散点透视与地图叙事"
           },
           "note": {
-            "en": "Classical scroll painting negotiates shifting vantage points rather than a fixed camera—remarkably close to multi-scale ArcGIS storytelling.",
-            "zh": "传统手卷山水的散点透视并非固定机位，而是随步移景换展开叙事，这与多尺度 ArcGIS 空间故事地图异曲同工。"
+            "en": "Scroll painting rejects a single fixed camera in favor of shifting vantage points—closer to multi-scale ArcGIS storytelling than to Western linear perspective.",
+            "zh": "传统手卷从不把观众钉在单点机位上，而是随目光移动切换远近景深；多尺度 ArcGIS 故事地图其实共享着同一种叙事结构。"
           },
           "tag": { "en": "Art History", "zh": "艺术史" }
         },
         {
           "title": {
-            "en": "M+ Hong Kong · Architectural Light & Pacific Modernism",
-            "zh": "香港 M+ 视觉文化博物馆：光影与太平洋现代性"
+            "en": "M+ Hong Kong · Concrete & Harbor Daylight",
+            "zh": "香港 M+ 博物馆：清水混凝土与维港天光"
           },
           "note": {
-            "en": "Concrete massing tempered by filtered harbor light, framing APAC visual culture as an active dialogue rather than a footnote.",
-            "zh": "粗粝混凝土体量与维港天光的平衡，将亚太现代视觉文化置于跨洋对话的中心而非边缘注脚。"
+            "en": "Heavy concrete volumes softened by filtered Victoria Harbour light, treating postwar Asian visual culture on its own architectural terms.",
+            "zh": "厚重的混凝土体量被过滤后的维港天光柔化，把战后东亚视觉现代性放在自己的建筑语境里陈述，而不是外部体系的附庸。"
           },
           "tag": { "en": "Architecture", "zh": "建筑与城市" }
         }
@@ -58,42 +58,42 @@
     {
       "id": "systems",
       "index": "02",
-      "title": { "en": "Systems & Strategy", "zh": "系统、博弈与决策框架" },
+      "title": { "en": "Systems & Strategy", "zh": "博弈直觉与系统观察" },
       "intro": {
-        "en": "Mental models drawn from international relations game theory, Formula 1 pit-wall telemetry, and cross-border operational execution.",
-        "zh": "源于国际关系博弈论、F1 围场进站策略与跨区域实地执行提炼出的决策模型。"
+        "en": "Patterns that keep reappearing in international relations coursework, Formula 1 pit-wall calls, and cross-border execution.",
+        "zh": "在国际关系理论、F1 围场进站策略与跨境项目一线反复撞见的几条共同规律。"
       },
       "items": [
         {
           "title": {
-            "en": "F1 Undercut Windows & Asymmetric Information",
-            "zh": "F1 进站窗口（Undercut）与不完全信息博弈"
+            "en": "F1 Undercut Windows & Pre-Committed Trees",
+            "zh": "F1 进站窗口（Undercut）与预设决策树"
           },
           "note": {
-            "en": "Formula 1 race strategy is live decision theory under tire degradation and safety-car variance: winning depends on pre-committed decision trees, not mid-lap improvisation.",
-            "zh": "F1 比赛本质是轮胎衰退与安全车概率下的动态博弈——真正决定胜负的是赛前预设的决策树，而非临时拍脑袋。"
+            "en": "Pit-wall strategy under tire degradation and safety-car risk rewards pre-committed trigger thresholds over mid-lap intuition.",
+            "zh": "在轮胎衰减与安全车概率交织的窗口期，真正决胜负的往往是赛前写死的触发阈值，而不是无线电里临时改主意。"
           },
           "tag": { "en": "Decision Theory", "zh": "动态博弈" }
         },
         {
           "title": {
-            "en": "Verification Friction as Quality Filter",
-            "zh": "适度“良性摩擦”作为系统过滤器"
+            "en": "Intentional Friction as Signal Filter",
+            "zh": "用适度准入摩擦保护社群信噪比"
           },
           "note": {
-            "en": "Zero-friction networks degrade into noise. Deliberate entry gates—academic email verification or structured intake—preserve signal density over time.",
-            "zh": "毫无门槛的系统终将退化为噪音池；适度的准入验证摩擦反而能长期保护生态内的信号密度。"
+            "en": "Zero-friction platforms fill up with arbitrage bots and noise. Requiring .edu / .ac.uk email checks at Ucircle slowed early signups slightly and saved the community long term.",
+            "zh": "毫无门槛的广场很快会被灰产和广告灌满。做 Ucircle 时强制要求校园邮箱验证，前期掉了一点注册速度，却保住了后续三年的讨论质量。"
           },
-          "tag": { "en": "Network Design", "zh": "系统设计" }
+          "tag": { "en": "Community Design", "zh": "系统设计" }
         },
         {
           "title": {
-            "en": "Two-Level Games (Putnam) in Cross-Border Execution",
-            "zh": "跨境协同中的“双层博弈”模型"
+            "en": "Two-Level Games in Cross-Border Execution",
+            "zh": "跨国项目里的“双层博弈”约束"
           },
           "note": {
-            "en": "Every cross-border project negotiates external market/regulatory constraints and internal stakeholder coalitions simultaneously.",
-            "zh": "所有跨国项目都必须在外部监管/市场约束与内部多方利益诉求之间同步寻找交集（Win-Set）。"
+            "en": "Whenever I worked on US–China or US–Congo logistics, external customs rules were only half the negotiation; internal campus or domestic stakeholder sign-off governed the pace.",
+            "zh": "无论在中美跨境零售还是美国—刚果医疗物资协调中，外部关税与法规只是半张棋盘，内部多方签字与预算口子才决定真正的推进速度。"
           },
           "tag": { "en": "Political Economy", "zh": "政治经济学" }
         }
@@ -102,10 +102,10 @@
     {
       "id": "reading",
       "index": "03",
-      "title": { "en": "Reading List", "zh": "近期书架与荐读" },
+      "title": { "en": "Reading List", "zh": "手边常翻的四本书" },
       "intro": {
-        "en": "Books and monographs kept within arm's reach across history, visual display of quantitative information, and urban political economy.",
-        "zh": "手边常翻阅的几部著作，涵盖历史社会学、定量信息视觉化与城市政治经济学。"
+        "en": "Four books kept near my desk for how they write about institutions, visual clarity, and persistence.",
+        "zh": "放在书桌一角、隔段时间就会重新翻开划线的几本书。"
       },
       "items": [
         {
@@ -114,8 +114,8 @@
             "zh": "《国家的视角》（Seeing Like a State）— James C. Scott"
           },
           "note": {
-            "en": "Essential reading on why high-modernist legibility schemes fail when they erase local mētis and informal context.",
-            "zh": "理解为什么自上而下的抽象简化规划往往在抹除地方性实践智慧（Mētis）后走向失灵。"
+            "en": "The clearest explanation I know for why top-down standardization fails whenever it erases local practical knowledge (mētis).",
+            "zh": "看清自上而下的统一化规划为何常在抹平地方实践智慧（Mētis）之后适得其反。"
           },
           "tag": { "en": "Governance", "zh": "制度研究" }
         },
@@ -125,8 +125,8 @@
             "zh": "《定量信息的视觉展示》— Edward R. Tufte"
           },
           "note": {
-            "en": "The timeless manifesto for removing chartjunk and letting data-ink ratios speak with quiet authority.",
-            "zh": "信息设计的常青准则：剔除冗余装饰（Chartjunk），让克制的线条与留白承载定量判断。"
+            "en": "Taught me to strip borders, drop shadows, and decorative gradients out of policy briefs so the underlying evidence carries its own weight.",
+            "zh": "让我彻底戒掉政策图表里的炫技特效和冗余边框，专心把信息墨水比（Data-Ink Ratio）做干净。"
           },
           "tag": { "en": "Information Craft", "zh": "视觉叙事" }
         },
@@ -136,8 +136,8 @@
             "zh": "《权力掮客》（The Power Broker）— Robert A. Caro"
           },
           "note": {
-            "en": "Unmatched portrait of how infrastructure, public authorities, and quiet statutory clauses reshape physical cities for generations.",
-            "zh": "剖析基础设施、公共机构与隐蔽法规条款如何在数十年尺度上重塑一座城市的真实肌理。"
+            "en": "Shows better than any political science textbook how bridge authorities, bond covenants, and quiet statutory clauses alter cities for fifty years.",
+            "zh": "比任何政治学教材都更锐利地写出：公共工程局、债券契约与几行不起眼的立法附则如何在半个世纪里重塑城市。"
           },
           "tag": { "en": "Infrastructure", "zh": "城市与基建" }
         },
@@ -147,8 +147,8 @@
             "zh": "《活出生命的意义》— Viktor E. Frankl"
           },
           "note": {
-            "en": "A steady reminder to cultivate inner stillness and intellectual autonomy amid external volatility.",
-            "zh": "在外部高度不确定性的周期中，提醒自己保有一份不被裹挟的内在秩序与定力。"
+            "en": "A steady reminder during uncertain years to protect an ordinary daily rhythm of reading, making, and paying attention.",
+            "zh": "在充满不确定性的年份里提醒自己守住每天读书、写作和留意具体事物的平常节奏。"
           },
           "tag": { "en": "Philosophy", "zh": "人文随想" }
         }

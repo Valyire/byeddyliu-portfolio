@@ -5,8 +5,8 @@
 @theme {
   --font-display: "Instrument Serif", "Noto Serif SC", Georgia, "Songti SC", serif;
   --font-serif: "Instrument Serif", "Noto Serif SC", Georgia, "Songti SC", serif;
-  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC",
-    "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+  --font-sans: "Inter", "Noto Sans SC", -apple-system, BlinkMacSystemFont,
+    "PingFang SC", "Hiragino Sans GB", sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, Consolas, Menlo, monospace;
 }
 
@@ -40,12 +40,24 @@ body {
   background-color: var(--canvas);
   color: var(--ink);
   font-family: var(--font-sans);
+  font-size: 15.5px;
+  line-height: 1.75;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
+:lang(zh) {
+  letter-spacing: 0.02em;
+  font-weight: 400;
+}
+
 .font-editorial {
   font-family: var(--font-display);
+}
+
+.font-editorial:lang(zh) {
+  font-weight: 400;
+  letter-spacing: 0.02em;
 }
 
 /* Gentle continuous slow-zoom for full-bleed Hero photography */
@@ -54,44 +66,10 @@ body {
     transform: scale(1) translate3d(0, 0, 0);
   }
   100% {
-    transform: scale(1.09) translate3d(-1.2%, -1%, 0);
-  }
-}
-
-/* Subtle topographic contour drift */
-@keyframes contourDrift {
-  0% {
-    transform: translate3d(0, 0, 0);
-  }
-  100% {
-    transform: translate3d(-18px, -10px, 0);
-  }
-}
-
-/* Slow kinetic serif marquee */
-@keyframes marqueeScroll {
-  0% {
-    transform: translateX(0);
-  }
-  100% {
-    transform: translateX(-50%);
+    transform: scale(1.06) translate3d(-0.8%, -0.6%, 0);
   }
 }
 
 .animate-ken-burns {
-  animation: kenBurns 28s ease-in-out infinite alternate;
-}
-
-.animate-contour-drift {
-  animation: contourDrift 30s ease-in-out infinite alternate;
-}
-
-.animate-marquee {
-  display: flex;
-  width: max-content;
-  animation: marqueeScroll 42s linear infinite;
-}
-
-.animate-marquee:hover {
-  animation-play-state: paused;
+  animation: kenBurns 30s ease-in-out infinite alternate;
 }

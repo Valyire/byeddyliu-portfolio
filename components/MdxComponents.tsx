@@ -5,31 +5,31 @@ export const mdxComponents: MDXComponents = {
   h2: (props) => (
     <h2
       {...props}
-      className="scroll-mt-24 mt-12 mb-4 font-editorial text-2xl sm:text-3xl tracking-tight text-[#161615] dark:text-[#EFECE6] border-b border-[var(--hairline)] pb-2"
+      className="scroll-mt-24 mt-12 mb-4 font-editorial text-2xl sm:text-[1.75rem] tracking-tight text-[#161615] dark:text-[#EFECE6] border-b border-[var(--hairline)] pb-2"
     />
   ),
   h3: (props) => (
     <h3
       {...props}
-      className="scroll-mt-24 mt-8 mb-3 font-editorial text-xl sm:text-2xl text-[#161615] dark:text-[#EFECE6]"
+      className="scroll-mt-24 mt-8 mb-3 font-editorial text-xl text-[#161615] dark:text-[#EFECE6]"
     />
   ),
   p: (props) => (
     <p
       {...props}
-      className="my-5 text-sm sm:text-base leading-8 text-[#161615]/85 dark:text-[#EFECE6]/85"
+      className="my-5 text-[15.5px] leading-[1.75] text-[#161615]/85 dark:text-[#EFECE6]/85"
     />
   ),
   ul: (props) => (
     <ul
       {...props}
-      className="my-5 ml-5 list-disc space-y-2.5 text-sm sm:text-base text-[#161615]/85 dark:text-[#EFECE6]/85"
+      className="my-5 ml-5 list-disc space-y-2.5 text-[15.5px] leading-[1.75] text-[#161615]/85 dark:text-[#EFECE6]/85"
     />
   ),
   ol: (props) => (
     <ol
       {...props}
-      className="my-5 ml-5 list-decimal space-y-2.5 text-sm sm:text-base text-[#161615]/85 dark:text-[#EFECE6]/85"
+      className="my-5 ml-5 list-decimal space-y-2.5 text-[15.5px] leading-[1.75] text-[#161615]/85 dark:text-[#EFECE6]/85"
     />
   ),
   li: (props) => <li {...props} className="leading-7" />,
@@ -42,7 +42,7 @@ export const mdxComponents: MDXComponents = {
   blockquote: (props) => (
     <blockquote
       {...props}
-      className="my-7 border-l-2 border-[#7C2D36] dark:border-[#C05A66] bg-[#ECE8E0]/60 dark:bg-[#1A1917] px-5 py-4 text-sm sm:text-base italic text-[#161615] dark:text-[#EFECE6] [&>p]:my-1"
+      className="my-7 border-l border-[#7C2D36] dark:border-[#C05A66] pl-5 text-[15.5px] leading-[1.75] italic text-[#161615] dark:text-[#EFECE6] [&>p]:my-1"
     />
   ),
   hr: () => <hr className="my-10 border-[var(--hairline)]" />,
