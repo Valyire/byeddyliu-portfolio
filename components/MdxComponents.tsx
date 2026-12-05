@@ -86,4 +86,12 @@ export const mdxComponents: MDXComponents = {
       className="border-b border-[var(--hairline)] px-4 py-3.5 text-[#161615]/85 dark:text-[#EFECE6]/85 align-top"
     />
   ),
+  img: ({ alt, ...props }) => (
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      {...props}
+      alt={alt ?? ""}
+      className="my-6 block w-full h-auto border border-[var(--hairline)] bg-[#ECE8E0]/40 dark:bg-[#1A1917]/60"
+    />
+  ),
 };

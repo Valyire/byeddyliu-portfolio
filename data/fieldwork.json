@@ -59,6 +59,11 @@
         "zh": "39 / 41 — 外部资本驱动（无正向经营现金流；算力与推理成本主要由 VC 及算力/基建投资方循环补贴）"
       }
     },
+    "chartImage": "/images/ventures/bay-area-ai-study-chart.jpg",
+    "chartCaption": {
+      "en": "Operating cash-flow sustainability distribution across 41 interviewed Bay Area AI startups spanning 9 industries (4.9% sustainable vs. 95.1% external VC-driven).",
+      "zh": "横跨旧金山湾区 9 个行业的 41 家受访 AI 初创公司现金流可持续性分布（4.9% 正向造血 vs. 95.1% 依赖外部资本）。"
+    },
     "findings": [
       {
         "title": {
@@ -122,6 +127,11 @@
     "context": {
       "en": "When Asian packaged-food operators evaluate North American market entry, desk reports typically focus on aggregate addressable demand rather than cold-chain physics inside retail distribution. Alongside supply-chain research for prospective entrants, I ordered, stored, and tested four leading North American prepared-meal services—including CookUnity and HelloFresh—across three operational criteria: reheated moisture retention, culinary development relative to East Asian retail standards, and friction built into weekly subscription billing.",
       "zh": "国内预包装食品品牌评估北美市场时，常见方案通常只测算宏观体量，较少在终端零售温区与家用复热条件下测试物性表现。在协助出海品牌做北美货架对标期间，我独立采购并连续实测了包含 CookUnity、HelloFresh 在内的四家北美头部预制餐品牌，重点记录三项实际制约：冷链加热后的水分塌缩、风味研发代差以及周度自动订阅造成的购买阻力。"
+    },
+    "chartImage": "/images/ventures/na-prepared-meals-benchmark.jpg",
+    "chartCaption": {
+      "en": "Two-week product benchmark across HelloFresh, CookUnity, Factor 75, and Trifecta (20 meals total; 5 per brand across fish, meat, egg, dairy, and vegetarian SKUs).",
+      "zh": "历时两周的北美四大预制餐品牌实测矩阵（HelloFresh、CookUnity、Factor 75、Trifecta，共 20 份餐品样本，涵盖鱼、肉、蛋奶与素食）。"
     },
     "frictions": [
       {

@@ -146,6 +146,27 @@ export function ResearchIndexView() {
             ))}
           </div>
         </div>
+
+        <figure className="mt-14 border border-[var(--hairline)] bg-[#ECE8E0]/40 dark:bg-[#1A1917]/60">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/images/research/bay-delta-governance-map.jpg"
+            alt={
+              lang === "en"
+                ? "Bay-Delta Governance: Protected-area, critical habitat, and estuary flow channel mapping"
+                : "加州河口三角洲（Bay-Delta）保护区、关键栖息地与河道治理空间制图"
+            }
+            className="w-full h-auto block"
+          />
+          <figcaption className="border-t border-[var(--hairline)] px-4 py-3.5 text-xs leading-relaxed text-[#6B6862] dark:text-[#9B968E]">
+            <span className="font-mono text-[#7C2D36] dark:text-[#C05A66] mr-2">
+              {lang === "en" ? "Map 01." : "图版 01."}
+            </span>
+            {lang === "en"
+              ? "Bay-Delta Governance: Protected-area, critical habitat, and estuary flow channel mapping across California's Sacramento–San Joaquin Delta."
+              : "加州萨克拉门托-圣华金河口三角洲（Bay-Delta）保护区、关键栖息地与河道治理空间制图。"}
+          </figcaption>
+        </figure>
       </section>
     </PageFade>
   );

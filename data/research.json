@@ -873,7 +873,13 @@
           }
         }
       ],
-      "galleryImages": [],
+      "galleryImages": [
+        {
+          "src": "/images/research/chinese-middle-class-chart.jpg",
+          "caption_en": "Empirical synthesis: middle-class population expansion (~3% in 2000 to 50.8% / 700M+ in 2018), cultural and value alignment (Miao, 2017–2018), and parental educational investment priorities (n = 322, Zou et al., 2014).",
+          "caption_zh": "实证数据汇总图版：中国中产人口比例扩展（2000 年约 3% 至 2018 年 50.8% / 逾 7 亿）、文化与制度价值取向（Miao, 2017–2018）以及家庭教育投资分布（n = 322, Zou 等人, 2014）。"
+        }
+      ],
       "externalLinks": [],
       "pdfUrl": "",
       "references": [

@@ -92,6 +92,20 @@ export function FieldworkDetailView() {
                 vcCaption={studyA.matrix.vcCaption}
               />
 
+              {studyA.chartImage && (
+                <figure className="my-10 border border-[var(--hairline)] bg-[#ECE8E0]/40 dark:bg-[#1A1917]/60">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={studyA.chartImage}
+                    alt={studyA.chartCaption[lang]}
+                    className="w-full h-auto block"
+                  />
+                  <figcaption className="border-t border-[var(--hairline)] px-4 py-3 text-xs leading-relaxed text-[#6B6862] dark:text-[#9B968E]">
+                    {studyA.chartCaption[lang]}
+                  </figcaption>
+                </figure>
+              )}
+
               <div className="space-y-6">
                 {studyA.findings.map((finding, idx) => (
                   <div key={idx} className="space-y-1.5">
@@ -164,6 +178,20 @@ export function FieldworkDetailView() {
                 {studyB.context[lang]}
               </p>
             </div>
+
+            {studyB.chartImage && (
+              <figure className="my-10 border border-[var(--hairline)] bg-[#ECE8E0]/40 dark:bg-[#1A1917]/60">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={studyB.chartImage}
+                  alt={studyB.chartCaption[lang]}
+                  className="w-full h-auto block"
+                />
+                <figcaption className="border-t border-[var(--hairline)] px-4 py-3 text-xs leading-relaxed text-[#6B6862] dark:text-[#9B968E]">
+                  {studyB.chartCaption[lang]}
+                </figcaption>
+              </figure>
+            )}
 
             {/* Bespoke Visual 2: Three Structural Frictions Editorial Table */}
             <div className="my-10">
