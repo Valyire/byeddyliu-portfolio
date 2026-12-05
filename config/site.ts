@@ -17,6 +17,12 @@ export interface NavItem {
   children?: NavChildItem[];
 }
 
+export interface GalleryImageItem {
+  src: string;
+  caption_en: string;
+  caption_zh: string;
+}
+
 export interface FeaturedWorkItem {
   slug: string;
   href: string;
@@ -37,6 +43,12 @@ export interface SiteConfig {
   siteUrl: string;
   domain: string;
   heroImageUrl: string;
+  heroDiptych: {
+    primary: string;
+    primaryAlt: BilingualText;
+    secondary: string;
+    secondaryAlt: BilingualText;
+  };
   person: {
     name: BilingualText;
     shortBrand: string;
@@ -80,60 +92,54 @@ export interface SiteConfig {
   };
 }
 
-export interface GalleryImageItem {
-  src: string;
-  caption_en: string;
-  caption_zh: string;
-}
-
 export const UCIRCLE_GALLERY_IMAGES: GalleryImageItem[] = [
   {
     src: "/images/ventures/ucircle-email-gate.jpg",
     caption_en:
-      "Mandatory academic email verification screen (@ucl.ac.uk / .edu) keeping commercial spam bots out of campus mutual-aid channels.",
+      "Academic email verification gate (@ucl.ac.uk / .edu) restricting access to verified university cohorts.",
     caption_zh:
-      "Ucircle 小程序学术邮箱（@ucl.ac.uk / .edu）强制验证码登录界，拦截非在校商业号与刷屏机器人。",
+      "小程序学术邮箱（@ucl.ac.uk / .edu）验证码准入页面，用于核验在校学生身份。",
   },
   {
     src: "/images/ventures/ucircle-517-post.jpg",
     caption_en:
-      "Authentic campus plaza feed showing a single second-hand post reaching 517 organic views within 5 days inside the UCL cohort.",
+      "Campus plaza listing showing a single second-hand post reaching 517 organic views within 5 days.",
     caption_zh:
-      "UCL 校区广场页实景：一条学生闲置二手帖在发布 5 天内获得 517 次纯自然校内浏览。",
+      "UCL 校区广场实景，单条二手闲置帖在 5 天内获得 517 次自然浏览。",
   },
   {
     src: "/images/ventures/ucircle-merchants-ucl.jpg",
     caption_en:
-      "Location-sorted London Bloomsbury merchant directory (<300m to 561m from UCL) paired with £3/yr digital CSSA card perks.",
+      "London Bloomsbury merchant directory sorted by walking distance (<300m to 561m from UCL) and paired with the £3/yr digital CSSA card.",
     caption_zh:
-      "按距 UCL 步行距离（<300m–561m）排序的伦敦 Bloomsbury 周边商家目录与 £3/年数字学联卡核销入口。",
+      "伦敦 Bloomsbury 周边合作商户目录，按距 UCL 步行距离排序并支持 £3/年数字会员卡核销。",
   },
   {
     src: "/images/ventures/ucircle-course-groups.jpg",
     caption_en:
-      "Course-code and A–Z faculty group index (AMER0010–0039) replacing fragmented ad-hoc WeChat group QR hunts.",
+      "Course-code and A–Z faculty group directory (AMER0010–0039) indexing cohorts prior to arrival.",
     caption_zh:
-      "按具体课程号（如 AMER0010–0039）组织的课友群索引，解决新生人工爬群查找同课同学的痛点。",
+      "按具体课程代码（AMER0010–0039）组织的院系课友群索引界面。",
   },
   {
     src: "/images/ventures/ucircle-modular-poster.jpg",
     caption_en:
-      "In-house modular Swiss/Bauhaus campus poster system built for zero-agency-spend, 1-minute localization across campuses.",
+      "Modular campus poster template designed in-house to permit rapid inter-campus localization without external agencies.",
     caption_zh:
-      "自研瑞士/包豪斯风格模块化校园海报系统，零外包预算实现 1 分钟跨校本地化复用。",
+      "内部设计的模块化校园海报模板，用于零外包预算下的跨校快速复用。",
   },
   {
     src: "/images/ventures/ucircle-organic-index.jpg",
     caption_en:
-      "WeChat Index telemetry across peak enrollment waves showing a 97.41% organic traffic mix (73.58% Official Account + 23.83% Search + 2.59% Video).",
+      "Traffic attribution snapshot across peak enrollment periods: 73.58% Official Account, 23.83% Search, and 2.59% Video Channels (97.41% organic total).",
     caption_zh:
-      "开学高峰周期下的微信指数与数据来源后台：73.58% 公众号 + 23.83% 搜一搜 + 2.59% 视频号（累计 97.41% 纯自然流量）。",
+      "入学高峰期流量来源统计：公众号 73.58%、搜一搜 23.83%、视频号 2.59%（合计 97.41% 自然流量）。",
   },
 ];
 
 export const DIPLOSYNC_SCREENSHOTS: GalleryImageItem[] = [];
 
-export const HERO_IMAGE_URL = "/images/editorial/hero-pacific-harbor.jpg";
+export const HERO_IMAGE_URL = "/images/editorial/hk-street.jpg";
 export const ARCGIS_EMBED_URL =
   "https://storymaps.arcgis.com/stories/56bdb2b46f6f4d4488da74331e7dd6a6";
 export const WEB3FORMS_ACCESS_KEY = "YOUR_WEB3FORMS_ACCESS_KEY";
@@ -143,6 +149,18 @@ export const siteConfig: SiteConfig = {
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://byeddyliu.com",
   domain: "byeddyliu.com",
   heroImageUrl: HERO_IMAGE_URL,
+  heroDiptych: {
+    primary: "/images/editorial/hk-street.jpg",
+    primaryAlt: {
+      en: "Pennington Street corridor in Hong Kong, photographed by Eddy Liu",
+      zh: "香港边宁顿街街景，刘浩一摄",
+    },
+    secondary: "/images/editorial/providence-dusk.jpg",
+    secondaryAlt: {
+      en: "Providence skyline at dusk framed from a window, photographed by Eddy Liu",
+      zh: "普罗维登斯暮色窗景，刘浩一摄",
+    },
+  },
   person: {
     name: {
       en: "Haoyi (Eddy) Liu",
@@ -156,36 +174,36 @@ export const siteConfig: SiteConfig = {
       zh: "亚太与北美",
     },
     positioning: {
-      en: "Policy Researcher, AI Builder & Cross-Border Strategist — APAC & North America",
-      zh: "政策研究者、AI 工具开发者与跨境策略师 — 亚太与北美",
+      en: "Policy research, cross-border commercial fieldwork, and empirical research tools. Working across APAC and North America.",
+      zh: "从事公共政策研究、跨境商业田野与实证工具构建。长期往返于亚太与北美。",
     },
     heroIntro: {
-      en: "I study what happens to public policy, cross-border trade, and institutions once they leave the briefing room. Lately I split my weeks between empirical research, primary fieldwork, and small software tools across APAC and North America.",
-      zh: "我关注公共政策、跨国贸易与地方机构离开会议室之后的真实运转。这些年往返于亚太与北美之间，做实证研究、产业田野访谈，也顺手写一些自己日常要用的研究小工具。",
+      en: "Policy research, cross-border commercial fieldwork, and empirical research tools. Working across APAC and North America.",
+      zh: "从事公共政策研究、跨境商业田野与实证工具构建。长期往返于亚太与北美。",
     },
   },
   now: {
     updated: "Dec 2026",
     items: [
       {
-        label: { en: "Reading", zh: "近期在读" },
+        label: { en: "Reading", zh: "在读" },
         value: {
           en: "Seeing Like a State — James C. Scott",
           zh: "《国家的视角》— James C. Scott",
         },
       },
       {
-        label: { en: "Field Notes", zh: "近期田野" },
+        label: { en: "Research", zh: "研究" },
         value: {
-          en: "41 Bay Area AI startups & 4 North American meal-prep brands",
-          zh: "旧金山湾区 41 家 AI 初创访谈与 4 家北美预制餐实测",
+          en: "Bay Area AI enterprise procurement & California watershed governance",
+          zh: "旧金山湾区 AI 企业采购审查与加州流域保护法规",
         },
       },
       {
-        label: { en: "Building", zh: "正在开发" },
+        label: { en: "Tools", zh: "工具" },
         value: {
-          en: "Diplosync (search-grounded IR synthesis) & OSINT Nexus",
-          zh: "Diplosync 国际关系检索工作台与 OSINT Nexus",
+          en: "Diplosync & OSINT Nexus",
+          zh: "Diplosync 与 OSINT Nexus",
         },
       },
     ],
@@ -196,18 +214,18 @@ export const siteConfig: SiteConfig = {
       href: "/notes/essays/two-out-of-forty-one",
       title: {
         en: "Two Out of Forty-One: Bay Area AI Field Notes",
-        zh: "41 家里的 2 家：旧金山湾区 AI 创业生态八个月笔记",
+        zh: "41 家里的 2 家：旧金山湾区 AI 初创田野笔记",
       },
       domain: { en: "Field Notes · AI & Markets", zh: "田野笔记 · AI 与市场" },
       year: "2026",
       summary: {
-        en: "Eight months interviewing 41 AI startups across 9 Bay Area industries alongside UC Berkeley, Stanford & VC conversations—finding only 2 self-sustaining businesses while 39 cycled external capital back into infra bills.",
-        zh: "历时八个月访谈旧金山湾区 9 个行业共 41 家 AI 初创公司：真正拥有正向现金流的仅 2 家（跨境电商老牌主体），其余 39 家仍依赖融资补贴并循环回流至底层算力成本。",
+        en: "Eight months of primary interviews across 41 AI startups spanning nine industries in the San Francisco Bay Area: only 2 generated positive operating cash flow, while 39 relied on external venture and compute subsidies.",
+        zh: "历时八个月访谈旧金山湾区九个行业 41 家 AI 初创公司：仅 2 家保有正向经营现金流，其余 39 家依赖外部融资补贴算力成本。",
       },
-      imageUrl: "/images/editorial/ventures-sf-bay.jpg",
+      imageUrl: "",
       caption: {
-        en: "Marin Headlands morning fog — from 8 months tracking 41 Bay Area AI teams.",
-        zh: "湾区八个月、横跨九个行业 41 家 AI 初创访谈记录。",
+        en: "Field interviews across nine Bay Area industries (2025–2026).",
+        zh: "湾区九大行业一线访谈记录。",
       },
     },
     {
@@ -215,18 +233,18 @@ export const siteConfig: SiteConfig = {
       href: "/notes/essays/the-frozen-rice-problem",
       title: {
         en: "The Frozen Rice Problem: NA Meal-Prep",
-        zh: "冷冻米饭的物理难题：北美预制餐实测笔记",
+        zh: "冷冻米饭的物理约束：北美预制餐实测观察",
       },
-      domain: { en: "Field Notes · Consumer & GTM", zh: "田野笔记 · 消费与出海" },
+      domain: { en: "Field Notes · Consumer & GTM", zh: "田野笔记 · 消费品出海" },
       year: "2026",
       summary: {
-        en: "Benchmarking 4 leading North American meal brands (incl. CookUnity & HelloFresh) exposed severe microwave dehydration, ~10-year culinary stagnation, and rigid subscription lock-ins.",
-        zh: "实测 CookUnity、HelloFresh 等 4 家北美头部预制餐品牌：冷冻加热脱水、落后亚洲约十年的罐头味觉体验与死板订阅制正构成清晰的新入局突破口。",
+        en: "Comparative benchmarking across four North American prepared-meal services, including CookUnity and HelloFresh, examining microwave grain dehydration, culinary lag, and subscription lock-in.",
+        zh: "对 CookUnity、HelloFresh 等四家北美预制餐品牌的实测对照，拆解复热脱水、风味研发滞后与定期订阅摩擦。",
       },
-      imageUrl: "/images/editorial/research-textile-archive.jpg",
+      imageUrl: "",
       caption: {
-        en: "Hands-on benchmarking across 4 leading North American meal-prep brands.",
-        zh: "四家北美头部预制餐品牌冷链物理与风味代差实测。",
+        en: "Empirical kitchen tests across four North American meal-prep services.",
+        zh: "四家北美预制餐品牌实测对比。",
       },
     },
     {
@@ -234,18 +252,18 @@ export const siteConfig: SiteConfig = {
       href: "/research/costs-of-war",
       title: {
         en: "Costs of War: Federal Spending & Employment",
-        zh: "战争代价项目：联邦军费与就业乘数空间档案",
+        zh: "战争代价项目：联邦军费支出与就业比较",
       },
       domain: { en: "Research · Brown Watson Institute", zh: "研究 · 布朗大学沃森研究所" },
       year: "2025",
       summary: {
-        en: "I audited 1,500+ R records and 500+ Excel tables with our MPA team to turn Dr. Heidi Peltier's defense-spending findings into a live Esri ArcGIS StoryMap and eight Capitol Hill policy one-pagers.",
-        zh: "我和布朗 MPA 小组核对了 1,500 多条 R 数据与 500 余张 Excel 表格，把军费与就业效应研究做成线上 ArcGIS StoryMap 和八份单页国会简报。",
+        en: "Audited 1,500+ R records and 500+ Excel series against primary Watson Institute tables to publish a three-part Esri ArcGIS StoryMap and eight Capitol Hill policy one-pagers.",
+        zh: "核验 1,500 余条 R 记录与 500 余张 Excel 统计表，将沃森研究所防务支出数据整理为三章节 Esri ArcGIS StoryMap 与八份国会山政策简报。",
       },
-      imageUrl: "/images/editorial/research-brown-campus.jpg",
+      imageUrl: "/images/editorial/library-hall.jpg",
       caption: {
-        en: "Providence campus fieldwork & Watson Institute live StoryMap outreach.",
-        zh: "布朗大学沃森研究所实证项目与线上 ArcGIS StoryMap 交付。",
+        en: "Special collections archive photographed during graduate research.",
+        zh: "研究生期间于历史文献馆拍摄。",
       },
     },
     {
@@ -253,37 +271,37 @@ export const siteConfig: SiteConfig = {
       href: "/ventures/ucircle",
       title: {
         en: "Ucircle Cross-Border Campus Network",
-        zh: "Ucircle 跨境高校实名生态复盘",
+        zh: "Ucircle 跨境高校社区实名网络",
       },
-      domain: { en: "Venture · 7 US Campuses & UCL", zh: "实践 · 美英 8 校实名网络" },
-      year: "2023–2025+",
+      domain: { en: "Venture · 7 US Campuses & UCL", zh: "实践 · 美英 8 所高校" },
+      year: "2023–2025",
       summary: {
-        en: "0-to-1 cross-border student community behind .edu/.ac.uk gates scaling to 15,000+ users via a 97.41% organic engine—and an honest Aug 2025 unit-economics sunset retrospective.",
-        zh: "用学术邮箱准入从 0 到 1 搭建覆盖 15,000+ 实名学生的美英高校网络（97.41% 自然流量引擎），以及 2025 年 8 月因单位经济不可规模化而主动战略归档的真实复盘。",
+        en: "0-to-1 student platform built behind .edu and .ac.uk email verification, reaching 15,000+ users via a 97.41% organic traffic mix before winding down standalone operations after an August 2025 unit-economics review.",
+        zh: "基于 .edu 与 .ac.uk 学术邮箱认证设立的留学生平台，自然流量占比 97.41%、累计覆盖 15,000+ 实名用户；2025 年 8 月完成单位经济核算后主动归档。",
       },
-      imageUrl: "/images/editorial/research-brown-campus.jpg",
+      imageUrl: "",
       caption: {
-        en: "Built across seven US university towns and UCL in Bloomsbury.",
-        zh: "覆盖七所美国高校与伦敦大学学院（UCL）的新生实名社区。",
+        en: "Founder retrospective documenting architecture, metrics, and strategic sunset.",
+        zh: "包含三层架构、实证数据与 2025 年归档复盘。",
       },
     },
     {
       slug: "fieldwork",
       href: "/ventures/fieldwork",
       title: {
-        en: "Fieldwork Dossier: AI Ecosystem & NA Food GTM",
-        zh: "一线产业田野档案：湾区 AI 与北美食品 GTM",
+        en: "Fieldwork Dossier: Bay Area AI & NA Food GTM",
+        zh: "产业田野档案：湾区 AI 生态与北美预制餐实测",
       },
       domain: { en: "Fieldwork · SF Bay Area & North America", zh: "田野 · 旧金山湾区与北美" },
-      year: "2025–Present",
+      year: "2025–2026",
       summary: {
-        en: "Full structured dossier pairing the 41-startup Bay Area cash-flow matrix with the three-friction North America prepared-meals benchmark.",
-        zh: "整合 41 家湾区 AI 初创现金流点阵与北美四家预制餐品牌三重结构摩擦的完整田野档案页。",
+        en: "Structured empirical dossier pairing the 41-startup Bay Area cash-flow dot matrix with a three-axis product benchmark across North American prepared meals.",
+        zh: "整合 41 家湾区初创现金流点阵与北美四家预制餐品牌三重结构摩擦的田野档案。",
       },
-      imageUrl: "/images/editorial/ventures-sf-bay.jpg",
+      imageUrl: "/images/editorial/pacific-coast.jpg",
       caption: {
-        en: "Interactive 41-unit dot matrix & three-friction retail benchmark.",
-        zh: "含 41 家现金流点阵与北美预制餐三重摩擦对照表。",
+        en: "Northern California coastline along the Pacific corridor.",
+        zh: "北加州太平洋海岸线实拍。",
       },
     },
     {
@@ -291,18 +309,18 @@ export const siteConfig: SiteConfig = {
       href: "/lab/diplosync",
       title: {
         en: "Diplosync — IR Academic Research Workspace",
-        zh: "Diplosync · 国际关系研究与长文写作台",
+        zh: "Diplosync · 国际关系研究与写作原型",
       },
       domain: { en: "Prototype · Google AI Studio", zh: "原型 · Google AI Studio" },
       year: "Jan 2026",
       summary: {
-        en: "A personal search-grounded IR research and context-aware policy writing workspace built in Google AI Studio—paired upstream with OSINT Nexus for live open-source collection.",
-        zh: "基于 Google AI Studio 搭建的国际关系学术工作台：聚焦检索锚定减少引文幻觉、地缘战略深层推理与长文上下文组织，并与上游 OSINT Nexus 组成双工具研究栈。",
+        en: "A personal research prototype built in Google AI Studio in January 2026 to ground international relations drafts in retrieved primary sources rather than unverified model memory.",
+        zh: "2026 年 1 月在 Google AI Studio 搭建的个人研究原型，用于解决国际关系写作中的引文漂移与上下文割裂。",
       },
-      imageUrl: "/images/editorial/lab-cartography-desk.jpg",
+      imageUrl: "",
       caption: {
-        en: "Built for slower, source-verifiable policy drafting.",
-        zh: "为可溯源核验的政策长文与比较阅读而写的研究工具。",
+        en: "Downstream IR reasoning paired with OSINT Nexus collection.",
+        zh: "与上游 OSINT Nexus 配合使用的研究工具。",
       },
     },
     {
@@ -310,18 +328,18 @@ export const siteConfig: SiteConfig = {
       href: "/research/south-china-sea",
       title: {
         en: "South China Sea Non-Military Mediation Proposal",
-        zh: "致联合国 UNDPPA：南海局势双轨非军事化提案",
+        zh: "致联合国 UNDPPA：南海局势非军事化政策备忘录",
       },
       domain: { en: "Policy Memo · UNDPPA Brief", zh: "政策备忘录 · 联合国研究" },
       year: "2024",
       summary: {
-        en: "A policy memorandum evaluating neutral UN mediation paired with functional maritime confidence-building measures across a $3.4T/year shipping corridor.",
-        zh: "围绕年过境贸易额 3.4 万亿美元的海运走廊，对比双边外交、联合国—东盟中立斡旋与功能性信任建立措施的可行空间。",
+        en: "Senior policy memorandum evaluating neutral UN-ASEAN mediation alongside functional maritime confidence-building measures across a $3.4T/year shipping corridor.",
+        zh: "针对年贸易额 3.4 万亿美元的航运通道，对比分析双边外交、联合国—东盟中立调解与非军事信任建立措施。",
       },
-      imageUrl: "/images/editorial/research-maritime-dusk.jpg",
+      imageUrl: "",
       caption: {
-        en: "Blue hour across Pacific shipping lanes.",
-        zh: "太平洋航道上的蓝调时刻与远海货轮剪影。",
+        en: "48-hour policy crisis memorandum drafted at Brown University.",
+        zh: "布朗大学 MPA 限时政策分析备忘录。",
       },
     },
     {
@@ -329,20 +347,20 @@ export const siteConfig: SiteConfig = {
       href: "/ventures/dheafrica",
       title: {
         en: "Brazzaville Medical Supply-Chain Coordination",
-        zh: "刚果（布）布拉柴维尔跨国医疗物资交付",
+        zh: "刚果（布）布拉柴维尔医疗物资协调",
       },
       domain: { en: "Operations · UC Davis & DHEAfrica", zh: "执行 · UC Davis 与 DHEAfrica" },
       year: "2022–2023",
       summary: {
-        en: "I worked with UC Davis partners and NGO DHEAfrica to assess clinic equipment compatibility on the ground in Brazzaville before handling freight manifests and customs clearance.",
-        zh: "联合加州大学戴维斯分校校内机构与 DHEAfrica，先在布拉柴维尔诊所实地核验电压与耗材规格，再统筹越洋货代与清关交接。",
+        en: "On-site clinic voltage and sterilization assessments in Brazzaville followed by donor reconciliation across UC Davis entities, freight manifests, and destination customs clearance.",
+        zh: "先赴布拉柴维尔实地核查诊所供电与消毒配套，随后统筹加州大学戴维斯分校物资调拨、货运清单与目的港清关。",
       },
-      imageUrl: "/images/editorial/venture-maritime-port.jpg",
+      imageUrl: "",
       caption: {
-        en: "Coastal freight logistics and port customs paperwork.",
-        zh: "越洋医疗物资配载、商业发票核对与目的港清关协同。",
+        en: "Cross-institutional supply chain between California and Brazzaville.",
+        zh: "戴维斯分校与布拉柴维尔诊所之间的物资交付工作。",
       },
-    }
+    },
   ],
   contacts: {
     email: "hello@byeddyliu.com",
@@ -383,7 +401,7 @@ export const siteConfig: SiteConfig = {
           },
           caption: {
             en: "UNDPPA Mediation & Confidence-Building",
-            zh: "东盟与联合国双轨非军事斡旋提案",
+            zh: "东盟与联合国非军事斡旋提案",
           },
         },
         {
@@ -418,12 +436,12 @@ export const siteConfig: SiteConfig = {
           id: "ucircle",
           href: "/ventures/ucircle",
           label: {
-            en: "Ucircle Cross-Border Platform",
-            zh: "Ucircle 跨境校园平台",
+            en: "Ucircle Campus Platform",
+            zh: "Ucircle 高校社区项目",
           },
           caption: {
-            en: "7 US campuses & UCL · 15,000+ verified users",
-            zh: "美英 8 校网络 · 15,000+ 实名用户",
+            en: "Hangzhou Quan'an Technology Ltd. (2023–2025)",
+            zh: "杭州全岸科技 · 2023–2025",
           },
         },
         {
@@ -434,8 +452,8 @@ export const siteConfig: SiteConfig = {
             zh: "北美消费与湾区 AI 田野",
           },
           caption: {
-            en: "Packaged food research & AI founder interviews",
-            zh: "北美快消研究与旧金山 AI 创始人访谈",
+            en: "41 AI startups & 4 NA prepared-meal brands",
+            zh: "41 家 AI 初创访谈与 4 家北美预制餐实测",
           },
         },
         {
@@ -461,12 +479,12 @@ export const siteConfig: SiteConfig = {
           id: "diplosync",
           href: "/lab/diplosync",
           label: {
-            en: "Diplosync (IR AI Platform)",
-            zh: "Diplosync 国际关系 AI 平台",
+            en: "Diplosync (IR Research Prototype)",
+            zh: "Diplosync 国际关系研究原型",
           },
           caption: {
-            en: "Search-grounded geopolitical synthesis",
-            zh: "基于检索增强的地缘研究与写作流",
+            en: "Search-grounded IR reasoning & drafting",
+            zh: "检索锚定地缘推理与写作组织",
           },
         },
         {
@@ -474,8 +492,8 @@ export const siteConfig: SiteConfig = {
           href: "/lab/osint-nexus",
           label: { en: "OSINT Nexus", zh: "OSINT Nexus 开源情报" },
           caption: {
-            en: "Global financial, security & social signals",
-            zh: "全球金融、安全与社会动态追踪代理",
+            en: "Open-source signal triage & spatial mapping",
+            zh: "公开信号汇集与空间实体映射",
           },
         },
         {
@@ -483,7 +501,7 @@ export const siteConfig: SiteConfig = {
           href: "/lab/artifacts",
           label: {
             en: "Spatial & Editorial Craft",
-            zh: "空间叙事与学术编辑工艺",
+            zh: "空间叙事与学术编辑工作",
           },
           caption: {
             en: "Esri ArcGIS & peer-reviewed editorial work",
@@ -500,19 +518,19 @@ export const siteConfig: SiteConfig = {
         {
           id: "essays",
           href: "/notes/essays",
-          label: { en: "Essays & Book Reviews", zh: "随笔与深度书评" },
+          label: { en: "Essays & Field Notes", zh: "田野笔记与随笔" },
           caption: {
-            en: "Bilingual MDX long-form dispatches",
-            zh: "田野观察、空间叙事与思想札记",
+            en: "Bilingual MDX dispatches",
+            zh: "中英双语长文随笔",
           },
         },
         {
           id: "curations",
           href: "/notes/curations",
-          label: { en: "Curations & Marginalia", zh: "策展、艺评与书单" },
+          label: { en: "Curations & Reading List", zh: "展陈观察与个人书架" },
           caption: {
-            en: "Art exhibitions, systems & reading list",
-            zh: "艺术与展览、博弈策略及个人阅读书单",
+            en: "Exhibitions, strategy notes & books",
+            zh: "美术馆笔记、博弈思考与书单",
           },
         },
       ],
@@ -525,11 +543,11 @@ export const siteConfig: SiteConfig = {
   ],
   seo: {
     title:
-      "By Eddy Liu | Policy Researcher, AI Builder & Cross-Border Strategist",
+      "By Eddy Liu | Policy Research, Fieldwork & Empirical Tools",
     ogTitle:
-      "By Eddy Liu | Policy Researcher, AI Builder & Cross-Border Strategist",
+      "By Eddy Liu | Policy Research, Fieldwork & Empirical Tools",
     description:
-      "Haoyi (Eddy) Liu (刘浩一) — Policy Researcher, AI Builder & Cross-Border Strategist based across APAC & North America. Brown University MPA & UC Davis BA.",
+      "Haoyi (Eddy) Liu (刘浩一) — Policy research, cross-border commercial fieldwork, and empirical research tools. Working across APAC and North America.",
     keywords: [
       "By Eddy Liu",
       "byeddyliu.com",
@@ -537,8 +555,7 @@ export const siteConfig: SiteConfig = {
       "Haoyi Liu",
       "刘浩一",
       "Policy Researcher",
-      "AI Builder",
-      "Cross-Border Strategist",
+      "Cross-Border Fieldwork",
       "Brown University MPA",
       "UC Davis",
       "Diplosync",

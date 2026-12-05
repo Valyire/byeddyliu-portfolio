@@ -46,7 +46,13 @@ export function VentureDetailView({ project }: { project: VentureProject }) {
         pdfUrl={project.pdfUrl}
       />
 
-      <ParallaxPhotoBand src={project.coverImage} alt={project.title[lang]} />
+      {project.coverImage?.trim() && (
+        <ParallaxPhotoBand
+          src={project.coverImage}
+          alt={project.title[lang]}
+          imgClassName="saturate-[0.9] contrast-[0.98]"
+        />
+      )}
 
       {/* Key Milestones Strip */}
       <div className="grid grid-cols-1 sm:grid-cols-3 border-y border-[var(--hairline)] divide-y sm:divide-y-0 sm:divide-x divide-[var(--hairline)] mb-14">

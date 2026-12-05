@@ -4,7 +4,7 @@ import React from "react";
 import Link from "next/link";
 import researchData from "@/data/research.json";
 import { useLanguage } from "./LanguageProvider";
-import { PageFade, ParallaxPhotoBand } from "./EditorialMotion";
+import { PageFade } from "./EditorialMotion";
 
 export function ResearchIndexView() {
   const { lang } = useLanguage();
@@ -13,69 +13,66 @@ export function ResearchIndexView() {
 
   return (
     <PageFade className="mx-auto max-w-7xl px-6 py-16 sm:px-10 sm:py-24">
-      {/* Masthead */}
-      <div className="max-w-3xl pb-10 border-b border-[var(--hairline)]">
-        <p className="text-xs text-[#7C2D36] dark:text-[#C05A66] mb-3">
-          {overview.eyebrow[lang]}
-        </p>
-        <h1 className="font-editorial text-3xl sm:text-4xl text-[#161615] dark:text-[#EFECE6] leading-[1.12] mb-4">
-          {overview.title[lang]}
-        </h1>
-        <p className="text-[15.5px] leading-[1.75] text-[#6B6862] dark:text-[#9B968E]">
-          {overview.subtitle[lang]}
-        </p>
-      </div>
+      {/* Masthead with Historic Library Photograph */}
+      <header className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-end pb-14 border-b border-[var(--hairline)]">
+        <div className="lg:col-span-7 space-y-4">
+          <p className="text-xs text-[#7C2D36] dark:text-[#C05A66]">
+            {overview.eyebrow[lang]}
+          </p>
+          <h1 className="font-editorial text-3xl sm:text-4xl text-[#161615] dark:text-[#EFECE6] leading-[1.12]">
+            {overview.title[lang]}
+          </h1>
+          <p className="max-w-2xl text-[15.5px] leading-[1.75] text-[#6B6862] dark:text-[#9B968E]">
+            {overview.subtitle[lang]}
+          </p>
+        </div>
 
-      <ParallaxPhotoBand
-        src={overview.coverImage}
-        alt={overview.title[lang]}
-        caption={
-          lang === "en"
-            ? "Providence campus fieldwork — Brown University Watson Institute and California watershed notes."
-            : "布朗大学沃森研究所与加州流域治理档案。"
-        }
-      />
-
-      {/* Featured Case Study: Costs of War (Asymmetric Text Link, No Pill Buttons) */}
-      {featuredCase && (
-        <section className="py-12 border-b border-[var(--hairline)]">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-            <div className="lg:col-span-6">
-              <Link
-                href={`/research/${featuredCase.slug}`}
-                className="group block aspect-[16/10] w-full overflow-hidden border border-[var(--hairline)] bg-[#ECE8E0] dark:bg-[#1A1917]"
-              >
+        {overview.coverImage && (
+          <div className="lg:col-span-5">
+            <figure className="space-y-2 max-w-sm lg:ml-auto">
+              <div className="aspect-[3/4] w-full overflow-hidden bg-[#ECE8E0] dark:bg-[#1A1917]">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src={featuredCase.coverImage}
-                  alt={featuredCase.title[lang]}
-                  className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.02]"
+                  src={overview.coverImage}
+                  alt={overview.title[lang]}
+                  className="h-full w-full object-cover saturate-[0.94] contrast-[0.98]"
                 />
-              </Link>
+              </div>
+              <figcaption className="text-[11px] text-[#6B6862] dark:text-[#9B968E]">
+                {lang === "en"
+                  ? "Special collections library archive."
+                  : "历史特藏图书馆档案空间。"}
+              </figcaption>
+            </figure>
+          </div>
+        )}
+      </header>
+
+      {/* Featured Case Study: Costs of War (Clean Typographic Summary Row) */}
+      {featuredCase && (
+        <section className="py-12 border-b border-[var(--hairline)]">
+          <div className="max-w-3xl space-y-4">
+            <div className="text-xs text-[#7C2D36] dark:text-[#C05A66]">
+              {featuredCase.institution[lang]} · {featuredCase.period}
             </div>
-            <div className="lg:col-span-6 space-y-4">
-              <div className="text-xs text-[#7C2D36] dark:text-[#C05A66]">
-                {featuredCase.institution[lang]} · {featuredCase.period}
-              </div>
-              <h2 className="font-editorial text-2xl sm:text-3xl text-[#161615] dark:text-[#EFECE6]">
-                <Link
-                  href={`/research/${featuredCase.slug}`}
-                  className="hover:text-[#7C2D36] dark:hover:text-[#C05A66] transition-colors"
-                >
-                  {featuredCase.title[lang]}
-                </Link>
-              </h2>
-              <p className="text-[15px] leading-[1.75] text-[#6B6862] dark:text-[#9B968E]">
-                {featuredCase.subtitle[lang]}
-              </p>
-              <div className="pt-1">
-                <Link
-                  href={`/research/${featuredCase.slug}`}
-                  className="text-xs text-[#161615] dark:text-[#EFECE6] underline decoration-[var(--hairline)] underline-offset-4 hover:decoration-[#7C2D36] dark:hover:decoration-[#C05A66] transition-colors"
-                >
-                  {lang === "en" ? "Open spatial case study →" : "阅读完整空间研究 →"}
-                </Link>
-              </div>
+            <h2 className="font-editorial text-2xl sm:text-3xl text-[#161615] dark:text-[#EFECE6]">
+              <Link
+                href={`/research/${featuredCase.slug}`}
+                className="hover:text-[#7C2D36] dark:hover:text-[#C05A66] transition-colors"
+              >
+                {featuredCase.title[lang]}
+              </Link>
+            </h2>
+            <p className="text-[15px] leading-[1.75] text-[#6B6862] dark:text-[#9B968E]">
+              {featuredCase.subtitle[lang]}
+            </p>
+            <div className="pt-1">
+              <Link
+                href={`/research/${featuredCase.slug}`}
+                className="text-xs text-[#161615] dark:text-[#EFECE6] underline decoration-[var(--hairline)] underline-offset-4 hover:decoration-[#7C2D36] dark:hover:decoration-[#C05A66] transition-colors"
+              >
+                {lang === "en" ? "Open spatial case study →" : "阅读完整空间研究 →"}
+              </Link>
             </div>
           </div>
         </section>
@@ -132,7 +129,10 @@ export function ResearchIndexView() {
 
           <div className="lg:col-span-8 divide-y divide-[var(--hairline)] border-y border-[var(--hairline)]">
             {overview.agenda.pillars.map((pillar) => (
-              <div key={pillar.index} className="py-6 grid grid-cols-1 sm:grid-cols-12 gap-4 items-baseline">
+              <div
+                key={pillar.index}
+                className="py-6 grid grid-cols-1 sm:grid-cols-12 gap-4 items-baseline"
+              >
                 <div className="sm:col-span-4 font-editorial text-xl text-[#161615] dark:text-[#EFECE6]">
                   <span className="text-xs font-mono text-[#7C2D36] dark:text-[#C05A66] mr-2">
                     {pillar.index}.

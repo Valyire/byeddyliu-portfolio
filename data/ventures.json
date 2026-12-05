@@ -9,7 +9,7 @@
       "en": "Notes from co-founding a campus community across Boston and London, interviewing Bay Area AI operators, and shipping clinical supplies to Brazzaville.",
       "zh": "记录美英高校实名学生社区的从零搭建、旧金山湾区 AI 与北美消费品牌一线田野，以及刚果布拉柴维尔跨国医疗物资交付。"
     },
-    "coverImage": "/images/editorial/ventures-sf-bay.jpg"
+    "coverImage": "/images/editorial/hk-street.jpg"
   },
   "projects": [
     {
@@ -30,7 +30,7 @@
         "en": "7 US Campuses & UK G5 (UCL)",
         "zh": "美国 7 所高校及伦敦大学学院 (UCL)"
       },
-      "coverImage": "/images/editorial/research-brown-campus.jpg",
+      "coverImage": "",
       "methods": {
         "en": [".edu/.ac.uk Auth Gate", "Bilingual Search SEO", "B2B Merchant SOPs", "Cross-Channel Editorial"],
         "zh": ["学术邮箱准入校验", "双语搜索复利", "B2B 商户签约 SOP", "跨平台编辑分发"]
@@ -167,7 +167,7 @@
         "en": "San Francisco Bay Area & North America",
         "zh": "旧金山湾区与北美多城"
       },
-      "coverImage": "/images/editorial/ventures-sf-bay.jpg",
+      "coverImage": "/images/editorial/pacific-coast.jpg",
       "methods": {
         "en": ["Founder Interviews", "FDA Label Audits", "Shelf Margin Modeling", "Commissary Unit Econ"],
         "zh": ["创始人一对一访谈", "FDA 合规测绘", "商超账期毛利拆解", "餐饮单店单位经济"]
@@ -188,20 +188,20 @@
       ],
       "narrative": {
         "context": {
-          "en": "Reading market reports from abroad tends to produce clean PowerPoint arrows and terribly misleading assumptions. Starting in mid-2025, I took on project-based research in two seemingly unrelated rooms: sitting with AI startup founders in San Francisco, and walking North American Asian and mainstream grocery aisles with packaged-food operators planning overseas expansion.",
-          "zh": "隔着太平洋写市场报告，很容易画出整齐漂亮、却与货架或买家脱节的增长曲线。2025 年中开始，我把田野拆进两个看起来毫不相干的现场：一边约旧金山湾区的 AI 创业者喝咖啡聊真实成单阻碍，一边带着中国预包装食品企业的产品清单跑北美华人及主流商超冷柜。"
+          "en": "Market reports compiled from abroad tend to produce neat projections alongside flawed operational assumptions. Beginning in mid-2025, I conducted field research across two separate sectors: primary interviews with AI startup founders in San Francisco, and retail-aisle benchmarking alongside packaged-food operators planning North American entry.",
+          "zh": "跨洋编制的市场报告往往呈现工整的增长预测，却与一线货架或采购账期脱节。自 2025 年中起，我在两个互不重合的现场展开实地调查：一是在旧金山访谈 AI 初创公司经营情况，二是随计划进入北美市场的预包装食品运营方核对商超渠道。"
         },
         "methodology": {
-          "en": "In San Francisco, I ran semi-structured interviews focusing not on model demos, but on procurement calendars, SOC-2 and zero-data-retention clauses, and whether heavy reasoning queries ate up flat monthly seat fees. On the consumer side, I mapped FDA nutrition-panel and ingredient compliance gaps, wholesale distributor slotting discounts, and ambient versus cold-chain spoilage for packaged-food SKUs—alongside floor observations inside Bay Area commercial restaurants.",
-          "zh": "在湾区和创业者深聊时，我刻意绕开模型跑分演示，专问大客户法务卡在哪条条款、零数据留存协议怎么签，以及重度用户的推理账单是否击穿固定月费毛利。食品与餐饮端则对照 FDA 营养标签法规逐项排查配方盲区，实地测算常温/冷链头程、批发商扣点以及湾区商圈门店的中餐厨房翻台和排班人效。"
+          "en": "In San Francisco, semi-structured interviews bypassed model benchmarks to focus on procurement timelines, SOC-2 and zero-data-retention clauses, and whether heavy reasoning queries eroded fixed monthly seat revenue. On the consumer side, fieldwork mapped FDA nutrition-panel requirements, wholesale slotting allowances, and ambient versus cold-chain spoilage across packaged-food SKUs and Bay Area commercial kitchens.",
+          "zh": "在湾区访谈中，议题刻意绕开模型跑分演示，集中询问大客户采购周期、零数据留存合规条款，以及高频推理账单是否压缩了固定订阅席位毛利。在食品与餐饮端，则逐项对照 FDA 营养标签规定、常温与冷链头程损耗、批发商扣点以及湾区商圈中餐厨房的排班人效。"
         },
         "findings": {
-          "en": "Both worlds ran into the exact same wall: hidden mid-chain economics matter far more than top-of-funnel hype. For packaged-food companies, domestic e-commerce hits often burned margin once pallet minimums, slotting fees, and 60-day broker terms kicked in. For Bay Area AI teams, enterprise expansion stalled unless tools integrated cleanly into existing systems of record and routed routine tasks to cheap models before invoking frontier reasoning.",
-          "zh": "跑完两个完全不同的行业，结论惊人相似：决定生意能不能走通的，几乎都在中游看不见的账期、合规与毛利夹缝里。国内卖爆的零食品牌一旦加上托盘起订量、商超进场费（Slotting Fee）和六十天经销回款周期，原有定价往往失灵；而湾区 AI 产品即便演示惊艳，若没有嵌入客户原有的记录账本并做好大小模型分层路由，试点期过后依然会被退订。"
+          "en": "Both sectors encountered the same constraint: mid-chain unit economics outweigh top-of-funnel demand narratives. Domestic e-commerce food brands routinely lost margin once pallet minimums, slotting fees, and 60-day broker payment terms applied. Similarly, Bay Area AI products stalled at renewal unless they embedded cleanly into systems of record and routed routine tasks to smaller, lower-cost models.",
+          "zh": "两个行业呈现出相似规律：决定长期存续的关键通常位于中游账期、合规与渠道成本之中。国内线上畅销食品一旦叠加托盘起订量、商超进场费与六十天回款周期，原有定价便难以为继；湾区 AI 软件即便初期演示突出，若未能嵌入客户核心记录系统并建立大小模型分层路由，试点结束后仍面临停用。"
         },
         "reflection": {
-          "en": "Alternating between software founders and warehouse aisles keeps both domains honest. Whenever an enterprise memo sounds abstract, thinking in terms of cold-chain pallets or compliance sign-offs brings the real bottleneck back into focus quickly.",
-          "zh": "同时看软件公司与实体供应链有个意想不到的好处：只要某份商业计划写得太飘，拿冷链货柜周转率或一线合规签字链路对照一下，真正的瓶颈立刻就会露出来。"
+          "en": "Moving between enterprise software operators and wholesale logistics keeps assumptions grounded in verifiable unit costs rather than narrative momentum.",
+          "zh": "在软件团队与实体货运账期之间交叉对照，有助于让商业判断始终回到可核验的单位成本，而非停留在叙事层面。"
         }
       },
       "methodologySteps": [
@@ -261,28 +261,7 @@
           }
         }
       ],
-      "galleryImages": [
-        {
-          "src": "/images/ventures/ucircle-email-gate.jpg",
-          "caption_en": "Mandatory academic email verification screen (@ucl.ac.uk / .edu) keeping third-party brokers out of campus channels.",
-          "caption_zh": "Ucircle 登录页强制校内学术邮箱（@ucl.ac.uk / .edu）验证码准入机制，将外部灰产中介隔绝在社区外。"
-        },
-        {
-          "src": "/images/ventures/ucircle-merchants-ucl.jpg",
-          "caption_en": "London Bloomsbury neighborhood merchant directory inside the Ucircle Mini-Program (Gower St, Ridgmount St, Goodge St).",
-          "caption_zh": "Ucircle 小程序“周边商家”页实际运行截图：覆盖伦敦 UCL（WC1E）周边 300–560 米内餐饮与生活服务商户。"
-        },
-        {
-          "src": "/images/ventures/ucircle-course-groups.jpg",
-          "caption_en": "Verified peer course-group index allowing admitted students to locate classmates by course code before arrival.",
-          "caption_zh": "按具体课程编号划分的“课友群”索引界面，实名同学可按课号查找同班学友与互助群。"
-        },
-        {
-          "src": "/images/ventures/ucircle-organic-index.jpg",
-          "caption_en": "WeChat Index attribution snapshot showing 97.41% organic discovery across Official Account content (73.58%) and WeChat Search (23.83%).",
-          "caption_zh": "微信指数与流量来源真实后台截图：73.58% 来自公众号内容沉淀、23.83% 来自搜一搜（合计 97.41% 自然发现流量）。"
-        }
-      ],
+      "galleryImages": [],
       "externalLinks": [],
       "pdfUrl": ""
     },
@@ -304,7 +283,7 @@
         "en": "Davis, CA ↔ Brazzaville, Republic of the Congo",
         "zh": "美国戴维斯 ↔ 刚果共和国布拉柴维尔"
       },
-      "coverImage": "/images/editorial/venture-maritime-port.jpg",
+      "coverImage": "",
       "methods": {
         "en": ["Clinic Site Assessment", "Donor Compliance", "Freight Manifests", "Port Clearance"],
         "zh": ["诊所实地勘察", "校内捐赠合规", "国际货运清单", "目的港清关交接"]
@@ -325,20 +304,20 @@
       ],
       "narrative": {
         "context": {
-          "en": "Well-intentioned medical donations often end up sitting uselessly in hospital storage yards—because someone shipped 110V North American equipment to a 220V clinic, or sent machines whose proprietary consumables cannot be bought locally. When bridging UC Davis surplus resources with NGO DHEAfrica in late 2022, our core commitment was simple: do not pack a single crate until we inspect the receiving clinics in person.",
-          "zh": "国际医疗物资捐赠最常见的失败并不在善意不足，而在于错配：把北美 110V 电压设备寄给 220V 电网的诊所，或者送去一台当地永远买不到配套耗材的机器。2022 年底协调 UC Davis 校内盈余物资对接非洲 NGO DHEAfrica 时，我们定下的第一条规则就是：实地勘察诊所条件之前，不打任何一箱货。"
+          "en": "Overseas medical donations frequently sit unused in hospital storage yards—not from lack of goodwill, but from technical mismatch: shipping 110V North American equipment to 220V clinics, or sending instruments whose proprietary consumables are unavailable locally. When linking UC Davis surplus resources with NGO DHEAfrica in late 2022, our operating rule was fixed from the outset: inspect receiving clinics in person before packing any crate.",
+          "zh": "国际医疗物资捐赠最常见的失败原因在于物理规格错配：将北美 110V 电压设备发往 220V 电网的诊所，或运送当地无法补充耗材的机型。2022 年底协调 UC Davis 校内盈余物资对接非洲 NGO DHEAfrica 时，团队确立了一条前置原则：在实地勘察受援诊所条件之前，不封箱发运任何物资。"
         },
         "methodology": {
-          "en": "On the ground in Brazzaville, we audited voltage stability, autoclave and sterilization setups, storage humidity, and spare-part realities directly with local clinic staff. Back in Davis, I translated those strict physical specs into requisition lists across ASUCD, Student Health, and AggieSurplus—then assembled standardized packing manifests, harmonized customs codes, and bilingual handover sheets for freight forwarders and Congolese port clearance.",
-          "zh": "在刚果（布）布拉柴维尔现场，我们与当地医护逐项核对供电稳定性、高压灭菌条件、仓储防潮以及易损配件的可替代性。回到戴维斯后，我把这套现场硬性规格反推成 ASUCD、Student Health 与 AggieSurplus 三个校内渠道的调拨白名单，并亲自校对国际货代要求的箱单重量、海关 HS 编码与法文/英文免税捐赠核销单据。"
+          "en": "On site in Brazzaville, we audited grid voltage stability, sterilization setups, storage humidity, and spare-part availability directly with local clinicians. Back in Davis, those physical constraints dictated requisition lists across ASUCD, Student Health, and AggieSurplus, followed by itemized packing manifests, harmonized HS codes, and bilingual exemption paperwork for port clearance.",
+          "zh": "在刚果（布）布拉柴维尔现场，我们与当地医护逐项核对供电稳定性、高压灭菌条件、仓储湿度与易损配件的可替代性。返回戴维斯后，这套现场技术规格成为 ASUCD、Student Health 与 AggieSurplus 三个校内渠道的调拨筛选标准，随后由团队逐条核对货代箱单重量、海关 HS 编码与法文/英文免税捐赠证明。"
         },
         "findings": {
-          "en": "Walking the port paperwork backwards from clinic realities saved weeks of demurrage risk. Having itemized university donor sign-offs matched 1:1 against commercial invoice lines allowed the shipments to clear customs cleanly and arrive intact at their designated clinics in Brazzaville with zero stranded hardware.",
-          "zh": "从最终使用场景倒推清关文书的做法，帮团队避开了大量滞港拆箱查验风险。校方资产注销批件、捐助清单与目的港清关发票做到逐条 1:1 对账后，整批医疗耗材与适配器械顺利完成清关并交接至指定社区诊所。"
+          "en": "Working backwards from clinic conditions eliminated demurrage exposure at port. Matching university asset write-off documents 1:1 against commercial invoice lines ensured smooth customs clearance and intact clinic handovers across Brazzaville.",
+          "zh": "以受援诊所实际使用条件倒推清关单证，帮助团队规避了滞港与拆箱查验风险。校方资产注销批件、捐赠清单与目的港清关发票完成逐条 1:1 核对后，整批医疗耗材与适配器械均顺利完成清关并交付指定诊所。"
         },
         "reflection": {
-          "en": "No classroom policy seminar compares with standing beside a customs folder when physical goods cross two continents. It permanently cured me of judging aid or logistics projects by total boxes shipped rather than what actually plugs in and works six months later.",
-          "zh": "没有任何课堂上的“全球治理”讲座，能比盯着跨境货代清关单更能教人敬畏细节。这段经历让我彻底戒掉了只看“捐了多少箱”的视角——半年后依然能插上电正常转起来的设备，才算真正送达。"
+          "en": "Managing port folders beside freight forwarders demonstrated that aid logistics should be measured not by outgoing crate volume, but by whether equipment functions reliably in the clinic six months later.",
+          "zh": "直接面对跨境货运单证让人明确意识到，跨国援助的度量标准不在于起运箱数，而在于半年后设备能否在诊所稳定通电运行。"
         }
       },
       "methodologySteps": [
@@ -398,28 +377,7 @@
           }
         }
       ],
-      "galleryImages": [
-        {
-          "src": "/images/ventures/ucircle-email-gate.jpg",
-          "caption_en": "Mandatory academic email verification screen (@ucl.ac.uk / .edu) keeping third-party brokers out of campus channels.",
-          "caption_zh": "Ucircle 登录页强制校内学术邮箱（@ucl.ac.uk / .edu）验证码准入机制，将外部灰产中介隔绝在社区外。"
-        },
-        {
-          "src": "/images/ventures/ucircle-merchants-ucl.jpg",
-          "caption_en": "London Bloomsbury neighborhood merchant directory inside the Ucircle Mini-Program (Gower St, Ridgmount St, Goodge St).",
-          "caption_zh": "Ucircle 小程序“周边商家”页实际运行截图：覆盖伦敦 UCL（WC1E）周边 300–560 米内餐饮与生活服务商户。"
-        },
-        {
-          "src": "/images/ventures/ucircle-course-groups.jpg",
-          "caption_en": "Verified peer course-group index allowing admitted students to locate classmates by course code before arrival.",
-          "caption_zh": "按具体课程编号划分的“课友群”索引界面，实名同学可按课号查找同班学友与互助群。"
-        },
-        {
-          "src": "/images/ventures/ucircle-organic-index.jpg",
-          "caption_en": "WeChat Index attribution snapshot showing 97.41% organic discovery across Official Account content (73.58%) and WeChat Search (23.83%).",
-          "caption_zh": "微信指数与流量来源真实后台截图：73.58% 来自公众号内容沉淀、23.83% 来自搜一搜（合计 97.41% 自然发现流量）。"
-        }
-      ],
+      "galleryImages": [],
       "externalLinks": [],
       "pdfUrl": ""
     }

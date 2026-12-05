@@ -9,7 +9,7 @@
       "en": "Most tools here started because existing software frustrated me—either fabricating policy citations, drowning me in unverified feeds, or burying spatial evidence under decorative clutter.",
       "zh": "这里的几个软件原型与编辑规范，大多源于研究中的具体烦躁：大模型爱编造条约引文、信息流噪音太重，或者地图被装饰特效抢了风头。"
     },
-    "coverImage": "/images/editorial/lab-cartography-desk.jpg"
+    "coverImage": ""
   },
   "artifacts": [
     {
@@ -27,7 +27,7 @@
         "en": "Built in Google AI Studio (Jan 2026) to counter general LLM citation drift and surface-level summaries—pairing Search-Grounded Analysis, Deep Geopolitical Reasoning, and Context-Aware Writing.",
         "zh": "2026 年 1 月在 Google AI Studio 搭建的国际关系学术工作台：直面通用大模型引文漂移与泛化总结问题，将检索锚定、战略深度推理与上下文写作组织整合进同一工作流。"
       },
-      "coverImage": "/images/editorial/lab-cartography-desk.jpg",
+      "coverImage": "",
       "stack": ["Google AI Studio", "Search-Grounded Retrieval", "IR Strategic Framing", "Context-Aware Outlining"],
       "narrative": {
         "context": {
@@ -43,8 +43,8 @@
           "zh": "把检索归因与起草分开之后，我在中英文政治文献之间切换核对的时间大幅压缩。真正做研究的人并不需要“一键代写长文”，最耗神的是并排比对两份外交公报究竟在哪半句话上各自保留了解释空间。"
         },
         "reflection": {
-          "en": "Working on Diplosync alongside Brown MPA writing cured me of chasing flashy agent loops. Reliability in IR research comes from strict boundary checks on citations and refusing to let fluency outrun evidence.",
-          "zh": "做 Diplosync 最大的体会是不再去追逐花哨的多智能体表演——对政策与国际关系研究者而言，克制住幻觉、把引文边界划清楚，远比花哨功能更重要。"
+          "en": "Building Diplosync alongside Brown MPA writing reinforced that reliability in international-relations research depends on explicit citation boundaries rather than ungrounded model fluency.",
+          "zh": "制作 Diplosync 的经验表明，政策与国际关系研究的可靠性不取决于复杂的多智能体界面，而在于对引用边界的严格约束。"
         }
       },
       "methodologySteps": [
@@ -123,7 +123,7 @@
         "en": "A lightweight triage workbench I wrote in Python to group cross-border regulatory notices, maritime advisories, and financial disclosures by region—separating structural shifts from daily headline noise.",
         "zh": "用 Python 写的一套开源情报聚合脚本：将多语种监管公报、海事航运通告与金融披露按区域归档，试着把真正的结构性变化从每日热搜噪音里挑出来。"
       },
-      "coverImage": "/images/editorial/research-maritime-dusk.jpg",
+      "coverImage": "",
       "stack": ["Official Portals / Telegram / X", "Personal Knowledge Base", "Maltego", "Esri ArcGIS"],
       "narrative": {
         "context": {
@@ -212,7 +212,7 @@
         "en": "Connecting years of restrained graphic and editorial discipline—from peer-reviewed manuscript screening at Asian Journal of Urology (2020) and UC Davis Brick Seminar Club (2022–2024) to Esri ArcGIS StoryMaps and Capitol Hill briefs at Brown (2025).",
         "zh": "串联起几年来不同介质的编辑纪律：从 2020 年在《Asian Journal of Urology》协助英文稿件初筛、在 UC Davis Brick Seminar 主理四端学术发布，到 2025 年在布朗用 ArcGIS StoryMaps 与单页纸版向华盛顿讲清财政数字。"
       },
-      "coverImage": "/images/editorial/notes-gallery-corridor.jpg",
+      "coverImage": "",
       "stack": ["Esri ArcGIS StoryMaps", "Adobe Premiere Pro & After Effects", "Academic Peer Review", "Multi-Channel Publishing"],
       "narrative": {
         "context": {

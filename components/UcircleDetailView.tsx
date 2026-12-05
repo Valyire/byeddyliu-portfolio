@@ -5,7 +5,7 @@ import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { UCIRCLE_GALLERY_IMAGES } from "@/config/site";
 import { useLanguage } from "./LanguageProvider";
-import { PageFade, ParallaxPhotoBand } from "./EditorialMotion";
+import { PageFade } from "./EditorialMotion";
 import { CaseGallery, CaseMetadataBar } from "./EditorialCasePrimitives";
 import { UcircleSystemDiagram } from "./UcircleSystemDiagram";
 
@@ -34,7 +34,7 @@ export function UcircleDetailView() {
         "微信小程序产品",
         "学术邮箱实名鉴权",
         "“4+2”社群 SOP",
-        "零投放自然搜索增长",
+        "自然搜索增长",
         "LBS 本地商户会员卡",
       ],
     },
@@ -49,17 +49,17 @@ export function UcircleDetailView() {
       },
     },
     {
-      label: { en: "Traffic Audit", zh: "自然流量结构" },
+      label: { en: "Traffic Audit", zh: "流量来源" },
       text: {
         en: "97.41% organic discovery across WeChat Official Account (73.58%), Search (23.83%), and Video Channels (2.59%), timed to Pass Time and July housing waves.",
-        zh: "97.41% 流量源于微信自然发现：公众号 73.58% + 搜一搜 23.83% + 视频号 2.59%，集中卡位选课季与 7 月租房波峰。",
+        zh: "97.41% 流量源于微信自然发现：公众号 73.58%、搜一搜 23.83%、视频号 2.59%，集中对应选课季与 7 月租房波峰。",
       },
     },
     {
-      label: { en: "Outcome (Aug 2025)", zh: "结局与当前状态" },
+      label: { en: "Status (Aug 2025)", zh: "归档时间线" },
       text: {
-        en: "Proactively sunset the standalone Mini-Program in August 2025 after a unit-economics audit; preserved standardized SOPs and continuing shareholder advisory.",
-        zh: "2025 年 8 月完成单位经济复核后主动归档独立小程序，保留模块化获客与社群 SOP 并延续股东顾问身份。",
+        en: "Archived the standalone Mini-Program in August 2025 following a unit-economics review; preserved standardized ops SOPs and continuing shareholder advisory.",
+        zh: "2025 年 8 月完成单位经济核算后主动归档独立小程序，保留模块化运营 SOP 并延续股东顾问身份。",
       },
     },
   ];
@@ -80,17 +80,17 @@ export function UcircleDetailView() {
         <p className="text-xs text-[#7C2D36] dark:text-[#C05A66] mb-3">
           {lang === "en"
             ? "Hangzhou Quan'an Technology Ltd. (Ucircle) · Founder Retrospective"
-            : "杭州全岸科技（Ucircle）· 联合创始人复盘实录"}
+            : "杭州全岸科技（Ucircle）· 联合创始人复盘"}
         </p>
         <h1 className="font-editorial text-3xl sm:text-4xl lg:text-[2.75rem] text-[#161615] dark:text-[#EFECE6] leading-[1.12] mb-4">
           {lang === "en"
-            ? "Ucircle Cross-Border Campus Network: 0-to-1 Architecture & Strategic Sunset"
-            : "Ucircle 跨境高校社区：从零搭建、自然增长引擎与 2025 战略归档复盘"}
+            ? "Ucircle Cross-Border Campus Network: Architecture & Strategic Sunset"
+            : "Ucircle 跨境高校社区：架构设计、自然增长与 2025 年归档复盘"}
         </h1>
         <p className="text-[15.5px] leading-[1.75] text-[#6B6862] dark:text-[#9B968E]">
           {lang === "en"
-            ? "How we grew a verified student ecosystem to 15,000+ users across seven US campuses and UCL on zero paid ad spend—and why we proactively wound down the standalone Mini-Program in August 2025."
-            : "在零付费广告投入下将实名校园网络拓展至美英八校 15,000+ 学生，并在 2025 年 8 月因双边人效与单位经济制约选择体面归档的一手复盘。"}
+            ? "Scaling a verified student ecosystem to 15,000+ accounts across seven US campuses and UCL on zero paid ad spend—and the August 2025 unit-economics review that led to winding down the standalone Mini-Program."
+            : "在零付费广告投入下将实名校园网络拓展至美英八校 15,000+ 学生，并于 2025 年 8 月基于单位经济核算主动归档独立小程序的一手记录。"}
         </p>
       </header>
 
@@ -99,16 +99,6 @@ export function UcircleDetailView() {
         period={meta.period}
         location={meta.location}
         methods={meta.methods}
-      />
-
-      <ParallaxPhotoBand
-        src="/images/editorial/research-brown-campus.jpg"
-        alt="Ucircle university campus network"
-        caption={
-          lang === "en"
-            ? "Operating across seven US university towns and University College London (UCL)."
-            : "服务横跨七所美国大学城与英国伦敦大学学院（UCL）的新生实名社群。"
-        }
       />
 
       {/* Key Scale Figures Strip */}
@@ -130,7 +120,7 @@ export function UcircleDetailView() {
           <div className="text-xs text-[#6B6862] dark:text-[#9B968E]">
             {lang === "en"
               ? "Organic WeChat discovery mix (0% paid ad dependency)"
-              : "微信端纯自然流量占比（零付费买量）"}
+              : "微信端自然流量占比（无付费买量）"}
           </div>
         </div>
         <div className="py-5 sm:pl-6">
@@ -153,17 +143,17 @@ export function UcircleDetailView() {
             <h2 className="font-editorial text-2xl sm:text-[1.75rem] text-[#161615] dark:text-[#EFECE6]">
               {lang === "en"
                 ? "01. Fragmented Groups & The Student Union Gap"
-                : "01. 碎片化微信群痛点与学联数字化缺口"}
+                : "01. 碎片化微信群与学联数字化缺口"}
             </h2>
             <p className="text-[15.5px] leading-[1.75] text-[#161615]/85 dark:text-[#EFECE6]/85">
               {lang === "en"
-                ? "Before leaving for college in California, Boston, or London, overseas Chinese students routinely stitched together student life out of dozens of ad-hoc WeChat groups—trying to catch Pass Time course-registration windows, ask seniors about landlords, sell second-hand furniture, share parcel forwarding, or find travel companions. Yet nearly every open chat group collapsed into commercial broker spam within months."
-                : "过去多年里，即将赴美或赴英读书的中国学生几乎只能靠散落的二维码爬群解决所有落地难题：抢课选课（Pass Time）、租房转租、二手家具闲置、海外转运拼邮与校园求助。但公开微信群往往撑不过一个学期，就会被假冒学生的商号与灰产中介刷屏彻底摧毁信任。"}
+                ? "Before arriving in California, Boston, or London, overseas Chinese students relied on fragmented WeChat groups for course registration (Pass Time), housing subleases, second-hand trading, parcel forwarding, and peer Q&A. Open chat groups were routinely overrun by commercial spam accounts."
+                : "赴美或赴英就读之前，中国留学生长期依靠分散的微信群处理选课（Pass Time）、租房转租、二手闲置、海外转运与校内互助；由于缺乏身份过滤，公开群聊通常在一个学期内便被商业广告账号占满。"}
             </p>
             <p className="text-[15.5px] leading-[1.75] text-[#161615]/85 dark:text-[#EFECE6]/85">
               {lang === "en"
-                ? "Local student unions (CSSAs) wanted cleaner infrastructure just as badly, but lacked lightweight engineering to verify student email domains automatically, index more than 100 course-specific chat rooms per university, or digitize neighborhood restaurant discounts beyond plastic membership cards."
-                : "另一侧，各地中国学联（CSSA）长期苦于没有轻量化数字工具：人工核对在校身份耗时巨大、上百个分课码群（Course Groups）极难索引维护，周边餐厅的学联卡优惠也停留在发实体卡、微信群接龙的原始形态。2023 年我们决定将学术邮箱鉴权与模块化校园广场做成一套轻量产品。"}
+                ? "Student unions (CSSAs) faced a parallel administrative bottleneck: they lacked lightweight tools to verify student status against university domains, organize more than 100 course-specific groups per campus, and digitize local merchant discounts beyond physical cards."
+                : "海外高校中国学联（CSSA）也面临相应的管理瓶颈：缺乏轻量化软件工具来自动核验在校生邮箱、管理单校上百个按课程划分的互助群组，并将周边商户优惠纳入可核销的线上目录。"}
             </p>
           </div>
 
@@ -181,29 +171,29 @@ export function UcircleDetailView() {
               <h2 className="font-editorial text-2xl sm:text-[1.75rem] text-[#161615] dark:text-[#EFECE6]">
                 {lang === "en"
                   ? "Why We Voluntarily Archived the Standalone Mini-Program"
-                  : "为什么我们选择主动停更独立小程序"}
+                  : "为什么团队决定主动归档独立小程序"}
               </h2>
               <p className="text-[15.5px] leading-[1.75] text-[#161615]/85 dark:text-[#EFECE6]/85">
                 {lang === "en"
-                  ? "By mid-2025, our user graph and organic discovery numbers looked healthy on paper—15,000+ verified accounts and near-zero paid acquisition cost. Yet an honest unit-economics review in August 2025 forced a blunt realization: keeping hundreds of course-level WeChat groups orderly per campus, building custom administrative toggles requested by individual student unions, and running multi-city offline merchant BD across Boston and London required heavy, recurring bilateral human labor."
-                  : "到 2025 年年中，Ucircle 在用户与流量账面上都算亮眼——15,000+ 实名注册、超过九成七的自然流量占比。但在 2025 年 8 月做完一轮诚实的单位经济（Unit Economics）盘点后，我们看清了一道硬约束：每个校区同时维持上百个具体课程互助群、响应不同学联的定制需求、并在波士顿与伦敦两座高人工城市持续维护线下商户关系，背后绑定了过重的双边人力运营成本。"}
+                  ? "By mid-2025, top-line metrics appeared sound: 15,000+ verified student accounts and low customer acquisition cost. A unit-economics review conducted in August 2025, however, showed that moderating hundreds of course-level WeChat groups per campus, building bespoke student-union features, and sustaining multi-city offline merchant partnerships in Boston and London depended on heavy bilateral human operations."
+                  : "至 2025 年年中，项目在注册规模与自然获取指标上保持稳定（15,000+ 实名用户、零付费买量成本）。但在 2025 年 8 月进行单位经济（Unit Economics）核算时，结果显示单校上百个课友群的日常维护、面向不同学联的定制开发以及波士顿、伦敦多城市线下商户对接，均需要持续投入高强度双边人力运营。"}
               </p>
               <p className="text-[15.5px] leading-[1.75] text-[#161615]/85 dark:text-[#EFECE6]/85">
                 {lang === "en"
-                  ? "Against £3/year student-card ticket sizes and seasonal merchant budgets, that bilateral operations load did not compound cleanly into venture-scale software margins. Rather than burning shareholder capital chasing hollow GMV metrics, we proactively archived the standalone Mini-Program in August 2025—keeping our modular private-traffic SOPs intact while I transitioned to ongoing equity partner advisory."
-                  : "对比 £3/年级别的校园卡低客单价与季节性波动的商户预算，重度双边人工投入并不能在扩校时自然摊薄成高毛利 SaaS 规模。与其耗费资本去维持表面热闹的低效扩张，团队在 2025 年 8 月主动归档了独立小程序，完整沉淀下可复用的零投放内容与私域 SOP，我也继续以股东与权益合伙人身份参与后续战略评估。"}
+                  ? "That operational overhead did not scale cleanly against low-ticket £3/year membership pricing and seasonal merchant cycles. Rather than subsidizing unscalable manual workflows, the team proactively archived the standalone Mini-Program in August 2025 while retaining its standardized private-traffic SOPs and ongoing shareholder advisory structure."
+                  : "在 £3/年低客单价会员卡及强季节性商户投放约束下，重人力双边运营难以随校数增加摊薄成本。团队于 2025 年 8 月主动归档了独立小程序，保留标准化私域与内容运营 SOP，本人继续以股东及顾问身份参与战略评估。"}
               </p>
             </section>
           </div>
 
-          {/* Section 3: Configurable Evidence Gallery */}
+          {/* Section 3: Evidence Gallery */}
           <CaseGallery images={UCIRCLE_GALLERY_IMAGES} />
         </div>
 
         {/* Right Sticky Margin Notes */}
         <aside className="lg:col-span-4 lg:sticky lg:top-24 border-t lg:border-t-0 lg:border-l border-[var(--hairline)] pt-6 lg:pt-0 lg:pl-8 space-y-5">
           <div className="text-xs font-medium text-[#161615] dark:text-[#EFECE6]">
-            {lang === "en" ? "Founder Margin Notes" : "创始人页边注记"}
+            {lang === "en" ? "Margin Notes" : "页边注记"}
           </div>
           <div className="divide-y divide-[var(--hairline)] border-y border-[var(--hairline)]">
             {marginNotes.map((note, idx) => (

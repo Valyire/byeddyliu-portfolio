@@ -44,15 +44,19 @@ export function FieldworkDetailView() {
         methods={fieldworkData.methods}
       />
 
-      <ParallaxPhotoBand
-        src={fieldworkData.coverImage}
-        alt={fieldworkData.title[lang]}
-        caption={
-          lang === "en"
-            ? "Marin Headlands marine fog — primary fieldwork conducted across San Francisco, Berkeley, and North American grocery aisles."
-            : "旧金山湾区与北美消费货架一线田野记录。"
-        }
-      />
+      {fieldworkData.coverImage?.trim() && (
+        <ParallaxPhotoBand
+          src={fieldworkData.coverImage}
+          alt={fieldworkData.title[lang]}
+          aspectClassName="aspect-[4/3]"
+          imgClassName="saturate-[0.88] contrast-[0.98]"
+          caption={
+            lang === "en"
+              ? "Northern California Pacific coast, photographed during regional fieldwork."
+              : "北加州太平洋沿岸，区域田野调查期间拍摄。"
+          }
+        />
+      )}
 
       {/* FIELD STUDY A: Bay Area AI Startup Ecosystem */}
       <section className="pt-4 pb-16 border-b border-[var(--hairline)]">
@@ -166,11 +170,10 @@ export function FieldworkDetailView() {
               <h3 className="font-editorial text-xl sm:text-2xl text-[#161615] dark:text-[#EFECE6] mb-4">
                 {lang === "en"
                   ? "Three Structural Frictions Across NA Meal-Prep"
-                  : "北美预制餐赛道的三重结构性摩擦"}
+                  : "北美预制餐市场的三重结构性摩擦"}
               </h3>
 
               <div className="border-y border-[var(--hairline)] divide-y divide-[var(--hairline)]">
-                {/* Desktop Column Header */}
                 <div className="hidden md:grid md:grid-cols-12 gap-6 py-3 text-[11px] font-mono text-[#6B6862] dark:text-[#9B968E]">
                   <div className="md:col-span-3">
                     {lang === "en" ? "Friction Axis" : "摩擦维度"}
@@ -183,7 +186,7 @@ export function FieldworkDetailView() {
                   <div className="md:col-span-4">
                     {lang === "en"
                       ? "Structural Gap / Opportunity"
-                      : "结构性缺口与破局空间"}
+                      : "结构性缺口与改进空间"}
                   </div>
                 </div>
 
@@ -207,7 +210,7 @@ export function FieldworkDetailView() {
                       <span className="md:hidden block text-[11px] font-mono text-[#6B6862] mb-1">
                         {lang === "en"
                           ? "Structural Gap / Opportunity"
-                          : "结构性缺口"}
+                          : "结构性缺口与改进空间"}
                       </span>
                       {row.opportunity[lang]}
                     </div>

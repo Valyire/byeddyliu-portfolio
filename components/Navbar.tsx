@@ -12,30 +12,16 @@ const EASE = [0.22, 1, 0.36, 1] as const;
 
 export function Navbar() {
   const { lang, setLang, theme, toggleTheme } = useLanguage();
-  const [scrolled, setScrolled] = useState(false);
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileAccordion, setMobileAccordion] = useState<string | null>(null);
   const closeTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const pathname = usePathname();
 
-  const isHome = pathname === "/" || pathname === "";
-
-  useEffect(() => {
-    const onScroll = () => {
-      setScrolled(window.scrollY > 48);
-    };
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
-
   useEffect(() => {
     setOpenDropdown(null);
     setMobileOpen(false);
   }, [pathname]);
-
-  const overHero = isHome && !scrolled && !mobileOpen && !openDropdown;
 
   const handleMouseEnter = (id: string) => {
     if (closeTimerRef.current) clearTimeout(closeTimerRef.current);
@@ -49,15 +35,7 @@ export function Navbar() {
   };
 
   return (
-    <header
-      className={`${
-        isHome ? "fixed inset-x-0 top-0" : "sticky top-0"
-      } z-40 transition-all duration-300 ${
-        overHero
-          ? "bg-transparent border-b border-white/10 text-[#EFECE6]"
-          : "bg-[#F5F3EE]/90 dark:bg-[#111110]/90 backdrop-blur-md border-b border-[var(--hairline)] text-[#161615] dark:text-[#EFECE6]"
-      }`}
-    >
+    <header className="sticky top-0 z-40 bg-[#F5F3EE]/92 dark:bg-[#111110]/92 backdrop-blur-md border-b border-[var(--hairline)] text-[#161615] dark:text-[#EFECE6]">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-10">
         {/* Left Brand */}
         <Link
@@ -68,13 +46,7 @@ export function Navbar() {
           <span className="font-editorial text-xl sm:text-2xl tracking-tight">
             {siteConfig.person.shortBrand}
           </span>
-          <span
-            className={`hidden sm:inline-block font-mono text-[10px] tracking-[0.18em] uppercase transition-colors ${
-              overHero
-                ? "text-[#EFECE6]/60 group-hover:text-[#EFECE6]"
-                : "text-[#6B6862] dark:text-[#9B968E] group-hover:text-[#7C2D36] dark:group-hover:text-[#C05A66]"
-            }`}
-          >
+          <span className="hidden sm:inline-block font-mono text-[10px] tracking-[0.18em] uppercase text-[#6B6862] dark:text-[#9B968E] group-hover:text-[#7C2D36] dark:group-hover:text-[#C05A66] transition-colors">
             {siteConfig.domain}
           </span>
         </Link>
@@ -97,9 +69,7 @@ export function Navbar() {
                   className={`text-xs tracking-wide transition-colors ${
                     isActive
                       ? "text-[#7C2D36] dark:text-[#C05A66] font-medium"
-                      : overHero
-                        ? "text-[#EFECE6]/85 hover:text-white"
-                        : "text-[#6B6862] dark:text-[#9B968E] hover:text-[#161615] dark:hover:text-[#EFECE6]"
+                      : "text-[#6B6862] dark:text-[#9B968E] hover:text-[#161615] dark:hover:text-[#EFECE6]"
                   }`}
                 >
                   {item.label[lang]}
@@ -120,9 +90,7 @@ export function Navbar() {
                   className={`inline-flex items-center gap-1 py-2 text-xs tracking-wide transition-colors ${
                     isActive
                       ? "text-[#7C2D36] dark:text-[#C05A66] font-medium"
-                      : overHero
-                        ? "text-[#EFECE6]/85 hover:text-white"
-                        : "text-[#6B6862] dark:text-[#9B968E] hover:text-[#161615] dark:hover:text-[#EFECE6]"
+                      : "text-[#6B6862] dark:text-[#9B968E] hover:text-[#161615] dark:hover:text-[#EFECE6]"
                   }`}
                 >
                   <span>{item.label[lang]}</span>
@@ -139,7 +107,7 @@ export function Navbar() {
                       initial={{ opacity: 0, y: 6 }}
                       animate={{ opacity: 1, y: 0 }}
                       exit={{ opacity: 0, y: 4 }}
-                      transition={{ duration: 0.28, ease: EASE }}
+                      transition={{ duration: 0.25, ease: EASE }}
                       className="absolute left-0 top-full pt-2 w-72 z-50"
                     >
                       <div className="border border-[var(--hairline)] bg-[#FAF9F6]/98 dark:bg-[#1A1917]/98 backdrop-blur-md divide-y divide-[var(--hairline)]">
@@ -169,14 +137,10 @@ export function Navbar() {
           })}
         </nav>
 
-        {/* Right Controls: Minimal Language + Theme Toggle Only */}
+        {/* Right Controls: Language + Theme Toggle */}
         <div className="flex items-center gap-2 sm:gap-3">
           <div
-            className={`inline-flex items-center rounded-full border p-0.5 transition-colors ${
-              overHero
-                ? "border-white/20 bg-black/20"
-                : "border-[var(--hairline)] bg-[#ECE8E0]/70 dark:bg-[#1A1917]"
-            }`}
+            className="inline-flex items-center rounded-full border border-[var(--hairline)] bg-[#ECE8E0]/70 dark:bg-[#1A1917] p-0.5"
             role="group"
             aria-label="Language switch"
           >
@@ -185,12 +149,8 @@ export function Navbar() {
               onClick={() => setLang("en")}
               className={`px-2.5 py-0.5 text-[11px] font-mono rounded-full transition-colors cursor-pointer ${
                 lang === "en"
-                  ? overHero
-                    ? "bg-[#EFECE6] text-[#111110] font-medium"
-                    : "bg-[#161615] text-[#F5F3EE] dark:bg-[#EFECE6] dark:text-[#111110] font-medium"
-                  : overHero
-                    ? "text-[#EFECE6]/70 hover:text-white"
-                    : "text-[#6B6862] dark:text-[#9B968E]"
+                  ? "bg-[#161615] text-[#F5F3EE] dark:bg-[#EFECE6] dark:text-[#111110] font-medium"
+                  : "text-[#6B6862] dark:text-[#9B968E]"
               }`}
             >
               EN
@@ -200,12 +160,8 @@ export function Navbar() {
               onClick={() => setLang("zh")}
               className={`px-2.5 py-0.5 text-[11px] rounded-full transition-colors cursor-pointer ${
                 lang === "zh"
-                  ? overHero
-                    ? "bg-[#EFECE6] text-[#111110] font-medium"
-                    : "bg-[#161615] text-[#F5F3EE] dark:bg-[#EFECE6] dark:text-[#111110] font-medium"
-                  : overHero
-                    ? "text-[#EFECE6]/70 hover:text-white"
-                    : "text-[#6B6862] dark:text-[#9B968E]"
+                  ? "bg-[#161615] text-[#F5F3EE] dark:bg-[#EFECE6] dark:text-[#111110] font-medium"
+                  : "text-[#6B6862] dark:text-[#9B968E]"
               }`}
             >
               中文
@@ -218,11 +174,7 @@ export function Navbar() {
             aria-label={
               theme === "dark" ? "Switch to light mode" : "Switch to dark mode"
             }
-            className={`inline-flex h-8 w-8 items-center justify-center rounded-full border transition-colors cursor-pointer ${
-              overHero
-                ? "border-white/20 text-[#EFECE6] hover:bg-white/10"
-                : "border-[var(--hairline)] text-[#161615] dark:text-[#EFECE6] hover:bg-[#ECE8E0] dark:hover:bg-[#1A1917]"
-            }`}
+            className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-[var(--hairline)] text-[#161615] dark:text-[#EFECE6] hover:bg-[#ECE8E0] dark:hover:bg-[#1A1917] transition-colors cursor-pointer"
           >
             {theme === "dark" ? (
               <Sun className="h-3.5 w-3.5" />
@@ -235,11 +187,7 @@ export function Navbar() {
             type="button"
             onClick={() => setMobileOpen((prev) => !prev)}
             aria-label="Toggle navigation menu"
-            className={`inline-flex lg:hidden h-8 w-8 items-center justify-center rounded-full border cursor-pointer ${
-              overHero
-                ? "border-white/25 text-[#EFECE6]"
-                : "border-[var(--hairline)] text-[#161615] dark:text-[#EFECE6]"
-            }`}
+            className="inline-flex lg:hidden h-8 w-8 items-center justify-center rounded-full border border-[var(--hairline)] text-[#161615] dark:text-[#EFECE6] cursor-pointer"
           >
             {mobileOpen ? (
               <X className="h-4 w-4" />

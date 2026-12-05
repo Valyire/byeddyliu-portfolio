@@ -9,7 +9,7 @@
       "en": "I track how budgets, maritime disputes, supply chains, and watershed rules actually work on paper versus on the ground.",
       "zh": "沿着财政数字、海洋争端、纺织外包链与加州水权法规，核对公共政策在纸面上和落地后的真实落差。"
     },
-    "coverImage": "/images/editorial/research-brown-campus.jpg",
+    "coverImage": "/images/editorial/library-hall.jpg",
     "agenda": {
       "eyebrow": { "en": "Research Agenda", "zh": "长期研究议程" },
       "title": {
@@ -70,13 +70,13 @@
       },
       "title": {
         "en": "Costs of War: Bridging Academic Research & Policy Makers",
-        "zh": "战争代价项目：把万亿级军费实证带出象牙塔"
+        "zh": "战争代价项目：万亿级军费实证的政策转化"
       },
       "subtitle": {
         "en": "MPA Policy in Action Capstone (2025) co-authored with Ella Corbett, Sophia Campbell, and Michael Vogel—working alongside Dr. Stephanie Savell, Dr. Heidi Peltier, William D. Hartung, and Dr. David Blanding to adapt >$8T in post-9/11 fiscal findings into an Esri ArcGIS StoryMap, eight policy toolkits, and Capitol Hill outreach.",
-        "zh": "布朗大学 2025 年 MPA 毕业实证项目：我与 Ella Corbett、Sophia Campbell、Michael Vogel 协作，携手项目主任 Dr. Stephanie Savell 及资深学者，把 9/11 以来逾 8 万亿美元战争支出的厚重专著拆解为三部曲 Esri ArcGIS StoryMap、8 份单页政策工具包与国会山研讨方案。"
+        "zh": "布朗大学 2025 年 MPA 毕业实证项目：我与 Ella Corbett、Sophia Campbell、Michael Vogel 协作，携手项目主任 Dr. Stephanie Savell 及资深学者，把 9/11 以来逾 8 万亿美元战争支出的研究专著转化为三部曲 Esri ArcGIS StoryMap、8 份单页政策工具包与国会山研讨方案。"
       },
-      "coverImage": "/images/editorial/research-brown-campus.jpg",
+      "coverImage": "",
       "period": "Jan – May 2025",
       "location": { "en": "Providence, RI · Washington, D.C.", "zh": "美国罗德岛州普罗维登斯 · 华盛顿特区" },
       "methods": {
@@ -242,6 +242,11 @@
           "src": "/images/research/cow-toolkit-aumf.png",
           "caption_en": "Policy Toolkit One-Pager: The 2001 AUMF Global Footprint (synthesizing Dr. Stephanie Savell's data across 22+ countries and oversight gaps).",
           "caption_zh": "专题政策工具包单页简报：整合 Dr. Stephanie Savell 实证呈现 2001 年军事授权法案在 22+ 国家的行动覆盖与国会监督盲区。"
+        },
+        {
+          "src": "/images/editorial/brown-podium.jpg",
+          "caption_en": "Watson Institute, Brown University — Capitol Hill and scholar seminar presentation podium (Providence, RI).",
+          "caption_zh": "布朗大学沃森研究所现场讲台，项目成果在此面向学者与华盛顿政策团队作研讨汇报（罗德岛普罗维登斯）。"
         }
       ],
       "policyBrief": {
@@ -305,7 +310,7 @@
         "en": "A structured policy memo drafted for the UN Under-Secretary-General for Political and Peacebuilding Affairs, evaluating neutral multilateral mediation alongside ASEAN and functional maritime confidence-building measures across a $3.4T/year sea lane.",
         "zh": "模拟提交予联合国政治与建设和平事务部（UNDPPA）副秘书长的 48 小时限时政策备忘录，围绕年过境贸易额 3.4 万亿美元海域评估传统双边外交、联合国—东盟中立斡旋与非军事信任建立措施的平衡路径。"
       },
-      "coverImage": "/images/editorial/research-maritime-dusk.jpg",
+      "coverImage": "",
       "period": "Nov 6, 2024",
       "location": { "en": "Providence, RI · Maritime Southeast Asia", "zh": "普罗维登斯 · 南海与东南亚海域" },
       "methods": {
@@ -520,7 +525,7 @@
         "en": "Qualitative content study co-authored with Brianna Rubalcava and Molly McDaniel (advised by Prof. Alana Stein) coding 18 World News Database articles across four sociological frames and 20 operational indicators.",
         "zh": "与 Brianna Rubalcava、Molly McDaniel 合作完成（指导教授 Alana Stein），在 World News Database 抽取疫情前后各 9 篇权威英文报道，通过四大理论框架与 20 项操作编码统计快时尚舆论转向。"
       },
-      "coverImage": "/images/editorial/research-textile-archive.jpg",
+      "coverImage": "",
       "period": "2023 (Data 2017–2023)",
       "location": { "en": "Davis, CA · CSA Annual Conference", "zh": "加州戴维斯 · 加州社会学学会年会" },
       "methods": {
@@ -721,7 +726,7 @@
         "en": "Testing Seymour Martin Lipset's modernization thesis against empirical surveys—why a first-generation middle class growing from ~3% in 2000 to ~50.8% (700M+) by 2018 buys global consumer brands while keeping Confucian family ethics and state-oriented legitimacy.",
         "zh": "以多组实证调查数据检验李普塞特（Lipset）现代化假说：中国第一代中产人口（2000 年约 3% 升至 2018 年约 50.8%、逾 7 亿人）为什么在日常消费大量接轨全球商品的同时，依然保持高储蓄谨慎、儒家家庭教育伦理与本土制度认同。"
       },
-      "coverImage": "/images/editorial/research-shanghai-courtyard.jpg",
+      "coverImage": "",
       "period": "June 9, 2023",
       "location": { "en": "Davis, CA · Quantitative Survey Synthesis", "zh": "加州戴维斯 · 社会分层定量研究" },
       "methods": {

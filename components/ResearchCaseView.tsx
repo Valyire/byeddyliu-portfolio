@@ -290,9 +290,11 @@ export function ResearchCaseView({ item }: { item: ResearchCaseItem }) {
         </section>
       )}
 
-      {/* Wide Cover Visual or Interactive StoryMap Architecture */}
+      {/* Wide Cover Visual (only if dedicated image exists) or Interactive StoryMap Architecture */}
       {chapters.length === 0 ? (
-        <ParallaxPhotoBand src={item.coverImage} alt={item.title[lang]} />
+        item.coverImage?.trim() ? (
+          <ParallaxPhotoBand src={item.coverImage} alt={item.title[lang]} />
+        ) : null
       ) : (
         activeChapter && (
           <section className="mb-14">

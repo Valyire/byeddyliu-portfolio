@@ -12,18 +12,18 @@ export function UcircleSystemDiagram() {
       title:
         lang === "en"
           ? "Zero-CAC Acquisition Engine"
-          : "零投放自然获客引擎（Zero-CAC Engine）",
+          : "零投放自然获客结构（Zero-CAC Engine）",
       flow:
         lang === "en"
-          ? "In-house Swiss/Bauhaus modular posters (1-min localization, $0 agency spend) → Three annual enrollment peaks (Nov/Dec Pass Time · Mar/Apr · Mid-Jul housing)"
-          : "自研瑞士/包豪斯模块化海报（零外包成本，1 分钟跨校本地化复用）→ 精准卡位三大年度波峰（11–12 月选课 Pass Time、3–4 月春季招新、7 月中旬新生租房）",
+          ? "In-house modular Swiss/Bauhaus campus posters (1-min localization, $0 agency spend) → Three annual enrollment peaks (Nov/Dec Pass Time · Mar/Apr · Mid-Jul housing)"
+          : "内部自制模块化校园海报（1 分钟跨校复用，零外包费用）→ 对应三大年度入学高峰（11–12 月选课 Pass Time、3–4 月春季招新、7 月中旬租房周期）",
       metricLabel:
         lang === "en"
           ? "97.41% Organic WeChat Traffic Mix (0% Paid Ads)"
           : "97.41% 微信自然流量构成（0% 付费广告投放）",
       breakdown: [
         {
-          label: lang === "en" ? "Official Account" : "公众号沉淀",
+          label: lang === "en" ? "Official Account" : "公众号内容",
           pct: "73.58%",
           width: "73.58%",
           tone: "bg-[#7C2D36] dark:bg-[#C05A66]",
@@ -50,27 +50,27 @@ export function UcircleSystemDiagram() {
           : '学术邮箱准入闸口与“4+2”社群矩阵',
       flow:
         lang === "en"
-          ? "Mandatory .edu / .ac.uk email verification (@ucl.ac.uk) → 8+ mutual-aid groups per campus (1,000–1,500+ verified students/campus) operated under a standardized '4+2' SOP (4 Core Ops Leads + 2 Bot Accounts) + A–Z Faculty & 100+ Course-Code Groups (AMER0010–0039)."
-          : "强制 .edu / .ac.uk 学术邮箱认证（@ucl.ac.uk 等）拦截灰产号 → 单校运营 8+ 个互助群（单校覆盖 1,000–1,500+ 实名学生），依托“4+2”SOP（4 名核心运营 + 2 个自动化 Bot 账号）维护，外加 A–Z 院系与 100+ 课友群（如 AMER0010–0039）。",
+          ? "Mandatory .edu / .ac.uk email verification (@ucl.ac.uk) → 8+ mutual-aid groups per campus (1,000–1,500+ verified students/campus) staffed under the '4+2' SOP (4 Core Ops Leads + 2 Bot Accounts) + A–Z Faculty & 100+ Course-Code Groups (AMER0010–0039)."
+          : "强制 .edu / .ac.uk 学术邮箱认证（@ucl.ac.uk 等）过滤非校内账号 → 单校运维 8+ 个互助群（每校覆盖 1,000–1,500+ 实名学生），依托“4+2”标准流程（4 名核心运营 + 2 个自动化账号）管理，并配设 A–Z 院系与 100+ 课程代码群（AMER0010–0039）。",
       stats:
         lang === "en"
           ? "15,000+ verified students total · Single second-hand listing reached 517 organic views in 5 days"
-          : "全平台累计 15,000+ 实名认证学生 · 单条二手闲置帖在 5 天内达成 517 次纯自然浏览",
+          : "累计 15,000+ 实名认证学生 · 单条二手闲置帖在 5 天内达成 517 次自然浏览",
     },
     {
       tag: lang === "en" ? "Layer 03" : "第三层",
       title:
         lang === "en"
-          ? "B2B2C Commercialization Loop"
-          : "学联赋能与本地商业体闭环（B2B2C）",
+          ? "B2B2C Commercialization Workflow"
+          : "学联协作与本地商户转化流程（B2B2C）",
       flow:
         lang === "en"
           ? "Student union digitization (flagship: UCL CSSA) → 100+ local merchants across London & Boston sorted by LBS walking distance (<300m–561m) → In-app £3/yr digital CSSA card checkout & code redemption (Discover → Activate)."
-          : "赋能海外中国学联数字化管理（旗舰合作：UCL CSSA）→ 对接伦敦与波士顿 100+ 本地商户并按 LBS 步行距离排序（<300m–561m）→ 小程序端内 £3/年数字学联卡直购与扫码核销（发现 → 开通）。",
+          : "支持海外学生会数字化管理（旗舰合作：UCL CSSA）→ 对接伦敦与波士顿 100+ 本地商户并按 LBS 步行距离排序（<300m–561m）→ 小程序端内完成 £3/年数字会员卡下单与券码核销（浏览 → 开通）。",
       stats:
         lang === "en"
-          ? "100+ London & Boston merchants · Discover → Activate membership loop"
-          : "伦敦及波士顿 100+ 本地商业体入驻 · 小程序端内完成“浏览商家 → 开通数字会员卡”闭环",
+          ? "100+ London & Boston merchants · Discover → Activate membership workflow"
+          : "伦敦及波士顿 100+ 本地商户入驻 · 小程序端内完成会员卡开通与核销",
     },
   ];
 
@@ -80,7 +80,7 @@ export function UcircleSystemDiagram() {
         <figcaption className="font-editorial text-xl sm:text-2xl text-[#161615] dark:text-[#EFECE6]">
           {lang === "en"
             ? "Three-Layer Architecture & Monetization Flow"
-            : "Ucircle 三层产品架构与商业闭环拆解"}
+            : "Ucircle 三层产品架构与商业流程"}
         </figcaption>
         <span className="font-mono text-[11px] text-[#6B6862] dark:text-[#9B968E]">
           2023 – Aug 2025

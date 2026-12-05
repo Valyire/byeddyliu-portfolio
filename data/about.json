@@ -8,15 +8,15 @@
     "en": "Policy researcher, software builder, and cross-border strategist splitting time across APAC and North America.",
     "zh": "往返于亚太与北美之间的政策研究者、软件工具开发者与跨境策略实践者。"
   },
-  "portraitImage": "/images/editorial/about-editorial-portrait.jpg",
+  "portraitImage": "/images/editorial/providence-dusk.jpg",
   "narrative": {
     "en": [
-      "I grew up in Hangzhou and studied in California and New England. Most of my work asks a straightforward question: why do well-written policies or product plans behave differently once they hit customs forms, grocery distributors, or state agency desks? At Brown University's Watson Institute, I cleaned multi-decade war-spending spreadsheets alongside scholars so legislative staffers could read them in one sitting; in California, I worked on Bay-Delta endangered habitat mandates; and during undergrad, I co-founded a verified student community that grew across Boston and London.",
-      "Across APAC and North America—moving between Hangzhou, Hong Kong, Providence, the San Francisco Bay Area, and a brief supply-chain assignment in Brazzaville—I spend my time alternating between empirical policy research, primary founder and retail fieldwork, and building small source-grounded software tools like Diplosync and OSINT Nexus."
+      "Born in Hangzhou and educated in California and New England, I work on policy analysis, cross-border commercial fieldwork, and empirical research software. Across graduate work at Brown University's Watson Institute, watershed regulatory research in California, and field interviews across the San Francisco Bay Area, my focus has been how formal policy and business models perform under operational constraints.",
+      "Operating between Hangzhou, Hong Kong, Providence, and the Bay Area (alongside a clinical supply-chain assignment in Brazzaville), I maintain independent field studies while developing search-grounded research tools including Diplosync and OSINT Nexus."
     ],
     "zh": [
-      "我在杭州长大，后来分别在加州戴维斯与新英格兰求学。过去几年里，我关心的大多是一个很朴素的问题：为什么纸面上严丝合缝的政策条文或商业计划，一旦遇到海关清关表、冷链分销商或州政府环保听证会，往往走样变形？在布朗大学沃森研究所，我和同学一起核验跨年代防务财政表格并做成国会山单页简报；在加州追踪海湾三角洲濒危鱼类保护法规；本科期间也和伙伴搭建了一套覆盖美英八所高校的实名学生社区。",
-      "如今我的日常在杭州、香港、普罗维登斯与旧金山湾区之间切换（也曾因医疗物资项目短期到访刚果布拉柴维尔）。一边继续做政策实证与一线田野访谈，一边自己动手写 Diplosync 和 OSINT Nexus 这类减少文献幻觉的研究小工具。"
+      "出生于杭州，先后求学于加州大学戴维斯分校与布朗大学，主要从事公共政策分析、跨境商业田野调研与实证研究工具开发。从布朗大学沃森研究所的防务财政核验、加州海湾三角洲环境监管追踪，到旧金山湾区产业访谈，关注重点集中在制度条文与商业模型在实际运行中的具体约束。",
+      "日常往返于杭州、香港、普罗维登斯与旧金山湾区之间（曾赴刚果布拉柴维尔执行医疗物资一线勘察），在持续开展田野调查的同时，开发维护 Diplosync 与 OSINT Nexus 等研究辅助工具。"
     ]
   },
   "timeline": {
@@ -116,12 +116,12 @@
       },
       "entries": [
         {
-          "org": { "en": "Hangzhou Quan'an Technology Ltd. (Ucircle)", "zh": "杭州全岸科技（Ucircle 跨境平台）" },
-          "role": { "en": "Co-Founder, Equity Partner & Strategic Growth Lead", "zh": "联合创始人、权益合伙人兼增长负责人" },
-          "period": "Jan 2023 – Present",
+          "org": { "en": "Hangzhou Quan'an Technology Ltd.", "zh": "杭州全岸科技有限公司" },
+          "role": { "en": "Co-Founder & Equity Partner", "zh": "联合创始人、持股合伙人" },
+          "period": "Jan 2023 – Present (Active Ops 2023–2025)",
           "detail": {
-            "en": "Co-founded a verified overseas student community behind mandatory .edu / .ac.uk email verification across 7 US campuses and UCL—reaching 15,000+ verified users, 97.41% organic acquisition, +31% multi-channel engagement lift, and 100+ commercial merchants across Boston and London.",
-            "zh": "参与联合创立海外实名留学生社群平台，坚持通过 .edu / .ac.uk 学术邮箱认证筛选成员，覆盖美英 8 所高校与 15,000+ 认证用户，实现 97.41% 自然搜索占比、跨渠道互动 +31% 及波士顿与伦敦 100+ 本地商业合作。"
+            "en": "Co-founded and built a cross-border student services platform operating across the US and the UK; full architectural and operational retrospective archived under Ventures.",
+            "zh": "联合创立面向美英高校的跨境学生服务平台并负责战略与合作推进；完整产品架构与复盘归档于商业实践板块。"
           }
         },
         {

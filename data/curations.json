@@ -77,14 +77,14 @@
         },
         {
           "title": {
-            "en": "Intentional Friction as Signal Filter",
-            "zh": "用适度准入摩擦保护社群信噪比"
+            "en": "Verification Friction as Quality Filter",
+            "zh": "适度准入验证对讨论质量的作用"
           },
           "note": {
-            "en": "Zero-friction platforms fill up with arbitrage bots and noise. Requiring .edu / .ac.uk email checks at Ucircle slowed early signups slightly and saved the community long term.",
-            "zh": "毫无门槛的广场很快会被灰产和广告灌满。做 Ucircle 时强制要求校园邮箱验证，前期掉了一点注册速度，却保住了后续三年的讨论质量。"
+            "en": "Zero-friction open forums rapidly accumulate automated solicitations and arbitrage noise. Requiring verifiable institutional credentials at entry slows initial signup velocity slightly while preserving signal density over time.",
+            "zh": "无门槛的开放论坛往往很快充斥商业推广与噪声。在入口处设置可核验的身份限制虽会放缓早期增长，但有助于长期维持讨论区的信息密度。"
           },
-          "tag": { "en": "Community Design", "zh": "系统设计" }
+          "tag": { "en": "Network Design", "zh": "机制设计" }
         },
         {
           "title": {

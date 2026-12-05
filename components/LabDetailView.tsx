@@ -5,7 +5,7 @@ import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import labData from "@/data/lab.json";
 import { useLanguage } from "./LanguageProvider";
-import { PageFade, ParallaxPhotoBand } from "./EditorialMotion";
+import { PageFade } from "./EditorialMotion";
 import { CaseLongFormBody, CaseMetadataBar } from "./EditorialCasePrimitives";
 
 type LabArtifact = (typeof labData.artifacts)[number];
@@ -45,8 +45,6 @@ export function LabDetailView({ artifact }: { artifact: LabArtifact }) {
         externalLinks={artifact.externalLinks}
         pdfUrl={artifact.pdfUrl}
       />
-
-      <ParallaxPhotoBand src={artifact.coverImage} alt={artifact.title[lang]} />
 
       <CaseLongFormBody
         narrative={artifact.narrative}

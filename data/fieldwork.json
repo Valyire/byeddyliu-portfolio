@@ -19,7 +19,7 @@
     "en": ["41 Startup Interviews", "UC Berkeley & Stanford Discussions", "VC Landscape Notes", "4 Meal-Prep Brand Tests"],
     "zh": ["41 家创业公司访谈", "Berkeley / Stanford 学术讨论", "VC 资本循环拆解", "4 大预制餐品牌实测"]
   },
-  "coverImage": "/images/editorial/ventures-sf-bay.jpg",
+  "coverImage": "/images/editorial/pacific-coast.jpg",
   "studyA": {
     "label": { "en": "Field Study A", "zh": "田野专题 A" },
     "title": {
@@ -31,8 +31,8 @@
       "zh": "8 个月 · 41 家初创 · 9 个行业"
     },
     "context": {
-      "en": "Over eight months in the San Francisco Bay Area, I conducted primary interviews across 41 AI startups spanning 9 industries—consumer applications, AI marketing, industrial management, vertical workflow SaaS, and adjacent tooling—supplemented by working discussions with researchers at UC Berkeley and Stanford as well as prominent venture teams backing the wave. Rather than asking what frontier models might do in theory, every conversation started from unit receipts: who is paying out of pocket today, what breaks if OpenAI or Anthropic reprices inference, and what would stay standing if external funding paused for twelve months.",
-      "zh": "在旧金山湾区的八个月里，我陆续访谈了横跨九个行业的 41 家 AI 初创公司——从消费级应用、AI 营销到工业 AI 管理与垂类软件——并结合加州大学伯克利分校（UC Berkeley）、斯坦福大学研究者以及多家一线 VC 团队的交流比对判断。访谈几乎不谈模型未来几代会多聪明，而是直接翻账本和买单逻辑：今天到底谁在真金白银续费？如果外部融资暂停十二个月，账上还能撑住吗？"
+      "en": "Over eight months in the San Francisco Bay Area, I conducted primary interviews across 41 AI startups spanning nine industries—consumer applications, AI marketing, industrial management, and vertical workflow software—supplemented by discussions with researchers at UC Berkeley and Stanford as well as institutional venture teams. Rather than examining model capabilities in the abstract, interviews focused on unit economics: active paid retention, margin exposure under inference repricing, and twelve-month runway without external financing.",
+      "zh": "在旧金山湾区的八个月里，我陆续访谈了横跨九个行业的 41 家 AI 初创公司——涵盖消费应用、AI 营销、工业管理及垂类软件——并结合加州大学伯克利分校（UC Berkeley）、斯坦福大学研究者以及多家一线 VC 团队的视角展开交叉比对。访谈重点不在于模型参数演进，而集中于单客财务结构：真实付费留存、算力调价下的毛利空间，以及失去外部融资十二个月后的现金流存续能力。"
     },
     "matrix": {
       "title": {
@@ -120,8 +120,8 @@
       "zh": "4 家头部品牌实测（含 CookUnity、HelloFresh 等）"
     },
     "context": {
-      "en": "When cross-border Asian packaged-food companies ask how to break into North American households, market-size decks rarely look at what happens inside a buyer's microwave. Alongside supply-chain research for prospective entrants, I ordered, stored, reheated, and benchmarked four leading North American prepared-meal services—including CookUnity and HelloFresh—looking strictly at three things: cold-chain food physics, culinary lag relative to Asian supermarket standards, and why legacy subscription models repel casual buyers.",
-      "zh": "每当国内预包装食品品牌准备出海北美时，常见调研大多只统计市场规模，很少真正拆开一只塑料餐盒放进微波炉里测物性。在替出海消费品牌做北美人货架对标时，我自费订购并连续实测了包含 CookUnity、HelloFresh 在内的四家北美头部预制餐品牌，只盯住三个实际制约：冷链加热后的食物物理塌缩、风味研发代差以及订阅制购物的心理阻力。"
+      "en": "When Asian packaged-food operators evaluate North American market entry, desk reports typically focus on aggregate addressable demand rather than cold-chain physics inside retail distribution. Alongside supply-chain research for prospective entrants, I ordered, stored, and tested four leading North American prepared-meal services—including CookUnity and HelloFresh—across three operational criteria: reheated moisture retention, culinary development relative to East Asian retail standards, and friction built into weekly subscription billing.",
+      "zh": "国内预包装食品品牌评估北美市场时，常见方案通常只测算宏观体量，较少在终端零售温区与家用复热条件下测试物性表现。在协助出海品牌做北美货架对标期间，我独立采购并连续实测了包含 CookUnity、HelloFresh 在内的四家北美头部预制餐品牌，重点记录三项实际制约：冷链加热后的水分塌缩、风味研发代差以及周度自动订阅造成的购买阻力。"
     },
     "frictions": [
       {
@@ -130,8 +130,8 @@
           "zh": "01 · 包装形态与冷链物理"
         },
         "reality": {
-          "en": "Frozen-dominant trays keep freight economical across huge North American distances, but cause severe moisture loss on reheating (frozen-to-microwave rice dehydration). Chilled fresh meals preserve bite yet fail retail and trunk-haul shelf-life windows.",
-          "zh": "主推全冷冻餐盒虽然摊低了北美超长干线运费，却带来严重的复热水分流失——例如冷冻米饭经微波加热后极易干硬夹生；而冷藏鲜食虽口感尚可，却卡在跨州冷链保质期极短的死结上。"
+          "en": "Frozen-dominant trays keep freight economical across huge North American distances, but cause severe moisture loss on reheating (frozen-to-microwave rice dehydration). Chilled fresh meals preserve bite yet face narrow shelf-life windows along interstate trunk lines.",
+          "zh": "主推全冷冻餐盒虽能摊低北美跨州干线运费，却带来严重的复热水分流失——冷冻米饭经微波加热后极易干硬；而冷藏鲜食虽保留一定口感，却受限于跨州冷链极短的保质周期。"
         },
         "opportunity": {
           "en": "Partitioned steam-valve sealing, par-cooked starch hydration curves, and ambient/high-barrier retort innovation honed in East Asia can beat legacy frozen texture without blowing up freight.",
@@ -158,19 +158,19 @@
           "zh": "03 · 商业模式与锁死摩擦"
         },
         "reality": {
-          "en": "Rigid weekly auto-renewing subscription boxes punish irregular schedules—forcing consumers to remember skip deadlines or absorb unwanted boxes before getting a fair first taste.",
-          "zh": "死板的周度自动扣款订阅框（Subscription Lock-in）严重限制了消费者按需购买的自由度，许多人因为担心忘记取消跳过配送而干脆放弃首次下单。"
+          "en": "Rigid weekly auto-renewing subscription boxes penalize irregular household schedules—requiring buyers to track skip deadlines or absorb unwanted deliveries before a fair trial.",
+          "zh": "刚性的周度自动续费订阅制（Subscription Lock-in）与非规律饮食习惯相冲突，消费者因担心遗漏取消节点而不愿尝试首单。"
         },
         "opportunity": {
-          "en": "Unbundled a-la-carte pantry packs, regional grocery endcaps, and single-order trial bundles remove recurring-billing distrust.",
-          "zh": "拆掉强捆绑周订门槛，转向零售货架单件即买、混合试用装与非订阅灵活补货，能直接消解用户对自动续费的反感。"
+          "en": "Unbundled a-la-carte pantry packs, regional grocery endcaps, and single-order trial bundles remove recurring-billing resistance.",
+          "zh": "取消强制周订门槛，转向零售货架单件购买、混合试用装与按需补货模式，可直接降低首次转化阻力。"
         }
       }
     ],
     "pullQuote": {
       "text": {
-        "en": "North American meal-prep doesn't struggle because people cook too much—it struggles because nobody solved reheated rice physics, flavor depth, or why customers hate weekly auto-billing.",
-        "zh": "北美便捷正餐市场并不是没有需求，而是现有头部还在用二十年前的冷冻思维做米饭、用高甜咸酱料敷衍口味，再用强订阅制逼消费者按周交钱。"
+        "en": "North American meal-prep is constrained less by household demand than by stalled product engineering: dehydrated frozen starch, dated sauce profiles, and mandatory weekly subscriptions.",
+        "zh": "北美便捷正餐市场的制约并不在于消费需求不足，而在于既有产品仍沿用老化工艺：冷冻复热导致米饭脱水、酱料风味陈旧，并叠加刚性的周度订阅锁死条款。"
       }
     },
     "essayHref": "/notes/essays/the-frozen-rice-problem",

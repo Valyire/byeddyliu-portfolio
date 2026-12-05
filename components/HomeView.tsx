@@ -10,100 +10,108 @@ import { EDITORIAL_EASE } from "./EditorialMotion";
 export function HomeView() {
   const { lang } = useLanguage();
   const [hoveredWork, setHoveredWork] = useState<FeaturedWorkItem | null>(null);
-  const previewWork = hoveredWork ?? siteConfig.featuredWorks[0];
+  const activePreview =
+    hoveredWork && hoveredWork.imageUrl ? hoveredWork : null;
 
   return (
     <div>
-      {/* 1. Full-Viewport (100vh) Atmospheric Hero — Quiet Bottom-Left Anchor */}
-      <section className="relative flex min-h-screen w-full flex-col justify-end overflow-hidden bg-[#111110] text-[#EFECE6]">
-        {/* Restrained entrance + slow film drift */}
-        <motion.div
-          initial={{ opacity: 0.88, scale: 1.03 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.9, ease: EDITORIAL_EASE }}
-          className="pointer-events-none absolute inset-0"
-        >
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={siteConfig.heroImageUrl}
-            alt="Victoria Harbour in morning mist"
-            className="h-full w-full object-cover animate-ken-burns opacity-80"
-          />
-        </motion.div>
+      {/* 1. Asymmetric Gallery Hero on Fine-Paper Alabaster Canvas */}
+      <section className="mx-auto max-w-7xl px-6 sm:px-10 py-14 sm:py-20 min-h-[88vh] flex items-center border-b border-[var(--hairline)]">
+        <div className="w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+          {/* Left Column: Generous Whitespace, Quiet Serif Heading & Locked Bio */}
+          <motion.div
+            initial={{ opacity: 0, y: 8 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.65, ease: EDITORIAL_EASE }}
+            className="lg:col-span-5 space-y-6"
+          >
+            <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#6B6862] dark:text-[#9B968E]">
+              {siteConfig.person.baseLocation[lang]}
+            </p>
 
-        {/* Bottom-weighted gradient scrim for effortless contrast */}
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#111110]/30 via-[#111110]/35 to-[#111110]/90"
-        />
+            <h1 className="font-editorial text-4xl sm:text-5xl leading-[1.08] tracking-[-0.015em] text-[#161615] dark:text-[#EFECE6]">
+              Eddy Liu · 刘浩一
+            </h1>
 
-        {/* Delicate static film-grain texture */}
-        <svg
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 h-full w-full opacity-[0.045] mix-blend-overlay"
-        >
-          <filter id="hero-grain">
-            <feTurbulence
-              type="fractalNoise"
-              baseFrequency="0.8"
-              numOctaves="3"
-              stitchTiles="stitch"
-            />
-          </filter>
-          <rect width="100%" height="100%" filter="url(#hero-grain)" />
-        </svg>
+            <p className="max-w-md text-[15.5px] leading-[1.75] text-[#6B6862] dark:text-[#9B968E]">
+              {siteConfig.person.heroIntro[lang]}
+            </p>
 
-        <motion.div
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.15, ease: EDITORIAL_EASE }}
-          className="relative z-10 mx-auto w-full max-w-7xl px-6 sm:px-10 pb-14 sm:pb-20 pt-32"
-        >
-          <p className="text-xs text-[#EFECE6]/65 tracking-wide mb-3">
-            {siteConfig.domain} — {siteConfig.person.baseLocation[lang]}
-          </p>
+            <div className="pt-2 flex flex-wrap items-center gap-6 text-xs">
+              <a
+                href="#index"
+                className="text-[#161615] dark:text-[#EFECE6] border-b border-[var(--hairline)] pb-0.5 hover:border-[#7C2D36] dark:hover:border-[#C05A66] transition-colors"
+              >
+                {lang === "en" ? "Selected works ↓" : "工作与研究索引 ↓"}
+              </a>
+              <Link
+                href="/about"
+                className="text-[#6B6862] dark:text-[#9B968E] hover:text-[#161615] dark:hover:text-[#EFECE6] transition-colors"
+              >
+                {lang === "en" ? "About & CV" : "关于与履历"}
+              </Link>
+            </div>
+          </motion.div>
 
-          <h1 className="font-editorial text-4xl sm:text-5xl leading-[1.08] tracking-[-0.015em] text-[#EFECE6]">
-            <span className="italic">Eddy</span> Liu · 刘浩一
-          </h1>
-
-          <p className="mt-4 max-w-xl text-[15.5px] leading-[1.75] text-[#EFECE6]/85">
-            {siteConfig.person.heroIntro[lang]}
-          </p>
-
-          <div className="mt-7 flex flex-wrap items-center gap-6 text-xs text-[#EFECE6]/75">
-            <a
-              href="#index"
-              className="border-b border-[#EFECE6]/40 pb-0.5 hover:text-white hover:border-white transition-colors"
+          {/* Right Column: Dual-Region Portrait Diptych */}
+          <div className="lg:col-span-7 grid grid-cols-2 gap-4 sm:gap-7 items-start">
+            <motion.figure
+              initial={{ opacity: 0, scale: 0.985 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.75, ease: EDITORIAL_EASE }}
+              className="space-y-2"
             >
-              {lang === "en" ? "Selected works ↓" : "近期工作索引 ↓"}
-            </a>
-            <Link
-              href="/about"
-              className="border-b border-transparent pb-0.5 hover:border-[#EFECE6]/50 hover:text-white transition-colors"
+              <div className="aspect-[3/4] w-full overflow-hidden bg-[#ECE8E0] dark:bg-[#1A1917]">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={siteConfig.heroDiptych.primary}
+                  alt={siteConfig.heroDiptych.primaryAlt[lang]}
+                  className="h-full w-full object-cover saturate-[0.94] contrast-[0.98]"
+                />
+              </div>
+              <figcaption className="text-[11px] text-[#6B6862] dark:text-[#9B968E]">
+                {lang === "en" ? "Hong Kong" : "香港"}
+              </figcaption>
+            </motion.figure>
+
+            <motion.figure
+              initial={{ opacity: 0, scale: 0.985 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.75, delay: 0.1, ease: EDITORIAL_EASE }}
+              className="mt-10 sm:mt-16 space-y-2"
             >
-              {lang === "en" ? "About & CV" : "关于与履历"}
-            </Link>
+              <div className="aspect-[3/4] w-full overflow-hidden bg-[#ECE8E0] dark:bg-[#1A1917]">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={siteConfig.heroDiptych.secondary}
+                  alt={siteConfig.heroDiptych.secondaryAlt[lang]}
+                  className="h-full w-full object-cover saturate-[0.94] contrast-[0.98]"
+                />
+              </div>
+              <figcaption className="text-[11px] text-[#6B6862] dark:text-[#9B968E]">
+                {lang === "en" ? "Providence, RI" : "普罗维登斯"}
+              </figcaption>
+            </motion.figure>
           </div>
-        </motion.div>
+        </div>
       </section>
 
-      {/* 2. Asymmetric Two-Column Swiss Editorial Index */}
+      {/* 2. Asymmetric Two-Column Editorial Index */}
       <section
         id="index"
         className="mx-auto max-w-7xl px-6 sm:px-10 py-20 sm:py-28"
       >
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
-          {/* Left Sticky Rail (~30%): Intro + Currently/Now + Hover Preview */}
+          {/* Left Sticky Rail (~30%): Intro + Currently + Conditional Image Preview */}
           <aside className="lg:col-span-4 lg:sticky lg:top-24 space-y-8">
             <div className="space-y-3">
               <h2 className="font-editorial text-2xl text-[#161615] dark:text-[#EFECE6]">
-                {lang === "en" ? "Fieldwork, Policy & Tools" : "研究、田野与工具"}
+                {lang === "en" ? "Overview" : "研究与实践概览"}
               </h2>
               <p className="text-[14.5px] leading-[1.75] text-[#6B6862] dark:text-[#9B968E]">
                 {lang === "en"
-                  ? "Most pages here document actual work rather than tidy summaries—from auditing war-spending tables at Brown to walking grocery aisles in California."
-                  : "这里记录的大多是具体做过的事：从布朗大学的战争财政表格核对，到加州商超货架旁的一手笔记。"}
+                  ? "Primary documentation across public policy analysis, Bay Area and North American commercial fieldwork, and research software prototypes."
+                  : "整理过往公共政策实证项目、旧金山湾区与北美市场田野记录以及个人研究工具原型。"}
               </p>
               <div className="flex items-center gap-5 pt-1 text-xs">
                 <Link
@@ -116,7 +124,7 @@ export function HomeView() {
                   href="/notes"
                   className="text-[#161615] dark:text-[#EFECE6] underline decoration-[var(--hairline)] underline-offset-4 hover:decoration-[#7C2D36] dark:hover:decoration-[#C05A66]"
                 >
-                  {lang === "en" ? "Essays & Curations" : "随笔与书架"}
+                  {lang === "en" ? "Notes & Essays" : "随笔与阅读"}
                 </Link>
               </div>
             </div>
@@ -144,33 +152,48 @@ export function HomeView() {
               </dl>
             </div>
 
-            {/* Desktop Interactive Hover-Preview Thumbnail */}
-            {previewWork && (
-              <div className="hidden lg:block border-t border-[var(--hairline)] pt-6">
-                <AnimatePresence mode="wait">
+            {/* Desktop Conditional Hover Preview: strictly shows hovered entry's OWN photo, zero cross-project fallback */}
+            <div className="hidden lg:block border-t border-[var(--hairline)] pt-6 min-h-[160px]">
+              <AnimatePresence mode="wait">
+                {activePreview ? (
                   <motion.div
-                    key={previewWork.slug}
+                    key={activePreview.slug}
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
                     exit={{ opacity: 0 }}
-                    transition={{ duration: 0.35, ease: EDITORIAL_EASE }}
+                    transition={{ duration: 0.3, ease: EDITORIAL_EASE }}
                     className="space-y-2.5"
                   >
-                    <div className="aspect-[4/3] w-full overflow-hidden border border-[var(--hairline)] bg-[#ECE8E0] dark:bg-[#1A1917]">
+                    <div className="aspect-[4/3] w-full overflow-hidden bg-[#ECE8E0] dark:bg-[#1A1917]">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
-                        src={previewWork.imageUrl}
-                        alt={previewWork.title[lang]}
-                        className="h-full w-full object-cover"
+                        src={activePreview.imageUrl}
+                        alt={activePreview.title[lang]}
+                        className="h-full w-full object-cover saturate-[0.9] contrast-[0.98]"
                       />
                     </div>
                     <p className="text-xs leading-relaxed text-[#6B6862] dark:text-[#9B968E]">
-                      {previewWork.caption[lang]}
+                      {activePreview.caption[lang]}
                     </p>
                   </motion.div>
-                </AnimatePresence>
-              </div>
-            )}
+                ) : (
+                  <motion.div
+                    key={hoveredWork ? hoveredWork.slug : "empty"}
+                    initial={{ opacity: 0 }}
+                    animate={{ opacity: 1 }}
+                    exit={{ opacity: 0 }}
+                    transition={{ duration: 0.25, ease: EDITORIAL_EASE }}
+                    className="text-xs leading-relaxed text-[#6B6862] dark:text-[#9B968E]"
+                  >
+                    {hoveredWork
+                      ? hoveredWork.caption[lang]
+                      : lang === "en"
+                        ? "Select any row on the right to read the full study or field dossier."
+                        : "点击右侧任一条目查看完整实证记录与田野笔记。"}
+                  </motion.div>
+                )}
+              </AnimatePresence>
+            </div>
           </aside>
 
           {/* Right Curated Index (~70%): Hairline-Divided Rows */}
@@ -192,6 +215,7 @@ export function HomeView() {
                   href={work.href}
                   onMouseEnter={() => setHoveredWork(work)}
                   onFocus={() => setHoveredWork(work)}
+                  onMouseLeave={() => setHoveredWork(null)}
                   className="group block py-6 sm:py-7 transition-colors hover:bg-[#ECE8E0]/35 dark:hover:bg-[#1A1917]/40 px-2 -mx-2"
                 >
                   <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 sm:gap-6">
@@ -209,7 +233,7 @@ export function HomeView() {
               ))}
             </div>
 
-            {/* Quiet Archive Navigation */}
+            {/* Archive Navigation */}
             <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-[#6B6862] dark:text-[#9B968E]">
               <span>
                 {lang === "en" ? "Full archives:" : "完整分类索引："}
@@ -230,7 +254,7 @@ export function HomeView() {
                 href="/lab"
                 className="text-[#161615] dark:text-[#EFECE6] underline decoration-[var(--hairline)] underline-offset-4 hover:decoration-[#7C2D36] dark:hover:decoration-[#C05A66]"
               >
-                {lang === "en" ? "Software & Lab" : "工具实验室"}
+                {lang === "en" ? "Lab" : "工具实验室"}
               </Link>
               <Link
                 href="/notes"

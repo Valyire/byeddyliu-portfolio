@@ -5,7 +5,7 @@ import Link from "next/link";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { DIPLOSYNC_SCREENSHOTS } from "@/config/site";
 import { useLanguage } from "./LanguageProvider";
-import { PageFade, ParallaxPhotoBand } from "./EditorialMotion";
+import { PageFade } from "./EditorialMotion";
 import { CaseGallery, CaseMetadataBar } from "./EditorialCasePrimitives";
 import { DiplosyncWorkflowDiagram } from "./DiplosyncWorkflowDiagram";
 
@@ -123,16 +123,6 @@ export function DiplosyncDetailView() {
         period={meta.period}
         location={meta.location}
         methods={meta.methods}
-      />
-
-      <ParallaxPhotoBand
-        src="/images/editorial/lab-cartography-desk.jpg"
-        alt="Diplosync editorial desk"
-        caption={
-          lang === "en"
-            ? "Built for slow, verifiable policy memos and IR comparative writing."
-            : "为严谨可核验的国际关系比较文献与政策备忘录撰写而建。"
-        }
       />
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
