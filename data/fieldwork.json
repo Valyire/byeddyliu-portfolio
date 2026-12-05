@@ -1,0 +1,191 @@
+{
+  "slug": "fieldwork",
+  "category": { "en": "Primary Fieldwork & Strategy", "zh": "一线产业田野与策略调研" },
+  "role": { "en": "Independent Field Researcher", "zh": "独立田野研究者" },
+  "title": {
+    "en": "North America & Bay Area Fieldwork",
+    "zh": "旧金山湾区 AI 与北美消费食品一线田野"
+  },
+  "subtitle": {
+    "en": "Two multi-month field investigations: 41 AI startups across nine Bay Area industries, and hands-on product benchmarking across four leading North American prepared-meal brands.",
+    "zh": "两项历时数月的实地产业调查：横跨旧金山湾区 9 个行业的 41 家 AI 初创访谈，以及北美四家头部预制餐品牌的冷链物理与消费定位实测。"
+  },
+  "period": "Jun 2025 – Present",
+  "location": {
+    "en": "San Francisco Bay Area & North America",
+    "zh": "旧金山湾区与北美市场"
+  },
+  "methods": {
+    "en": ["41 Startup Interviews", "UC Berkeley & Stanford Discussions", "VC Landscape Notes", "4 Meal-Prep Brand Tests"],
+    "zh": ["41 家创业公司访谈", "Berkeley / Stanford 学术讨论", "VC 资本循环拆解", "4 大预制餐品牌实测"]
+  },
+  "coverImage": "/images/editorial/ventures-sf-bay.jpg",
+  "studyA": {
+    "label": { "en": "Field Study A", "zh": "田野专题 A" },
+    "title": {
+      "en": "San Francisco Bay Area AI Startup Ecosystem",
+      "zh": "旧金山湾区 AI 创业生态：八个月里的 41 家公司"
+    },
+    "scope": {
+      "en": "8 Months · 41 Startups · 9 Industries",
+      "zh": "8 个月 · 41 家初创 · 9 个行业"
+    },
+    "context": {
+      "en": "Over eight months in the San Francisco Bay Area, I conducted primary interviews across 41 AI startups spanning 9 industries—consumer applications, AI marketing, industrial management, vertical workflow SaaS, and adjacent tooling—supplemented by working discussions with researchers at UC Berkeley and Stanford as well as prominent venture teams backing the wave. Rather than asking what frontier models might do in theory, every conversation started from unit receipts: who is paying out of pocket today, what breaks if OpenAI or Anthropic reprices inference, and what would stay standing if external funding paused for twelve months.",
+      "zh": "在旧金山湾区的八个月里，我陆续访谈了横跨九个行业的 41 家 AI 初创公司——从消费级应用、AI 营销到工业 AI 管理与垂类软件——并结合加州大学伯克利分校（UC Berkeley）、斯坦福大学研究者以及多家一线 VC 团队的交流比对判断。访谈几乎不谈模型未来几代会多聪明，而是直接翻账本和买单逻辑：今天到底谁在真金白银续费？如果外部融资暂停十二个月，账上还能撑住吗？"
+    },
+    "matrix": {
+      "title": {
+        "en": "The 41-Unit Cash Flow Dot Matrix",
+        "zh": "41 家受访 AI 初创公司现金流结构矩阵"
+      },
+      "total": 41,
+      "sustainableCount": 2,
+      "vcDrivenCount": 39,
+      "sustainableLabel": {
+        "en": "2 / 41 — Sustainable Cash Flow",
+        "zh": "2 / 41 — 可持续正向经营现金流"
+      },
+      "sustainableCaption": {
+        "en": "2 / 41 — Sustainable Cash Flow (Cross-border e-commerce incumbents using AI as an add-on)",
+        "zh": "2 / 41 — 具可持续现金流（均为跨境电商老牌主体，仅将 AI 作为现有业务增效插件）"
+      },
+      "vcLabel": {
+        "en": "39 / 41 — External VC-Driven",
+        "zh": "39 / 41 — 依赖外部融资驱动"
+      },
+      "vcCaption": {
+        "en": "39 / 41 — External VC-Driven (No positive cash flow; AI compute/infra largely subsidized by VCs & AI infra investors)",
+        "zh": "39 / 41 — 外部资本驱动（无正向经营现金流；算力与推理成本主要由 VC 及算力/基建投资方循环补贴）"
+      }
+    },
+    "findings": [
+      {
+        "title": {
+          "en": "Overcrowding Without an Anchor",
+          "zh": "脱离核心工作流的标签拥挤"
+        },
+        "body": {
+          "en": "Across consumer, functional, and service categories, teams crowded under the AI label without an underlying workflow they actually owned. Both genuine enterprise willingness-to-pay and the technical necessity of LLM inference inside ordinary tasks were systematically overstated.",
+          "zh": "消费级、工具型与服务型项目扎堆套上“AI”标签，却缺少不可替代的底层业务锚点；创业者普遍高估了真实市场需求强度，也高估了大模型在日常流程中的必要性。"
+        }
+      },
+      {
+        "title": {
+          "en": "Circular Capital & Cash-Flow Fragility",
+          "zh": "循环资本与现金流脆弱性"
+        },
+        "body": {
+          "en": "Only 2 of the 41 companies—both established cross-border e-commerce operators treating AI strictly as a margin add-on—sustained positive operating cash flow. The other 39 across consumer apps, AI marketing, and industrial AI management relied entirely on external funding, frequently cycling VC and AI-provider checks right back into cloud compute and token bills.",
+          "zh": "41 家受访公司中仅 2 家拥有自我造血的正向现金流（两家皆为借 AI 优化选品与投放的跨境电商原有主体）。其余 39 家覆盖消费应用、AI 营销与工业管理等领域，全部依赖外部输血——本质上是把 VC 与 AI 算力投资方的钱经由创业公司账面，再原路回流进底层的云与推理基础设施费用。"
+        }
+      }
+    ],
+    "pullQuote": {
+      "text": {
+        "en": "Thirty-nine out of forty-one balance sheets worked like pass-through valves: capital arrived from VCs and infra backers, paid token invoices, and left little operating surplus behind.",
+        "zh": "41 家里的 39 家账面结构更像一根资金导管：钱从 VC 和算力投资方流进来，转手结清推理账单，账上留不下多少真实经营结余。"
+      }
+    },
+    "essayHref": "/notes/essays/two-out-of-forty-one",
+    "essayLabel": {
+      "en": "Read full field essay: Two Out of Forty-One →",
+      "zh": "阅读完整田野随笔：《41 家里的 2 家》→"
+    },
+    "marginNotes": [
+      {
+        "label": { "en": "Sample Size", "zh": "访谈样本" },
+        "text": {
+          "en": "41 AI startups spanning 9 industries observed over 8 months in SF Bay Area, cross-checked with Berkeley, Stanford, and VC conversations.",
+          "zh": "历时 8 个月访谈旧金山湾区 9 个行业 41 家初创，并对照伯克利、斯坦福研究者与 VC 一线视角。"
+        }
+      },
+      {
+        "label": { "en": "The Exception Pair", "zh": "唯二正向样本" },
+        "text": {
+          "en": "Both self-funding firms had pre-existing cross-border e-commerce supply chains before touching LLMs.",
+          "zh": "两家正向现金流企业均早在 AI 热潮前就已跑通跨境电商实体贸易盘。"
+        }
+      }
+    ]
+  },
+  "studyB": {
+    "label": { "en": "Field Study B", "zh": "田野专题 B" },
+    "title": {
+      "en": "North America Prepared Meals & Packaged-Food GTM",
+      "zh": "北美预制餐与包装食品 GTM：四家头部品牌实测"
+    },
+    "scope": {
+      "en": "4 Leading Brands Tested (incl. CookUnity & HelloFresh)",
+      "zh": "4 家头部品牌实测（含 CookUnity、HelloFresh 等）"
+    },
+    "context": {
+      "en": "When cross-border Asian packaged-food companies ask how to break into North American households, market-size decks rarely look at what happens inside a buyer's microwave. Alongside supply-chain research for prospective entrants, I ordered, stored, reheated, and benchmarked four leading North American prepared-meal services—including CookUnity and HelloFresh—looking strictly at three things: cold-chain food physics, culinary lag relative to Asian supermarket standards, and why legacy subscription models repel casual buyers.",
+      "zh": "每当国内预包装食品品牌准备出海北美时，常见调研大多只统计市场规模，很少真正拆开一只塑料餐盒放进微波炉里测物性。在替出海消费品牌做北美人货架对标时，我自费订购并连续实测了包含 CookUnity、HelloFresh 在内的四家北美头部预制餐品牌，只盯住三个实际制约：冷链加热后的食物物理塌缩、风味研发代差以及订阅制购物的心理阻力。"
+    },
+    "frictions": [
+      {
+        "dimension": {
+          "en": "01 · Format & Cold Chain",
+          "zh": "01 · 包装形态与冷链物理"
+        },
+        "reality": {
+          "en": "Frozen-dominant trays keep freight economical across huge North American distances, but cause severe moisture loss on reheating (frozen-to-microwave rice dehydration). Chilled fresh meals preserve bite yet fail retail and trunk-haul shelf-life windows.",
+          "zh": "主推全冷冻餐盒虽然摊低了北美超长干线运费，却带来严重的复热水分流失——例如冷冻米饭经微波加热后极易干硬夹生；而冷藏鲜食虽口感尚可，却卡在跨州冷链保质期极短的死结上。"
+        },
+        "opportunity": {
+          "en": "Partitioned steam-valve sealing, par-cooked starch hydration curves, and ambient/high-barrier retort innovation honed in East Asia can beat legacy frozen texture without blowing up freight.",
+          "zh": "东亚食品工业已经成熟的微孔泄压蒸煮膜、预糊化米饭锁水曲线及常温高阻隔杀菌软罐头工艺，能够在控住干线运费的同时避开“微波干米饭”塌缩。"
+        }
+      },
+      {
+        "dimension": {
+          "en": "02 · Culinary Stagnation",
+          "zh": "02 · 口味代差与产品老化"
+        },
+        "reality": {
+          "en": "Product R&D sits roughly 10 years behind leading Asian packaged-food innovation. Spice layers oxidize in sauce baths, resembling legacy canned soup or mid-century TV-dinner profiles while missing dense immigrant and second-gen palates.",
+          "zh": "整体口味研发大概落后东亚头部方便食品十年左右：酱汁在长途冻融后风味钝化，口感仍停留在传统罐头与上世纪电视快餐（TV Dinner）时代，几乎忽略了庞大的新移民与年轻亚裔日常口味。"
+        },
+        "opportunity": {
+          "en": "Dual-compartment sauce separation and authentic regional flavor engineering (Sichuan, Cantonese, Southeast Asian pantry staples) directly serve high-repeat urban neighborhoods.",
+          "zh": "采用汁菜分装、复合香辛料包与地道区域风味配方，正好切中北美高密度华裔及亚洲风味年轻消费者对日常便捷正餐的刚需。"
+        }
+      },
+      {
+        "dimension": {
+          "en": "03 · Business Model",
+          "zh": "03 · 商业模式与锁死摩擦"
+        },
+        "reality": {
+          "en": "Rigid weekly auto-renewing subscription boxes punish irregular schedules—forcing consumers to remember skip deadlines or absorb unwanted boxes before getting a fair first taste.",
+          "zh": "死板的周度自动扣款订阅框（Subscription Lock-in）严重限制了消费者按需购买的自由度，许多人因为担心忘记取消跳过配送而干脆放弃首次下单。"
+        },
+        "opportunity": {
+          "en": "Unbundled a-la-carte pantry packs, regional grocery endcaps, and single-order trial bundles remove recurring-billing distrust.",
+          "zh": "拆掉强捆绑周订门槛，转向零售货架单件即买、混合试用装与非订阅灵活补货，能直接消解用户对自动续费的反感。"
+        }
+      }
+    ],
+    "pullQuote": {
+      "text": {
+        "en": "North American meal-prep doesn't struggle because people cook too much—it struggles because nobody solved reheated rice physics, flavor depth, or why customers hate weekly auto-billing.",
+        "zh": "北美便捷正餐市场并不是没有需求，而是现有头部还在用二十年前的冷冻思维做米饭、用高甜咸酱料敷衍口味，再用强订阅制逼消费者按周交钱。"
+      }
+    },
+    "essayHref": "/notes/essays/the-frozen-rice-problem",
+    "essayLabel": {
+      "en": "Read full field essay: The Frozen Rice Problem →",
+      "zh": "阅读完整实测随笔：《冷冻米饭的物理难题》→"
+    },
+    "marginNotes": [
+      {
+        "label": { "en": "Brands Benchmarked", "zh": "实测品牌样本" },
+        "text": {
+          "en": "Four leading North American meal services including CookUnity (chilled) and HelloFresh (kit/prepared), tested in home kitchen conditions.",
+          "zh": "涵盖 CookUnity（冷藏熟食）与 HelloFresh（配菜与便捷餐）在内的四家北美头部品牌家用厨房实测。"
+        }
+      }
+    ]
+  }
+}

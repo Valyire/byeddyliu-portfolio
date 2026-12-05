@@ -81,7 +81,8 @@ export interface SiteConfig {
 }
 
 export const HERO_IMAGE_URL = "/images/editorial/hero-pacific-harbor.jpg";
-export const ARCGIS_EMBED_URL = "";
+export const ARCGIS_EMBED_URL =
+  "https://storymaps.arcgis.com/stories/56bdb2b46f6f4d4488da74331e7dd6a6";
 export const WEB3FORMS_ACCESS_KEY = "YOUR_WEB3FORMS_ACCESS_KEY";
 export const WEB3FORMS_ENDPOINT = "https://api.web3forms.com/submit";
 
@@ -121,10 +122,10 @@ export const siteConfig: SiteConfig = {
         },
       },
       {
-        label: { en: "Researching", zh: "手头研究" },
+        label: { en: "Field Notes", zh: "近期田野" },
         value: {
-          en: "Bay Area AI enterprise adoption & California watershed mandates",
-          zh: "旧金山湾区 AI 企业采购门槛与加州流域保护法规",
+          en: "41 Bay Area AI startups & 4 North American meal-prep brands",
+          zh: "旧金山湾区 41 家 AI 初创访谈与 4 家北美预制餐实测",
         },
       },
       {
@@ -138,6 +139,44 @@ export const siteConfig: SiteConfig = {
   },
   featuredWorks: [
     {
+      slug: "two-out-of-forty-one",
+      href: "/notes/essays/two-out-of-forty-one",
+      title: {
+        en: "Two Out of Forty-One: Bay Area AI Field Notes",
+        zh: "41 家里的 2 家：旧金山湾区 AI 创业生态八个月笔记",
+      },
+      domain: { en: "Field Notes · AI & Markets", zh: "田野笔记 · AI 与市场" },
+      year: "2026",
+      summary: {
+        en: "Eight months interviewing 41 AI startups across 9 Bay Area industries alongside UC Berkeley, Stanford & VC conversations—finding only 2 self-sustaining businesses while 39 cycled external capital back into infra bills.",
+        zh: "历时八个月访谈旧金山湾区 9 个行业共 41 家 AI 初创公司：真正拥有正向现金流的仅 2 家（跨境电商老牌主体），其余 39 家仍依赖融资补贴并循环回流至底层算力成本。",
+      },
+      imageUrl: "/images/editorial/ventures-sf-bay.jpg",
+      caption: {
+        en: "Marin Headlands morning fog — from 8 months tracking 41 Bay Area AI teams.",
+        zh: "湾区八个月、横跨九个行业 41 家 AI 初创访谈记录。",
+      },
+    },
+    {
+      slug: "the-frozen-rice-problem",
+      href: "/notes/essays/the-frozen-rice-problem",
+      title: {
+        en: "The Frozen Rice Problem: NA Meal-Prep",
+        zh: "冷冻米饭的物理难题：北美预制餐实测笔记",
+      },
+      domain: { en: "Field Notes · Consumer & GTM", zh: "田野笔记 · 消费与出海" },
+      year: "2026",
+      summary: {
+        en: "Benchmarking 4 leading North American meal brands (incl. CookUnity & HelloFresh) exposed severe microwave dehydration, ~10-year culinary stagnation, and rigid subscription lock-ins.",
+        zh: "实测 CookUnity、HelloFresh 等 4 家北美头部预制餐品牌：冷冻加热脱水、落后亚洲约十年的罐头味觉体验与死板订阅制正构成清晰的新入局突破口。",
+      },
+      imageUrl: "/images/editorial/research-textile-archive.jpg",
+      caption: {
+        en: "Hands-on benchmarking across 4 leading North American meal-prep brands.",
+        zh: "四家北美头部预制餐品牌冷链物理与风味代差实测。",
+      },
+    },
+    {
       slug: "costs-of-war",
       href: "/research/costs-of-war",
       title: {
@@ -147,13 +186,13 @@ export const siteConfig: SiteConfig = {
       domain: { en: "Research · Brown Watson Institute", zh: "研究 · 布朗大学沃森研究所" },
       year: "2025",
       summary: {
-        en: "I audited 1,500+ R records and 500+ Excel tables with our MPA team to turn Dr. Heidi Peltier's defense-spending findings into a three-part ArcGIS StoryMap and eight Capitol Hill policy one-pagers.",
-        zh: "我和布朗 MPA 小组核对了 1,500 多条 R 数据与 500 余张 Excel 表格，把军费与就业效应研究做成三部曲 ArcGIS StoryMap 和八份单页国会简报。",
+        en: "I audited 1,500+ R records and 500+ Excel tables with our MPA team to turn Dr. Heidi Peltier's defense-spending findings into a live Esri ArcGIS StoryMap and eight Capitol Hill policy one-pagers.",
+        zh: "我和布朗 MPA 小组核对了 1,500 多条 R 数据与 500 余张 Excel 表格，把军费与就业效应研究做成线上 ArcGIS StoryMap 和八份单页国会简报。",
       },
       imageUrl: "/images/editorial/research-brown-campus.jpg",
       caption: {
-        en: "Providence campus fieldwork & Watson Institute empirical outreach.",
-        zh: "罗德岛普罗维登斯校园与沃森研究所实证传播工作。",
+        en: "Providence campus fieldwork & Watson Institute live StoryMap outreach.",
+        zh: "布朗大学沃森研究所实证项目与线上 ArcGIS StoryMap 交付。",
       },
     },
     {
@@ -172,26 +211,26 @@ export const siteConfig: SiteConfig = {
       imageUrl: "/images/editorial/research-brown-campus.jpg",
       caption: {
         en: "Built across seven US university towns and UCL in Bloomsbury.",
-        zh: "从七所美国大学城延伸至伦敦 UCL 的新生与本地生活网络。",
+        zh: "覆盖七所美国高校与伦敦大学学院（UCL）的新生实名社区。",
       },
     },
     {
       slug: "fieldwork",
       href: "/ventures/fieldwork",
       title: {
-        en: "San Francisco Bay Area & Consumer Fieldwork",
-        zh: "旧金山湾区 AI 与北美消费品牌一线田野",
+        en: "Fieldwork Dossier: AI Ecosystem & NA Food GTM",
+        zh: "一线产业田野档案：湾区 AI 与北美食品 GTM",
       },
       domain: { en: "Fieldwork · SF Bay Area & North America", zh: "田野 · 旧金山湾区与北美" },
       year: "2025–Present",
       summary: {
-        en: "I interviewed Bay Area AI founders on procurement hurdles alongside retail and FDA compliance audits for packaged-food brands preparing to enter North American supermarkets.",
-        zh: "在旧金山湾区访谈 AI 初创创始人了解企业采购与推理毛利，同时为中国预包装食品出海拆解 FDA 合规与北美商超账期。",
+        en: "Full structured dossier pairing the 41-startup Bay Area cash-flow matrix with the three-friction North America prepared-meals benchmark.",
+        zh: "整合 41 家湾区 AI 初创现金流点阵与北美四家预制餐品牌三重结构摩擦的完整田野档案页。",
       },
       imageUrl: "/images/editorial/ventures-sf-bay.jpg",
       caption: {
-        en: "Marin Headlands morning fog — notes written between SF interviews.",
-        zh: "马林岬角晨雾——两次旧金山访谈间隙记录下的田野笔记。",
+        en: "Interactive 41-unit dot matrix & three-friction retail benchmark.",
+        zh: "含 41 家现金流点阵与北美预制餐三重摩擦对照表。",
       },
     },
     {
@@ -250,45 +289,7 @@ export const siteConfig: SiteConfig = {
         en: "Coastal freight logistics and port customs paperwork.",
         zh: "越洋医疗物资配载、商业发票核对与目的港清关协同。",
       },
-    },
-    {
-      slug: "fast-fashion-framing",
-      href: "/research/fast-fashion-framing",
-      title: {
-        en: "Environmental Framing of Fast Fashion (Pre/Post Covid)",
-        zh: "疫情前后全球快时尚的环境媒介叙事变迁",
-      },
-      domain: { en: "Empirical Study · CSA Conference", zh: "实证论文 · CSA 学术年会" },
-      year: "2023",
-      summary: {
-        en: "With Brianna Rubalcava and Molly McDaniel, I coded 18 international news reports across 20 indicators to track how offshored textile pollution shifted media tone after 2020.",
-        zh: "与合作者依据 4 大框架 20 项指标逐句编码 18 篇全球新闻报道，追踪纺织离岸污染议题如何推动媒体在 2020 年后转向严厉批评。",
-      },
-      imageUrl: "/images/editorial/research-textile-archive.jpg",
-      caption: {
-        en: "Raw linen and wool study accompanying textile supply-chain coding.",
-        zh: "伴随纺织业供应链研究拍摄的原色亚麻与羊毛静物。",
-      },
-    },
-    {
-      slug: "osint-nexus",
-      href: "/lab/osint-nexus",
-      title: {
-        en: "OSINT Nexus — Multilingual Signal Workbench",
-        zh: "OSINT Nexus · 多语种开源情报监测工作台",
-      },
-      domain: { en: "Software · Signal Triage", zh: "软件 · 开源情报追踪" },
-      year: "2025–2026",
-      summary: {
-        en: "A Python-backed triage tool I wrote to cluster regulatory gazettes, shipping advisories, and financial disclosures by region without burying analysts in raw feeds.",
-        zh: "用 Python 编写的多语种信号聚合台，将各地监管公报、海事通告与金融披露按区域和异常度归档，尽量过滤无意义的标题噪音。",
-      },
-      imageUrl: "/images/editorial/research-maritime-dusk.jpg",
-      caption: {
-        en: "Tracking shipping advisories and regulatory inflections across regions.",
-        zh: "面向跨境监管与海运异常信号的轻量研判界面。",
-      },
-    },
+    }
   ],
   contacts: {
     email: "hello@byeddyliu.com",

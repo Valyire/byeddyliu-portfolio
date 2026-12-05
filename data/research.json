@@ -168,17 +168,24 @@
       },
       "marginNotes": [
         {
-          "label": { "en": "Collaborators", "zh": "团队与导师" },
+          "label": { "en": "Collaborators & Faculty", "zh": "合作者与项目学者" },
           "text": {
-            "en": "Co-authored with Ella Corbett, Sophia Campbell, and Michael Vogel for Dr. Stephanie Savell, Dr. Heidi Peltier, and William D. Hartung.",
-            "zh": "与 Ella Corbett、Sophia Campbell、Michael Vogel 共同执笔，对接 Dr. Stephanie Savell、Dr. Heidi Peltier 与 William D. Hartung。"
+            "en": "Co-authored with Ella Corbett, Sophia Campbell, and Michael Vogel alongside Dr. Stephanie Savell, Dr. Heidi Peltier, William D. Hartung, and Dr. David Blanding.",
+            "zh": "与 Ella Corbett、Sophia Campbell、Michael Vogel 共同完成，协同 Dr. Stephanie Savell、Dr. Heidi Peltier、William D. Hartung 与 Dr. David Blanding。"
           }
         },
         {
-          "label": { "en": "Key Event", "zh": "公开活动" },
+          "label": { "en": "Project Context & Pivot", "zh": "背景与中途调整" },
           "text": {
-            "en": "McKinney Conference Room panel convened April 28, 2025 at Brown's Watson Institute.",
-            "zh": "2025 年 4 月 28 日于布朗大学沃森研究所 McKinney 会议室举办专题政策研讨会。"
+            "en": "Founded at Brown in 2010 (tracking >$8T & >900,000 deaths). When an early in-person event shifted mid-semester and Watson transitioned to a centralized outreach CRM, we pivoted to modular 1-pagers built on three goals: brand awareness, broad accessibility, and a demilitarization lens.",
+            "zh": "Costs of War 始于 2010 年，记录逾 8 万亿美元支出与逾 90 万死亡代价。项目中期因活动改期及研究所启用集中化数据库，团队迅速将交付重点转向以“提升认知、降低门槛、去军事化视角”为核心的模块化政策工具包。"
+          }
+        },
+        {
+          "label": { "en": "Live Interactive Deliverable", "zh": "线上实时交互地图" },
+          "text": {
+            "en": "Public 3-part Esri ArcGIS StoryMap published April 21, 2025, linked above and embedded inline.",
+            "zh": "三部曲 Esri ArcGIS StoryMap 已于 2025 年 4 月 21 日公开发布，本页已支持交互浏览与直达访问。"
           }
         }
       ],
@@ -264,6 +271,10 @@
         }
       },
       "externalLinks": [
+        {
+          "label": { "en": "Live Esri ArcGIS StoryMap (Apr 21, 2025)", "zh": "在线查看 Esri ArcGIS StoryMap（2025 年 4 月）" },
+          "url": "https://storymaps.arcgis.com/stories/56bdb2b46f6f4d4488da74331e7dd6a6"
+        },
         {
           "label": { "en": "Watson Institute · Costs of War Project", "zh": "布朗大学沃森研究所 · Costs of War 主页" },
           "url": "https://watson.brown.edu/costsofwar/"

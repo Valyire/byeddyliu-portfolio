@@ -124,7 +124,28 @@
           }
         }
       ],
-      "galleryImages": [],
+      "galleryImages": [
+        {
+          "src": "/images/ventures/ucircle-email-gate.jpg",
+          "caption_en": "Mandatory academic email verification screen (@ucl.ac.uk / .edu) keeping third-party brokers out of campus channels.",
+          "caption_zh": "Ucircle 登录页强制校内学术邮箱（@ucl.ac.uk / .edu）验证码准入机制，将外部灰产中介隔绝在社区外。"
+        },
+        {
+          "src": "/images/ventures/ucircle-merchants-ucl.jpg",
+          "caption_en": "London Bloomsbury neighborhood merchant directory inside the Ucircle Mini-Program (Gower St, Ridgmount St, Goodge St).",
+          "caption_zh": "Ucircle 小程序“周边商家”页实际运行截图：覆盖伦敦 UCL（WC1E）周边 300–560 米内餐饮与生活服务商户。"
+        },
+        {
+          "src": "/images/ventures/ucircle-course-groups.jpg",
+          "caption_en": "Verified peer course-group index allowing admitted students to locate classmates by course code before arrival.",
+          "caption_zh": "按具体课程编号划分的“课友群”索引界面，实名同学可按课号查找同班学友与互助群。"
+        },
+        {
+          "src": "/images/ventures/ucircle-organic-index.jpg",
+          "caption_en": "WeChat Index attribution snapshot showing 97.41% organic discovery across Official Account content (73.58%) and WeChat Search (23.83%).",
+          "caption_zh": "微信指数与流量来源真实后台截图：73.58% 来自公众号内容沉淀、23.83% 来自搜一搜（合计 97.41% 自然发现流量）。"
+        }
+      ],
       "externalLinks": [],
       "pdfUrl": ""
     },
@@ -138,8 +159,8 @@
         "zh": "北美消费品牌准入与旧金山湾区 AI 一线田野"
       },
       "tagline": {
-        "en": "From June 2025 onward, I split my project fieldwork between North American FDA/retail market-entry research for packaged-food brands and face-to-face interviews with AI founders across the San Francisco Bay Area.",
-        "zh": "2025 年 6 月起开展独立项目制田野工作：一面为中国消费及预包装食品品牌梳理北美零售与 FDA 标签合规，一面在旧金山湾区约访一线 AI 创业创始人与商业餐饮门店主理人。"
+        "en": "Eight months interviewing 41 AI startups across nine industries in the San Francisco Bay Area (finding only 2 with sustainable operating cash flow) alongside hands-on benchmarking across four leading North American prepared-meal brands.",
+        "zh": "历时八个月访谈旧金山湾区九个行业共 41 家 AI 初创公司（仅 2 家实现正向现金流），并亲身实测四家北美头部预制餐与包装食品品牌，记录产品物理约束、风味断层与商业模式摩擦。"
       },
       "period": "Jun 2025 – Present",
       "location": {
@@ -153,16 +174,16 @@
       },
       "highlights": [
         {
-          "value": "Primary",
-          "label": { "en": "SF AI Founder Interviews", "zh": "旧金山 AI 创始人面访" }
+          "value": "41 Startups",
+          "label": { "en": "9 Industries · 8-Month Bay Area Fieldwork", "zh": "横跨 9 个行业 · 8 个月湾区田野" }
         },
         {
-          "value": "FDA / Retail",
-          "label": { "en": "Packaged-Food Compliance", "zh": "北美商超准入与合规拆解" }
+          "value": "2 / 41",
+          "label": { "en": "Self-Sustaining Operating Cash Flow", "zh": "具持续正向现金流公司" }
         },
         {
-          "value": "Unit Econ",
-          "label": { "en": "Dining & Inference Margins", "zh": "线下门店与 AI 推理毛利" }
+          "value": "4 Brands",
+          "label": { "en": "NA Meal-Prep Tested (CookUnity, HelloFresh…)", "zh": "北美头部预制餐品牌实测" }
         }
       ],
       "narrative": {
@@ -233,14 +254,35 @@
           }
         },
         {
-          "label": { "en": "Related Essay", "zh": "延伸笔记" },
+          "label": { "en": "Related Essays", "zh": "延伸随笔" },
           "text": {
-            "en": "Expanded field observations published in /notes/essays/bay-area-fieldwork-notes.",
-            "zh": "完整田野复盘详见随笔专栏《原型与货架之间》。"
+            "en": "Expanded field essays published at /notes/essays/two-out-of-forty-one and /notes/essays/the-frozen-rice-problem.",
+            "zh": "完整长文分析见《41 家里的 2 家》与《冷冻米饭的物理难题》。"
           }
         }
       ],
-      "galleryImages": [],
+      "galleryImages": [
+        {
+          "src": "/images/ventures/ucircle-email-gate.jpg",
+          "caption_en": "Mandatory academic email verification screen (@ucl.ac.uk / .edu) keeping third-party brokers out of campus channels.",
+          "caption_zh": "Ucircle 登录页强制校内学术邮箱（@ucl.ac.uk / .edu）验证码准入机制，将外部灰产中介隔绝在社区外。"
+        },
+        {
+          "src": "/images/ventures/ucircle-merchants-ucl.jpg",
+          "caption_en": "London Bloomsbury neighborhood merchant directory inside the Ucircle Mini-Program (Gower St, Ridgmount St, Goodge St).",
+          "caption_zh": "Ucircle 小程序“周边商家”页实际运行截图：覆盖伦敦 UCL（WC1E）周边 300–560 米内餐饮与生活服务商户。"
+        },
+        {
+          "src": "/images/ventures/ucircle-course-groups.jpg",
+          "caption_en": "Verified peer course-group index allowing admitted students to locate classmates by course code before arrival.",
+          "caption_zh": "按具体课程编号划分的“课友群”索引界面，实名同学可按课号查找同班学友与互助群。"
+        },
+        {
+          "src": "/images/ventures/ucircle-organic-index.jpg",
+          "caption_en": "WeChat Index attribution snapshot showing 97.41% organic discovery across Official Account content (73.58%) and WeChat Search (23.83%).",
+          "caption_zh": "微信指数与流量来源真实后台截图：73.58% 来自公众号内容沉淀、23.83% 来自搜一搜（合计 97.41% 自然发现流量）。"
+        }
+      ],
       "externalLinks": [],
       "pdfUrl": ""
     },
@@ -356,7 +398,28 @@
           }
         }
       ],
-      "galleryImages": [],
+      "galleryImages": [
+        {
+          "src": "/images/ventures/ucircle-email-gate.jpg",
+          "caption_en": "Mandatory academic email verification screen (@ucl.ac.uk / .edu) keeping third-party brokers out of campus channels.",
+          "caption_zh": "Ucircle 登录页强制校内学术邮箱（@ucl.ac.uk / .edu）验证码准入机制，将外部灰产中介隔绝在社区外。"
+        },
+        {
+          "src": "/images/ventures/ucircle-merchants-ucl.jpg",
+          "caption_en": "London Bloomsbury neighborhood merchant directory inside the Ucircle Mini-Program (Gower St, Ridgmount St, Goodge St).",
+          "caption_zh": "Ucircle 小程序“周边商家”页实际运行截图：覆盖伦敦 UCL（WC1E）周边 300–560 米内餐饮与生活服务商户。"
+        },
+        {
+          "src": "/images/ventures/ucircle-course-groups.jpg",
+          "caption_en": "Verified peer course-group index allowing admitted students to locate classmates by course code before arrival.",
+          "caption_zh": "按具体课程编号划分的“课友群”索引界面，实名同学可按课号查找同班学友与互助群。"
+        },
+        {
+          "src": "/images/ventures/ucircle-organic-index.jpg",
+          "caption_en": "WeChat Index attribution snapshot showing 97.41% organic discovery across Official Account content (73.58%) and WeChat Search (23.83%).",
+          "caption_zh": "微信指数与流量来源真实后台截图：73.58% 来自公众号内容沉淀、23.83% 来自搜一搜（合计 97.41% 自然发现流量）。"
+        }
+      ],
       "externalLinks": [],
       "pdfUrl": ""
     }

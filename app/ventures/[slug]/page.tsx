@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import venturesData from "@/data/ventures.json";
 import { VentureDetailView } from "@/components/VentureDetailView";
+import { FieldworkDetailView } from "@/components/FieldworkDetailView";
 
 export const dynamicParams = false;
 
@@ -30,6 +31,10 @@ export default async function VentureDetailPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
+  if (slug === "fieldwork") {
+    return <FieldworkDetailView />;
+  }
+
   const project = venturesData.projects.find((p) => p.slug === slug);
   if (!project) notFound();
 
