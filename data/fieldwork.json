@@ -195,6 +195,13 @@
           "en": "Four leading North American meal services including CookUnity (chilled) and HelloFresh (kit/prepared), tested in home kitchen conditions.",
           "zh": "涵盖 CookUnity（冷藏熟食）与 HelloFresh（配菜与便捷餐）在内的四家北美头部品牌家用厨房实测。"
         }
+      },
+      {
+        "label": { "en": "Companion Note", "zh": "延伸策略对照" },
+        "text": {
+          "en": "For the domestic private-label retail counterpart—55/30/15 SKU structure and four-stage launch gates—see /notes/essays/china-private-label-retail-blueprint.",
+          "zh": "国内精选自有品牌零售的 55/30/15 商品框架与四阶段启动路径分析，见随笔《中国版 Trader Joe's：精选自有品牌零售的战略边界与启动蓝图》。"
+        }
       }
     ]
   }

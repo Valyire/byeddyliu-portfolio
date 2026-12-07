@@ -153,6 +153,50 @@
           "tag": { "en": "Philosophy", "zh": "人文随想" }
         }
       ]
+    },
+    {
+      "id": "inquiries",
+      "index": "04",
+      "title": { "en": "Working Inquiries & Archive Notes", "zh": "在研议题与待补档案" },
+      "intro": {
+        "en": "Ongoing empirical comparisons, policy designs, and methodological notes maintained as working drafts.",
+        "zh": "持续推进中的跨区域政策比较、利益相关方研究与方法论工作笔记索引。"
+      },
+      "items": [
+        {
+          "title": {
+            "en": "Delta Smelt vs. Rio Grande Silvery Minnow",
+            "zh": "加州 Delta Smelt 与新墨西哥 Rio Grande Silvery Minnow 保护项目比较"
+          },
+          "note": {
+            "en": "Comparative implementation evaluation examining hatchery propagation, release programs, recurring budget structures, and river monitoring outcomes across California's Bay-Delta and New Mexico.",
+            "zh": "围绕加州三角洲银鱼与新墨西哥格兰德河银鮈的人工繁育、放流比例、持续财政拨款及水文生态监测成效开展比较政策实施评估。"
+          },
+          "tag": { "en": "Environmental Governance", "zh": "流域与生态治理" }
+        },
+        {
+          "title": {
+            "en": "Climate Policy Uncertainty & Stakeholder Mapping",
+            "zh": "气候政策不确定性下的利益相关方格局与证据采集框架"
+          },
+          "note": {
+            "en": "Structured stakeholder analysis mapping institutional incentives, public-comment constraints, and primary-source collection protocols amid shifting regulatory commitments.",
+            "zh": "梳理监管政策波动期间各部门与市场主体的激励结构、公众意见反馈机制（APIC）以及可核验的资料采集计划。"
+          },
+          "tag": { "en": "Climate & Regulatory Policy", "zh": "气候与监管政策" }
+        },
+        {
+          "title": {
+            "en": "Human–AI Longitudinal Measurement (Oeahc Log)",
+            "zh": "人机互动十日纵向个案测量笔记（Oeahc Log）"
+          },
+          "note": {
+            "en": "Methodological note archived at /notes/essays/oeahc-ten-day-hci-log explaining why n=1 companion logs must decouple duration from turn density, control exogenous workload covariates, and guard against prompt-tuning endogeneity.",
+            "zh": "归档于 /notes/essays/oeahc-ten-day-hci-log 的方法论笔记：说明为何 n=1 人机交互日志必须分离时长与轮次密度、保留外生日程约束，并严防自主调参导致的双向内生性偏误。"
+          },
+          "tag": { "en": "HCI Methodology", "zh": "人机交互方法论" }
+        }
+      ]
     }
   ]
 }

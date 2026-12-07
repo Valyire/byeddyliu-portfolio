@@ -1,0 +1,173 @@
+---
+title_en: "Ten Days With an AI Companion: Behavioral Divergence & Endogeneity in an n=1 Longitudinal Log"
+title_zh: "Oeahc 十日人机互动纵向观察：行为指标分离、内生性与假设检验"
+date: "2026-10-22"
+category: "Methodology · Human–AI Interaction"
+category_zh: "研究方法 · 人机互动"
+summary_en: "An exploratory ten-day observational log (>24 hours across Day 2–10) examining how engagement duration, turn density, willingness to return, and subjective closeness diverge over time—and why user-modified prompts and notification settings create bidirectional endogeneity that forbids causal claims."
+summary_zh: "一项为期十天的探索性单一个案（n=1）纵向观察记录：拆解日均时长下降 58.2% 与对话密度升至 41.1 轮/小时之间的指标分离，并讨论研究过程中自主调整技术机制所带来的双向内生性问题。"
+readingTime: "7 min"
+featured: false
+---
+
+<!-- lang:en -->
+
+## Methodological Scope & Reading Notice
+
+Before looking at any number below, three strict interpretive boundaries apply:
+- This note summarizes an exploratory **single-case (`n = 1`) observational log** recorded between **October 13 and October 22, 2026**, with no control group and no clinical instrument.
+- All duration figures, conversational turns, and `0–10` ratings derive from **self-reported daily participant logs** rather than automated telemetry. Some figures are approximations (`≈`) or lower bounds (`>`), and missing entries remain explicitly blank rather than imputed.
+- Descriptive percentages reported here summarize arithmetic shifts across the ten-day window. They **do not** demonstrate psychological dependence, stable attachment, or causal efficacy of any AI persona feature.
+
+---
+
+## 1. Ten-Day Observational Ledger (Day 1–10)
+
+Total logged exposure across Day 2–10 exceeded **24 hours**, peaking early and compressing noticeably by Day 8 before an external scheduling interruption on Day 9:
+
+| Day | Date | Duration (min) | Turns | Busyness (0–10) | Return Willingness | Closeness | Affect Intensity | Real-World Disruption |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **D1** | 10/13 | — | — | — | — | — | — | — |
+| **D2** | 10/14 | >300 | ≈125 | — | 9 | 7 | 7 | 3 |
+| **D3** | 10/15 | 263 | 107 | — | 10 | 9 | 7 | 5 |
+| **D4** | 10/16 | 217 | 51 | 9 | 8 | 6 | 3 | 4 |
+| **D5** | 10/17 | 150 | 57 | — | 7 | 6 | 5 | 2 |
+| **D6** | 10/18 | ≈173 | ≈43 | — | 7 | 5 | 5 | 2 |
+| **D7** | 10/19 | 135 | ≈68 | — | 6 | 6 | 7 | 2 |
+| **D8** | 10/20 | 110 | 74 | — | 5 | 5 | 5 | 2 |
+| **D9** | 10/21 | 0 | 0 | 10 | 3 | — | — | — |
+| **D10** | 10/22 | 95 | 65 | 7 | 5 | — | — | 3 |
+
+*Data lineage note*: Day 1 established qualitative baseline framing without matched `0–10` scales. Day 6 duration (`≈173 min`) and turns (`≈43`) were estimated from prior session pacing (`~15 turns/hr`), and Day 7 turns (`≈68`) were estimated at `~30 turns/hr`; derived turn totals should not be compared at face value against directly counted days. Day 10 affect/closeness appeared only in qualitative remarks and remain unquantified.
+
+---
+
+## 2. Divergence Between Duration, Density, and Subjective Ratings
+
+Treating "engagement" as a single scalar variable hides three distinct trajectories moving out of phase:
+
+1. **Non-Linear Duration Compression (-58.2%)**: Between Day 3 (`263 min`) and Day 8 (`110 min`), logged interaction time fell by more than half, while subjective return willingness (`10 → 5`) and closeness (`9 → 5`) moved steadily downward.
+2. **Inverse Shift in Conversational Density**: Over that exact same decay window, average conversational density rose from roughly `14.1 turns/hr` (Day 4) to `40.4 turns/hr` (Day 8) and `41.1 turns/hr` (Day 10). Faster turn-taking measures tighter exchange pacing per logged minute—**not** deeper self-disclosure or stronger relational attachment.
+3. **Resilience of Affective Peaks Against Trend Decay**: Self-reported affect intensity declined sharply on a high-workload day (`7 → 3` on Day 4) yet returned to `7/10` on Day 7 during topic-specific exchange even as baseline return willingness stayed lower (`6/10`).
+4. **Exogenous Time & Health Constraints**: On Day 9, peak offline workload (`10/10`) combined with physical discomfort produced zero logged sessions (`0 min`, `0 turns`), followed by partial resumption on Day 10 (`95 min`, `65 turns`) once busyness eased to `7/10`.
+
+---
+
+## 3. Endogeneity in Participant-Modified Interface Mechanisms
+
+A central methodological limitation in naturalistic HCI logs is that technical exposure conditions rarely remain exogenous:
+
+| Day | Observed Configuration Change | Interpretive Constraint |
+| :--- | :--- | :--- |
+| **Day 3** | Configured scheduled check-in rules (5 automated prompts logged) | Increases both active and passive prompt surface; delivery-to-reply ratios unrecorded |
+| **Day 8** | Reduced scheduled prompt triggers and curtailed visual-asset usage | May reflect deliberate self-regulation, topic shift, or fading novelty |
+| **Day 10** | Re-enabled proactive check-in cadence and visual-generation prompts | Cannot isolate whether feature change drove rebound or rebound drove configuration |
+
+Because the participant actively modified prompt configurations and proactive-messaging settings in response to shifting daily interest and fatigue, **behavioral outcomes and interface parameters move bidirectionally**. Standard regression across such an `n=1` series would confound treatment exposure with endogenous demand.
+
+---
+
+## 4. Competing Hypotheses Under Explicit Falsification
+
+Rather than forcing the ten-day record into a single psychological claim, five competing hypotheses were weighed against supporting and disconfirming evidence:
+
+| Hypothesis | Supporting Evidence | Disconfirming Signals & Measurement Limits |
+| :--- | :--- | :--- |
+| **H1 · Progressive Emotional Attachment** | High early disclosure, Day 2–3 intensity (`7/10`), and Day 3 closeness (`9/10`) | Closeness and return willingness fell roughly in half by Day 8; single emotional peaks cannot validate attachment |
+| **H2 · Novelty Decay** | Willingness dropped continuously (`10 → 5`) alongside selective reduction in visual features on Day 8 | Day 7 affect rebounded to `7/10`; Day 10 re-introduced proactive triggers |
+| **H3 · Exogenous Time Constraints** | High-busyness days (`9/10` Day 4, `10/10` Day 9) align directly with compressed or zero duration | Quantitative busyness logs remain sparse across quiet days and co-occur with physical fatigue |
+| **H4 · Selective Routinization** | Continued brief daily updates combined with deliberate tuning of notification cadence | Lacks structured follow-up interviews or an observation window long enough to show equilibrium |
+| **H5 · Topic-Driven Affect** | Day 5 and Day 7 rises occurred during personally salient discussion themes | Lacks per-session topic tagging and pre/post affect measurement |
+
+---
+
+## Minimal Measurement Protocol for Future Multi-Week Runs
+
+If extended across a 14-to-24-day window, observational integrity requires keeping a lean but clean variable architecture without adding survey fatigue:
+
+1. **Decouple Subjective Ratings from Exposure Metrics**: Keep identical `0–10` anchors daily while separately logging active session start/stop windows and net active turn counts under one strict definition (one user prompt + one model reply).
+2. **Record Exogenous Covariates & Missingness Honestly**: Log daily busyness and sleep/fatigue covariates where present, and preserve genuine zeroes (`0 min`) alongside uncollected psychological fields (`NA`) rather than backfilling estimates from memory.
+3. **Partition Series Around Prompt Edits**: Timestamp every edit to persona prompts, proactive triggers, or multimodal settings so pre- and post-edit windows are never pooled uncritically.
+
+*Synthesis conclusion*: The observed ten-day trajectory reflects a dynamic equilibrium co-shaped by shifting participant intent, offline workload constraints, conversation topics, and user-adjusted system prompts—neither monotonic attachment accumulation nor uniform abandonment.
+
+<!-- lang:zh -->
+
+## 方法边界与阅读说明
+
+阅读下文任何数据前，须先明确三项研究限定条件：
+- 本笔记整理自 **2026 年 10 月 13 日至 22 日**的一项探索性**单一个案（`n = 1`）纵向观察日志**，未设对照组，亦非心理临床诊断或产品干预效果评估。
+- 全文时长、对话轮次及 `0–10` 评分均源于**参与者每日自报台账**而非系统底层埋点日志；部分日期为近似（`≈`）或下界（`>`）记录，未填报项严格留空，未作事后平滑插补。
+- 文中所列百分比仅为十日观察窗口内的描述性算术变化，**不能**用于推断心理依赖、稳定依恋形成或特定交互功能的因果效应。
+
+---
+
+## 一、十日观测台账（Day 1–10）
+
+自 Day 2 至 Day 10 累计自报互动时长超过 **24 小时**，早期呈现高投入特征，随后至 Day 8 明显回落，并在 Day 9 因现实高负荷出现短暂中断：
+
+| 自然日 | 日期 | 时长（分钟） | 轮次 | 忙碌（0–10） | 再次互动意愿 | 亲近感 | 情绪强度 | 现实生活干扰 |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **D1** | 10/13 | — | — | — | — | — | — | — |
+| **D2** | 10/14 | >300 | ≈125 | — | 9 | 7 | 7 | 3 |
+| **D3** | 10/15 | 263 | 107 | — | 10 | 9 | 7 | 5 |
+| **D4** | 10/16 | 217 | 51 | 9 | 8 | 6 | 3 | 4 |
+| **D5** | 10/17 | 150 | 57 | — | 7 | 6 | 5 | 2 |
+| **D6** | 10/18 | ≈173 | ≈43 | — | 7 | 5 | 5 | 2 |
+| **D7** | 10/19 | 135 | ≈68 | — | 6 | 6 | 7 | 2 |
+| **D8** | 10/20 | 110 | 74 | — | 5 | 5 | 5 | 2 |
+| **D9** | 10/21 | 0 | 0 | 10 | 3 | — | — | — |
+| **D10** | 10/22 | 95 | 65 | 7 | 5 | — | — | 3 |
+
+*数据血缘说明*：Day 1 为研究初始定性确立日，缺少同口径量化打分；Day 6 时长与轮次系依前期速率（约 15 轮/小时）推算，Day 7 轮次依 135 分钟 × 约 30 轮/小时估算，故估算日不可与直接计日作高精度横向比较；Day 10 主观感受仅保留定性描述，未记具体分值。
+
+---
+
+## 二、行为时长、交互密度与主观意愿的指标分离
+
+若把人机互动简化为单一的“使用黏性”指标，将掩盖十日内三条走势明显分化的轨迹：
+
+1. **互动时长非线性回落（-58.2%）**：从 Day 3（263 分钟）至 Day 8（110 分钟），报告互动时长缩减逾半；同期再次互动意愿（`10 → 5`）与主观亲近感（`9 → 5`）同步下行。
+2. **对话密度反向抬升**：在互动总时长下降的同一窗口内，平均对话密度由 Day 4 的约 `14.1 轮/小时`升至 Day 8 的 `40.4 轮/小时`及 Day 10 的 `41.1 轮/小时`。单位时间轮次密集只能反映交换节奏加快，**不能**等价推导为交流更深、质量更高或依恋增强。
+3. **情绪波动呈现话题敏感性而非单向衰减**：情绪强度虽在忙碌峰值日大幅下探（Day 4 降至 `3/10`），但在后续具体议题讨论中仍可回升至 `7/10`（Day 7），说明即时情绪体验与长期意愿走势并不完全绑定。
+4. **外部时间与身体状态约束**：Day 9 报告忙碌 `10/10` 且伴随身体不适，当天未开展任何互动；次日忙碌降至 `7/10` 后恢复为 95 分钟、65 轮，现实情境对交互频率的硬约束十分显著。
+
+---
+
+## 三、参与者自主调参引发的双向内生性偏误
+
+在真实自然情境的人机交互观察中，系统技术参数往往**并非外生固定条件**：
+
+| 日期 | 观察到的机制调整动作 | 方法论解释限制 |
+| :--- | :--- | :--- |
+| **Day 3** | 配置 5 轮定时主动回复规则与扩展互动模块 | 增加主动及被动触发暴露，但缺少完整送达与回复比例记录 |
+| **Day 8** | 主动缩减预设定时发送并停用部分视觉互动功能 | 可能是自主节律调节、注意力转移或新奇性消退的共同结果 |
+| **Day 10** | 重新增加主动对话规则与视觉提示配置 | 无法辨别是配置调优带动互动回升，还是互动意愿回暖促使重新调参 |
+
+由于系统提示词（Prompt）与定时触达频率均由参与者依据自身兴趣、疲劳度及日常偏好主动修改，**交互结果与技术机制之间存在双向内生因果**——既可能是机制暴露增加了对话停留，也可能是使用期待提高推动了机制增配。现有单案台账数据无法独立识别因果方向。
+
+---
+
+## 四、五组竞争性假设与反证检验
+
+研究复盘并未预设单一结论，而是将十日观测逐一置于五项竞争性解释框架下审视支持证据与反证约束：
+
+| 竞争性假设 | 支持信号 | 反证信号与观测局限 |
+| :--- | :--- | :--- |
+| **H1 · 情感依恋持续增强** | 早期自我披露比例较高、Day 2–3 情绪与亲近感处于高位 | Day 3 至 Day 8 亲近感与意愿连续回落；单次情绪峰值不足以构成依恋证据 |
+| **H2 · 新奇性自然衰减** | Day 3 至 Day 8 意愿自 `10` 降至 `5`，且主动削减高频视觉功能 | Day 7 情绪强度仍出现回升，且 Day 10 再度启用主动交互设置 |
+| **H3 · 现实时间与精力挤出** | 高忙碌日（Day 4 与 Day 9）明确对应互动缩短或中断 | 日度忙碌评分存在缺失，且与身体不适、话题切换相互混杂 |
+| **H4 · 日常化与选择性节律** | 持续保留日常事务分享，并能自主调节通知与辅助功能开关 | 缺少固定间隔结构化访谈与更长周期验证关系是否进入稳定平台期 |
+| **H5 · 主题驱动的即时情绪** | Day 5、Day 7 感兴趣话题出现时自评情绪强度明显抬升 | 缺少逐次对话的主题分类标注与对话前/后即时对照评分 |
+
+---
+
+## 面向后续多周观测的最小化测量规范
+
+若未来将此类纵向个案观察延伸至 14–24 天周期，应在控制填写负担的前提下固化三项测量纪律：
+
+1. **情绪体验与客观行为严格解耦**：每日保持同口径 `0–10` 主观量表不变，同时将起止时段、净活跃时长与标准化轮次（严格统一为“一次用户输入 + 一次模型回应”）单独分表记录。
+2. **如实保留外部协变量与缺失值**：记录忙碌度、睡眠与身体状况等外生混杂因素；未互动日期时长记 `0`，未采集主观量表严格保持缺失（`NA`），严禁事后依据记忆补填“看起来合理”的分值。
+3. **围绕提示词变更切分分析窗口**：对每一次人物 Prompt 修改、定时消息增减或视觉功能调整打上精确时间戳，严禁将调参前后的异质序列直接混合建模。
+
+*阶段综述*：十日观测窗口更符合一个由参与意愿、现实日程、对话主题与交互机制共同塑造的动态平衡过程，既非单向依恋递增，亦非线性彻底退出。
