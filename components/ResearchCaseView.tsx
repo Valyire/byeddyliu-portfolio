@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { ArrowLeft, Compass, ExternalLink } from "lucide-react";
-import { siteConfig, type BilingualText } from "@/config/site";
+import { COW_ARCGIS_URL, siteConfig, type BilingualText } from "@/config/site";
 import { useLanguage } from "./LanguageProvider";
 import { PageFade, ParallaxPhotoBand } from "./EditorialMotion";
 import {
@@ -78,7 +78,8 @@ export function ResearchCaseView({ item }: { item: ResearchCaseItem }) {
   const [activeChapterIdx, setActiveChapterIdx] = useState(0);
   const [showChapterNotes, setShowChapterNotes] = useState(false);
 
-  const hasEmbedUrl = Boolean(siteConfig.arcgisEmbedUrl?.trim());
+  const storyMapUrl = COW_ARCGIS_URL || siteConfig.arcgisEmbedUrl;
+  const hasEmbedUrl = Boolean(storyMapUrl?.trim());
   const chapters = item.arcgisChapters ?? [];
   const activeChapter = chapters[activeChapterIdx] || chapters[0];
 
@@ -325,7 +326,7 @@ export function ResearchCaseView({ item }: { item: ResearchCaseItem }) {
               <div className="space-y-3">
                 <div className="aspect-[16/9] w-full overflow-hidden border border-[var(--hairline)] bg-[#161615]">
                   <iframe
-                    src={siteConfig.arcgisEmbedUrl}
+                    src={storyMapUrl}
                     title={item.title[lang]}
                     className="h-full w-full border-0"
                     allowFullScreen
@@ -334,7 +335,7 @@ export function ResearchCaseView({ item }: { item: ResearchCaseItem }) {
                 </div>
                 <div className="flex justify-end">
                   <a
-                    href={siteConfig.arcgisEmbedUrl}
+                    href={storyMapUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 text-xs text-[#7C2D36] dark:text-[#C05A66] hover:underline"

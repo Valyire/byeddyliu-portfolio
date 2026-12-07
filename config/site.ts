@@ -142,8 +142,9 @@ export const UCIRCLE_GALLERY_IMAGES: GalleryImageItem[] = [
 export const DIPLOSYNC_SCREENSHOTS: GalleryImageItem[] = [];
 
 export const HERO_IMAGE_URL = "/images/editorial/hk-street.jpg";
-export const ARCGIS_EMBED_URL =
+export const COW_ARCGIS_URL =
   "https://storymaps.arcgis.com/stories/56bdb2b46f6f4d4488da74331e7dd6a6";
+export const ARCGIS_EMBED_URL = COW_ARCGIS_URL;
 export const WEB3FORMS_ACCESS_KEY = "YOUR_WEB3FORMS_ACCESS_KEY";
 export const WEB3FORMS_ENDPOINT = "https://api.web3forms.com/submit";
 
@@ -353,19 +354,19 @@ export const siteConfig: SiteConfig = {
       slug: "dheafrica",
       href: "/ventures/dheafrica",
       title: {
-        en: "Brazzaville Medical Supply-Chain Coordination",
-        zh: "刚果（布）布拉柴维尔医疗物资协调",
+        en: "DHEAfrica Medical Supply-Chain Coordination",
+        zh: "DHEAfrica 跨国医疗物资供应链协调",
       },
       domain: { en: "Operations · UC Davis & DHEAfrica", zh: "执行 · UC Davis 与 DHEAfrica" },
       year: "2022–2023",
       summary: {
-        en: "On-site clinic voltage and sterilization assessments in Brazzaville followed by donor reconciliation across UC Davis entities, freight manifests, and destination customs clearance.",
-        zh: "先赴布拉柴维尔实地核查诊所供电与消毒配套，随后统筹加州大学戴维斯分校物资调拨、货运清单与目的港清关。",
+        en: "Community mobilization across UC Davis Brick Seminar, ASUCD, Student Health, AggieSurplus, and local churches alongside Dr. Adelard Lilimo for consolidated medical freight to Congolese clinics.",
+        zh: "继与 Dr. Adelard Lilimo 在戴维斯本地社区结识后，统筹 UC Davis Brick Seminar、ASUCD、校医院、AggieSurplus 与本地教堂资源，完成发往刚果合作医疗机构的集拼货运与清关交付。",
       },
       imageUrl: "",
       caption: {
-        en: "Cross-institutional supply chain between California and Brazzaville.",
-        zh: "戴维斯分校与布拉柴维尔诊所之间的物资交付工作。",
+        en: "Consolidated medical freight coordination between Davis community partners and Congolese medical institutions.",
+        zh: "戴维斯社区与校内多机构联动发往刚果合作医疗机构的物资交付项目。",
       },
     },
   ],
@@ -378,7 +379,7 @@ export const siteConfig: SiteConfig = {
     cvEnUrl: "/docs/Haoyi-Liu-CV-EN.pdf",
     cvZhUrl: "/docs/Haoyi-Liu-CV-ZH.pdf",
   },
-  arcgisEmbedUrl: ARCGIS_EMBED_URL,
+  arcgisEmbedUrl: COW_ARCGIS_URL,
   web3formsAccessKey: WEB3FORMS_ACCESS_KEY,
   web3formsEndpoint: WEB3FORMS_ENDPOINT,
   nav: [
@@ -471,8 +472,8 @@ export const siteConfig: SiteConfig = {
             zh: "DHEAfrica 跨国医疗供应链",
           },
           caption: {
-            en: "UC Davis & Brazzaville clinic execution",
-            zh: "戴维斯分校与刚果布拉柴维尔医疗项目",
+            en: "UC Davis & Congolese clinic freight coordination",
+            zh: "戴维斯多机构协同与刚果医疗物资交付",
           },
         },
       ],

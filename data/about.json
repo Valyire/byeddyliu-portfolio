@@ -12,16 +12,16 @@
   "narrative": {
     "en": [
       "Born in Hangzhou and educated in California and New England, I work on policy analysis, cross-border commercial fieldwork, and empirical research software. Across graduate work at Brown University's Watson Institute, watershed regulatory research in California, and field interviews across the San Francisco Bay Area, my focus has been how formal policy and business models perform under operational constraints.",
-      "Operating between Hangzhou, Hong Kong, Providence, and the Bay Area (alongside a clinical supply-chain assignment in Brazzaville), I maintain independent field studies while developing search-grounded research tools including Diplosync and OSINT Nexus."
+      "Operating between Hangzhou, Hong Kong, Davis, Providence, and the San Francisco Bay Area, I maintain independent field studies while developing search-grounded research tools including Diplosync and OSINT Nexus."
     ],
     "zh": [
       "出生于杭州，先后求学于加州大学戴维斯分校与布朗大学，主要从事公共政策分析、跨境商业田野调研与实证研究工具开发。从布朗大学沃森研究所的防务财政核验、加州海湾三角洲环境监管追踪，到旧金山湾区产业访谈，关注重点集中在制度条文与商业模型在实际运行中的具体约束。",
-      "日常往返于杭州、香港、普罗维登斯与旧金山湾区之间（曾赴刚果布拉柴维尔执行医疗物资一线勘察），在持续开展田野调查的同时，开发维护 Diplosync 与 OSINT Nexus 等研究辅助工具。"
+      "日常往返于杭州、香港、戴维斯、普罗维登斯与旧金山湾区之间，在持续开展田野调查的同时，开发维护 Diplosync 与 OSINT Nexus 等研究辅助工具。"
     ]
   },
   "timeline": {
-    "en": ["Hangzhou", "Davis, CA", "Brazzaville", "Providence, RI", "SF Bay Area", "Hong Kong"],
-    "zh": ["杭州", "加州戴维斯", "布拉柴维尔", "普罗维登斯", "旧金山湾区", "中国香港"]
+    "en": ["Hangzhou", "Davis, CA", "Providence, RI", "SF Bay Area", "Hong Kong"],
+    "zh": ["杭州", "加州戴维斯", "普罗维登斯", "旧金山湾区", "中国香港"]
   },
   "education": [
     {
@@ -126,11 +126,11 @@
         },
         {
           "org": { "en": "International Medical Assistance Initiative (with DHEAfrica)", "zh": "国际医疗物资援助项目（联合 DHEAfrica）" },
-          "role": { "en": "Field Project & Supply-Chain Coordinator", "zh": "实地项目与供应链协调人" },
+          "role": { "en": "Project & Supply-Chain Coordinator", "zh": "项目与供应链协调人" },
           "period": "Dec 2022 – Sep 2023",
           "detail": {
-            "en": "Connected UC Davis partners (ASUCD, Student Health, AggieSurplus) with NGO DHEAfrica, ran on-site clinic infrastructure assessments in Brazzaville, and managed freight manifests and customs clearance.",
-            "zh": "衔接 UC Davis 校内三大机构与 NGO DHEAfrica，亲赴刚果（布）布拉柴维尔开展诊所设备与电压适配勘察，并跟进国际货运清单与清关落地。"
+            "en": "After meeting Dr. Adelard Lilimo at a Davis church gathering, organized campus and community mobilization across UC Davis Brick Seminar, ASUCD, Student Health, AggieSurplus, and local churches to deliver consolidated medical freight to partner Congolese medical institutions.",
+            "zh": "在戴维斯本地教堂聚会结识 Dr. Adelard Lilimo 后，联合 UC Davis Brick Seminar、ASUCD、校医院、AggieSurplus 与本地教堂统筹盈余医疗物资，完成发往刚果合作医疗机构的集拼货运与清关交付。"
           }
         }
       ]

@@ -48,86 +48,22 @@ export function ResearchIndexView() {
         )}
       </header>
 
-      {/* Featured Case Study: Costs of War (Clean Typographic Summary Row) */}
-      {featuredCase && (
-        <section className="py-12 border-b border-[var(--hairline)]">
-          <div className="max-w-3xl space-y-4">
-            <div className="text-xs text-[#7C2D36] dark:text-[#C05A66]">
-              {featuredCase.institution[lang]} · {featuredCase.period}
-            </div>
-            <h2 className="font-editorial text-2xl sm:text-3xl text-[#161615] dark:text-[#EFECE6]">
-              <Link
-                href={`/research/${featuredCase.slug}`}
-                className="hover:text-[#7C2D36] dark:hover:text-[#C05A66] transition-colors"
-              >
-                {featuredCase.title[lang]}
-              </Link>
-            </h2>
-            <p className="text-[15px] leading-[1.75] text-[#6B6862] dark:text-[#9B968E]">
-              {featuredCase.subtitle[lang]}
-            </p>
-            <div className="pt-1">
-              <Link
-                href={`/research/${featuredCase.slug}`}
-                className="text-xs text-[#161615] dark:text-[#EFECE6] underline decoration-[var(--hairline)] underline-offset-4 hover:decoration-[#7C2D36] dark:hover:decoration-[#C05A66] transition-colors"
-              >
-                {lang === "en" ? "Open spatial case study →" : "阅读完整空间研究 →"}
-              </Link>
-            </div>
-          </div>
-        </section>
-      )}
-
-      {/* Selected Monographs & Papers */}
-      <section className="py-16 border-b border-[var(--hairline)]">
-        <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-4 mb-8">
-          <h2 className="font-editorial text-2xl sm:text-3xl text-[#161615] dark:text-[#EFECE6]">
-            {lang === "en"
-              ? "Monographs, Policy Memos & Papers"
-              : "实证专论、政策备忘录与会议研究"}
-          </h2>
-          <Link
-            href="/research/papers"
-            className="text-xs text-[#7C2D36] dark:text-[#C05A66] underline underline-offset-4"
-          >
-            {lang === "en" ? "Full archive" : "全部实证论文档案"}
-          </Link>
-        </div>
-
-        <div className="divide-y divide-[var(--hairline)] border-y border-[var(--hairline)]">
-          {papers.map((paper) => (
-            <Link
-              key={paper.id}
-              href={paper.slug ? `/research/${paper.slug}` : "/research/papers"}
-              className="group py-6 grid grid-cols-1 md:grid-cols-12 gap-3 items-baseline hover:bg-[#ECE8E0]/35 dark:hover:bg-[#1A1917]/40 transition-colors px-2 -mx-2"
-            >
-              <div className="md:col-span-4 text-xs text-[#6B6862] dark:text-[#9B968E]">
-                {paper.year} · {paper.venue[lang]}
-              </div>
-              <div className="md:col-span-8 font-editorial text-xl sm:text-2xl text-[#161615] dark:text-[#EFECE6] group-hover:text-[#7C2D36] dark:group-hover:text-[#C05A66] transition-colors">
-                {paper.title[lang]}
-              </div>
-            </Link>
-          ))}
-        </div>
-      </section>
-
-      {/* Research Agenda — Asymmetric Two-Column Ledger */}
-      <section id="agenda" className="scroll-mt-24 pt-16">
+      {/* Research Agenda — Unified Academic Narrative & Three Pillars */}
+      <section id="agenda" className="scroll-mt-24 py-16 border-b border-[var(--hairline)]">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-          <div className="lg:col-span-4 space-y-3">
+          <div className="lg:col-span-5 space-y-4">
             <p className="text-xs text-[#7C2D36] dark:text-[#C05A66]">
               {overview.agenda.eyebrow[lang]}
             </p>
             <h2 className="font-editorial text-2xl sm:text-3xl text-[#161615] dark:text-[#EFECE6]">
               {overview.agenda.title[lang]}
             </h2>
-            <p className="text-[14.5px] leading-[1.75] text-[#6B6862] dark:text-[#9B968E]">
+            <p className="text-[15px] leading-[1.75] text-[#6B6862] dark:text-[#9B968E]">
               {overview.agenda.intro[lang]}
             </p>
           </div>
 
-          <div className="lg:col-span-8 divide-y divide-[var(--hairline)] border-y border-[var(--hairline)]">
+          <div className="lg:col-span-7 divide-y divide-[var(--hairline)] border-y border-[var(--hairline)]">
             {overview.agenda.pillars.map((pillar) => (
               <div
                 key={pillar.index}
@@ -167,6 +103,70 @@ export function ResearchIndexView() {
               : "加州萨克拉门托-圣华金河口三角洲（Bay-Delta）保护区、关键栖息地与河道治理空间制图。"}
           </figcaption>
         </figure>
+      </section>
+
+      {/* Featured Case Study: Costs of War (Clean Typographic Summary Row) */}
+      {featuredCase && (
+        <section className="py-14 border-b border-[var(--hairline)]">
+          <div className="max-w-3xl space-y-4">
+            <div className="text-xs text-[#7C2D36] dark:text-[#C05A66]">
+              {featuredCase.institution[lang]} · {featuredCase.period}
+            </div>
+            <h2 className="font-editorial text-2xl sm:text-3xl text-[#161615] dark:text-[#EFECE6]">
+              <Link
+                href={`/research/${featuredCase.slug}`}
+                className="hover:text-[#7C2D36] dark:hover:text-[#C05A66] transition-colors"
+              >
+                {featuredCase.title[lang]}
+              </Link>
+            </h2>
+            <p className="text-[15px] leading-[1.75] text-[#6B6862] dark:text-[#9B968E]">
+              {featuredCase.subtitle[lang]}
+            </p>
+            <div className="pt-1">
+              <Link
+                href={`/research/${featuredCase.slug}`}
+                className="text-xs text-[#161615] dark:text-[#EFECE6] underline decoration-[var(--hairline)] underline-offset-4 hover:decoration-[#7C2D36] dark:hover:decoration-[#C05A66] transition-colors"
+              >
+                {lang === "en" ? "Open spatial case study →" : "阅读完整空间研究 →"}
+              </Link>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* Selected Monographs & Papers */}
+      <section className="pt-16">
+        <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-4 mb-8">
+          <h2 className="font-editorial text-2xl sm:text-3xl text-[#161615] dark:text-[#EFECE6]">
+            {lang === "en"
+              ? "Monographs, Policy Memos & Papers"
+              : "实证专论、政策备忘录与会议研究"}
+          </h2>
+          <Link
+            href="/research/papers"
+            className="text-xs text-[#7C2D36] dark:text-[#C05A66] underline underline-offset-4"
+          >
+            {lang === "en" ? "Full archive" : "全部实证论文档案"}
+          </Link>
+        </div>
+
+        <div className="divide-y divide-[var(--hairline)] border-y border-[var(--hairline)]">
+          {papers.map((paper) => (
+            <Link
+              key={paper.id}
+              href={paper.slug ? `/research/${paper.slug}` : "/research/papers"}
+              className="group py-6 grid grid-cols-1 md:grid-cols-12 gap-3 items-baseline hover:bg-[#ECE8E0]/35 dark:hover:bg-[#1A1917]/40 transition-colors px-2 -mx-2"
+            >
+              <div className="md:col-span-4 text-xs text-[#6B6862] dark:text-[#9B968E]">
+                {paper.year} · {paper.venue[lang]}
+              </div>
+              <div className="md:col-span-8 font-editorial text-xl sm:text-2xl text-[#161615] dark:text-[#EFECE6] group-hover:text-[#7C2D36] dark:group-hover:text-[#C05A66] transition-colors">
+                {paper.title[lang]}
+              </div>
+            </Link>
+          ))}
+        </div>
       </section>
     </PageFade>
   );

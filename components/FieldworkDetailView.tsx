@@ -8,6 +8,7 @@ import { useLanguage } from "./LanguageProvider";
 import { PageFade, ParallaxPhotoBand } from "./EditorialMotion";
 import { CaseMetadataBar } from "./EditorialCasePrimitives";
 import { AiBubbleMatrix } from "./AiBubbleMatrix";
+import { PreparedMealSurveyChart } from "./PreparedMealSurveyChart";
 
 export function FieldworkDetailView() {
   const { lang } = useLanguage();
@@ -179,6 +180,9 @@ export function FieldworkDetailView() {
               </p>
             </div>
 
+            {/* Bespoke Visual 2: April 2026 Primary Survey (n = 26) */}
+            <PreparedMealSurveyChart />
+
             {studyB.chartImage && (
               <figure className="my-10 border border-[var(--hairline)] bg-[#ECE8E0]/40 dark:bg-[#1A1917]/60">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -246,6 +250,21 @@ export function FieldworkDetailView() {
                 ))}
               </div>
             </div>
+
+            {/* Bay Area Commercial Dining & Hub-and-Spoke Supply Chain */}
+            {studyB.bayAreaDining && (
+              <div className="my-10 border border-[var(--hairline)] bg-[#ECE8E0]/45 dark:bg-[#1A1917]/60 p-6 sm:p-7 space-y-2.5">
+                <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#7C2D36] dark:text-[#C05A66]">
+                  {studyB.bayAreaDining.label[lang]}
+                </div>
+                <h3 className="font-editorial text-xl text-[#161615] dark:text-[#EFECE6]">
+                  {studyB.bayAreaDining.title[lang]}
+                </h3>
+                <p className="text-[14.5px] leading-[1.75] text-[#6B6862] dark:text-[#9B968E]">
+                  {studyB.bayAreaDining.body[lang]}
+                </p>
+              </div>
+            )}
 
             <div className="max-w-[68ch]">
               <blockquote className="my-8 border-l border-[#7C2D36] dark:border-[#C05A66] pl-5 py-1">

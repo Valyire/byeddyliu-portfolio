@@ -17,8 +17,8 @@
         "zh": "环境治理、绿色基建与跨区域实证政策"
       },
       "intro": {
-        "en": "My work starts from a recurring gap: national legislation looks tidy on paper, yet ecological, industrial, and fiscal outcomes diverge sharply across jurisdictions. I combine R quantitative checking with Esri ArcGIS mapping so evidence stays tied to geography.",
-        "zh": "我的研究大多从同一个现实缝隙出发：全国层面的法规看起来规整清晰，落到具体流域、港口或地方经济中却往往产生截然不同的后果。我习惯用 R 做数据清洗核验，再配合 Esri ArcGIS 把实证重新锚定回地理空间。"
+        "en": "My empirical work examines how public budgets, industrial supply chains, and regulatory institutions shape environmental and socio-economic outcomes across North America and Asia-Pacific. From defense-versus-clean-energy labor multipliers (Brown Watson Institute) and fast-fashion ESG media framing (CSA 2023) to California Bay-Delta habitat governance and China's compressed middle-class formation, I focus on where macro policy designs collide with local institutional realities.",
+        "zh": "我的实证研究关注公共财政、产业供应链与监管制度如何在北美与亚太地区塑造环境及社会经济结果。从联邦国防与清洁能源支出的就业乘数比较（布朗大学沃森研究所）、全球快时尚供应链 ESG 媒体框架（CSA 2023），到加州海湾三角洲生态栖息地治理及中国中产阶层的压缩形成史，我长期追踪宏观政策设计与地方制度现实之间的张力。"
       },
       "pillars": [
         {
@@ -61,23 +61,23 @@
     {
       "slug": "costs-of-war",
       "institution": {
-        "en": "Brown University Watson Institute · Costs of War Project",
-        "zh": "布朗大学沃森国际与公共事务研究所 · 战争代价项目"
+        "en": "Brown University Watson Institute · Costs of War Project (Spring 2025)",
+        "zh": "布朗大学沃森研究所 · 战争代价项目（2025 春季）"
       },
       "role": {
         "en": "Lead Spatial Cartographer & Policy Outreach Coordinator",
         "zh": "空间制图主责人兼华盛顿政策外联协调"
       },
       "title": {
-        "en": "Costs of War: Bridging Academic Research & Policy Makers",
-        "zh": "战争代价项目：万亿级军费实证的政策转化"
+        "en": "The Employment Impacts of Cuts to Federal Spending: Not All Cuts Are Created Equal",
+        "zh": "联邦财政削减的就业效应：并非所有削减都等价"
       },
       "subtitle": {
-        "en": "MPA Policy in Action Capstone (2025) co-authored with Ella Corbett, Sophia Campbell, and Michael Vogel—working alongside Dr. Stephanie Savell, Dr. Heidi Peltier, William D. Hartung, and Dr. David Blanding to adapt >$8T in post-9/11 fiscal findings into an Esri ArcGIS StoryMap, eight policy toolkits, and Capitol Hill outreach.",
-        "zh": "布朗大学 2025 年 MPA 毕业实证项目：我与 Ella Corbett、Sophia Campbell、Michael Vogel 协作，携手项目主任 Dr. Stephanie Savell 及资深学者，把 9/11 以来逾 8 万亿美元战争支出的研究专著转化为三部曲 Esri ArcGIS StoryMap、8 份单页政策工具包与国会山研讨方案。"
+        "en": "MPA Policy in Action Capstone co-authored with Ella Corbett, Sophia Campbell, and Michael Vogel alongside Director Dr. Stephanie Savell and Senior Fellows William D. Hartung (Quincy Institute) & Dr. Heidi Peltier—translating post-9/11 fiscal datasets (> $8T) into a 3-part Esri ArcGIS StoryMap, eight policy toolkits, and a Washington outreach architecture.",
+        "zh": "布朗大学 2025 年春季 MPA 毕业实证项目：协同项目主任 Dr. Stephanie Savell、资深研究员 William D. Hartung（Quincy Institute）与 Dr. Heidi Peltier，并与 Ella Corbett、Sophia Campbell、Michael Vogel 合作，将 9/11 以来逾 8 万亿美元战争财政实证转化为三部曲 Esri ArcGIS StoryMap、8 份政策工具包及华盛顿长期外联数据库。"
       },
       "coverImage": "",
-      "period": "Jan – May 2025",
+      "period": "Spring 2025",
       "location": { "en": "Providence, RI · Washington, D.C.", "zh": "美国罗德岛州普罗维登斯 · 华盛顿特区" },
       "methods": {
         "en": ["Esri ArcGIS StoryMaps", "RStudio (1,500+ Records)", "Excel Audits (500+ Tables)", "Capitol Hill CRM"],
@@ -109,42 +109,42 @@
       },
       "narrative": {
         "context": {
-          "en": "Brown University's Costs of War Project publishes gold-standard research documenting more than $8 trillion in post-9/11 U.S. war outlays, veteran care liabilities, and global human displacement. In January 2025, Dr. Stephanie Savell posed a practical communication problem to our four-person MPA team: these monographs are cited heavily by academics, yet congressional staffers and Washington think-tank aides rarely have time to read a 40-page working paper during appropriations week.",
-          "zh": "布朗大学沃森研究所的 Costs of War 项目长期产出极其扎实的防务财政与战争人道后果研究，记录了自 2001 年以来超过 8 万亿美元的战争拨款、退伍军人长期照护负债及数千万人口流离失所。2025 年 1 月项目启动时，项目主任 Dr. Stephanie Savell 向我们四人硕士团队提出了一个很现实的传播难题：学术论文在学界引用极高，但到了华盛顿国会拨款周，立法幕僚根本没有时间啃完一份 40 页的工作论文。"
+          "en": "Core Empirical Question: Under federal budget reconciliation pressure, cuts to discretionary programs are routinely treated as macroeconomically equivalent. Working alongside Director Dr. Stephanie Savell and Senior Fellows William D. Hartung (Quincy Institute) and Dr. Heidi Peltier, our study compared the domestic labor and economic multipliers generated when federal appropriations shift between defense contracting and civilian public sectors—specifically healthcare, public education, and clean energy infrastructure.",
+          "zh": "核心实证问题：在联邦财政赤字削减压力下，不同门类的政府开支压缩常被宏观上视作等价操作。项目协同项目主任 Dr. Stephanie Savell 及资深研究员 William D. Hartung（Quincy Institute）、Dr. Heidi Peltier，实证比较同等联邦预算在国防军工采购与医疗健康、公共教育、清洁能源基础设施等民用公共部门之间重新配置时所产生的本土就业乘数与经济效应差异。"
         },
         "methodology": {
-          "en": "I focused on two tasks: quantitative verification before design, and building the three-part Esri ArcGIS StoryMap. Before drawing any public visual, we cross-checked 1,500+ R records and 500+ Excel spreadsheets directly against Dr. Heidi Peltier's primary tables and Crawford & Lutz's budget baseline so every footnote stayed 100% auditable. Alongside that, the team drafted eight stylized Policy Toolkits (each fitting a single front/back brief) and built a structured D.C. think-tank and media outreach CRM for our April 28 panel at Watson Institute.",
-          "zh": "在团队分工里，我主要盯两件事：画图之前先把数字对死，以及搭起三部曲 Esri ArcGIS StoryMap。我与队友用 R 语言和 Excel 逐条核对了超过 1,500 条数据记录与 500 余张统计序列，确保 StoryMap 里出现的每一个就业乘数和拨款口径都能 1:1 追溯到 Dr. Heidi Peltier 与 Crawford & Lutz 原著脚注；同时团队合力产出了 8 份可直接发给幕僚的一页纸政策工具包，并为 4 月 28 日的沃森专题研讨会搭建了华盛顿智库与媒体外联库。"
+          "en": "1:1 Verification & Non-Partisan Rigor: Before producing any public visual or policy brief, the team processed 1,500+ records in R and audited 500+ empirical Excel tables line by line against Dr. Heidi Peltier's underlying economic series and Crawford & Lutz's >$8T post-9/11 war-outlay baseline. For the one-page Capitol Hill Policy Brief, subjective advocacy prose was systematically stripped in favor of audited axis footnotes and source attributions so the document could retain bipartisan analytical credibility in Washington, D.C.",
+          "zh": "1:1 数据校验与无党派严谨性：在绘制任何公开图表或制作政策简报前，团队在 R 中清洗比对了逾 1,500 条原始记录，并对逾 500 份 Excel 统计表进行逐行 1:1 校验，确保所有指标完整追溯至 Dr. Heidi Peltier 的实证序列与 Crawford & Lutz 逾 8 万亿美元战争成本基准。面向华盛顿立法受众的 1 页国会山政策简报刻意剔除所有主观评论修饰，仅保留可核验的统计口径与原始脚注，以维持非党派研究公信力。"
         },
         "findings": {
-          "en": "Two structural patterns drove the final narrative. First, defense contracting creates significantly fewer domestic jobs per federal billion than equivalent spending in healthcare, education, or clean energy infrastructure—making discretionary budget trade-offs tangible for district-level staffers. Second, moving from 40-page PDFs to modular one-pagers (covering 2001 AUMF reach across 22+ countries and 38M–60M displaced civilians) plus a permanent cloud StoryMap gave faculty findings an evergreen shelf life past a single panel date.",
-          "zh": "整理完数据和外联反馈，两个发现最为关键。第一，按每十亿美元联邦预算能带动的美国本土就业数对比，国防军工订单显著低于医疗照护、教育或清洁能源基建——把抽象的预算博弈换算成选区就业账之后，政策讨论立刻变得具体；第二，把专著压缩为单页政策工具包（例如 2001 年 AUMF 法案覆盖的 22+ 国家及 3,800 万至 6,000 万流离人口专页）并搭配常驻云端的 ArcGIS StoryMap，让学术成果能在单场研讨会结束很久之后继续被引用。"
+          "en": "3-Part Esri ArcGIS StoryMap Architecture: We structured the public spatial narrative into three interactive parts anchored from a direct cover-page index—(Part I) Federal Budget Allocation across defense baselines and post-9/11 outlays; (Part II) Sectoral Job Multipliers contrasting clean energy, healthcare, and education against Pentagon procurement; and (Part III) Fiscal Deficit-Reduction Pathways showing how sectoral reallocation alters long-run employment resilience.",
+          "zh": "三部曲 Esri ArcGIS StoryMap 空间叙事架构：公开版空间叙事设置封面快速索引并划分为三个递进章节——第一部分拆解五角大楼基准预算与后 9/11 战争支出的联邦分配结构；第二部分直观对照清洁能源、医疗、教育与国防采购的单位预算就业乘数；第三部分则对比不同联邦赤字削减与部门再配置路径下的长期宏观就业影响。"
         },
         "reflection": {
-          "en": "Auditing someone else's longitudinal tables is slow, unglamorous work—catching a mismatched fiscal-year footnote takes an afternoon nobody sees. Yet in Washington policy translation, one sloppy chart sinks ten solid paragraphs; getting the mundane R verification right was the whole foundation.",
-          "zh": "对着别人跨年代统计表做 1:1 校验并不风光——为了核准某一个财年与自然年的口径差异，往往要耗掉一整个没人看见的下午。但面对最挑剔的政策幕僚时，一张算错分母的图足以毁掉十段漂亮论述；先把枯燥的 R 校验做实，后面的传播才立得住。"
+          "en": "Institutional Pivot: When the originally scheduled April 28 symposium at Watson Institute was deferred to early fall, the team led an immediate operational pivot—shifting deliverables away from single-day event collateral toward an evergreen digital outreach toolkit (eight modular one-pagers, the cloud StoryMap, and a centralized Washington think-tank and policy-media CRM) so faculty findings stayed actionable across upcoming appropriations cycles.",
+          "zh": "制度转轨与长期外联：原定于 4 月 28 日举办的沃森研究所专题研讨会推迟至初秋后，团队迅速主导了交付方案的制度性调整——将原本服务单场线下活动的材料转向永久可检索的数字外联工具包（8 份模块化单页工具包、云端 StoryMap 及华盛顿智库/政策媒体 CRM 数据库），保证研究成果在后续拨款周期中持续发挥政策参考效用。"
         }
       },
       "methodologySteps": [
         {
-          "title": { "en": "1:1 R & Excel Table Audits", "zh": "1,500+ R 记录与表格逐条校验" },
+          "title": { "en": "1:1 R & Excel Table Audits", "zh": "1,500+ R 记录与 500+ 表格 1:1 校验" },
           "detail": {
-            "en": "Verified federal budget baselines and jobs-per-dollar multipliers against Dr. Heidi Peltier's empirical series before scripting visuals.",
-            "zh": "围绕联邦军费拆分口径与就业乘数，逐行交叉核验 Dr. Heidi Peltier 原始研究表格与脚注来源。"
+            "en": "Audited federal budget baselines and jobs-per-dollar multipliers against Dr. Heidi Peltier's empirical tables while removing subjective commentary.",
+            "zh": "逐表核验 Dr. Heidi Peltier 联邦支出就业乘数与财政基准口径，并剔除一切主观倡导措辞。"
           }
         },
         {
-          "title": { "en": "3-Part Esri ArcGIS StoryMap", "zh": "三部曲 Esri ArcGIS 空间叙事" },
+          "title": { "en": "3-Part Esri ArcGIS StoryMap", "zh": "三部曲 Esri ArcGIS StoryMap 构建" },
           "detail": {
-            "en": "Structured cover-page quick links across Budget Distribution, Employment Multipliers, and Deficit Tradeoff scenarios.",
-            "zh": "围绕“联邦预算分布—就业效应对比—赤字再配置”构建三章节交互叙事并在封面设置直达索引。"
+            "en": "Built integrated cover navigation across Federal Budget Allocation, Sectoral Job Multipliers, and Deficit-Reduction Pathways.",
+            "zh": "围绕联邦预算分布、分部门就业乘数与赤字削减路径搭建封面直达式三章节空间叙事。"
           }
         },
         {
-          "title": { "en": "8 Policy Toolkits & April Panel", "zh": "8 份政策工具包与智库研讨落地" },
+          "title": { "en": "Permanent Digital Toolkit & D.C. CRM", "zh": "长期数字工具包与华盛顿外联 CRM 转型" },
           "detail": {
-            "en": "Distilled war costs, post-9/11 displacement, and 2001 AUMF reach into one-pagers paired with a 90-minute panel on April 28, 2025.",
-            "zh": "产出涵盖战争流离、2001 AUMF 全球足迹等主题的 8 份单页简报，并配合 2025 年 4 月 28 日华盛顿外联对谈。"
+            "en": "Following deferral of the April 28 symposium to early fall, consolidated 8 Policy Toolkits and a Washington think-tank/media CRM for durable outreach.",
+            "zh": "在 4 月 28 日研讨会推迟至初秋后，将 8 份专题工具包与华盛顿智库及媒体 CRM 整合为长效数字传播方案。"
           }
         }
       ],
@@ -170,15 +170,15 @@
         {
           "label": { "en": "Collaborators & Faculty", "zh": "合作者与项目学者" },
           "text": {
-            "en": "Co-authored with Ella Corbett, Sophia Campbell, and Michael Vogel alongside Dr. Stephanie Savell, Dr. Heidi Peltier, William D. Hartung, and Dr. David Blanding.",
-            "zh": "与 Ella Corbett、Sophia Campbell、Michael Vogel 共同完成，协同 Dr. Stephanie Savell、Dr. Heidi Peltier、William D. Hartung 与 Dr. David Blanding。"
+            "en": "Co-authored with Ella Corbett, Sophia Campbell, and Michael Vogel alongside Director Dr. Stephanie Savell and Senior Fellows William D. Hartung (Quincy Institute) & Dr. Heidi Peltier.",
+            "zh": "与 Ella Corbett、Sophia Campbell、Michael Vogel 共同完成，协同项目主任 Dr. Stephanie Savell 及资深研究员 William D. Hartung（Quincy Institute）、Dr. Heidi Peltier。"
           }
         },
         {
-          "label": { "en": "Project Context & Pivot", "zh": "背景与中途调整" },
+          "label": { "en": "Institutional Pivot", "zh": "制度转轨与长效交付" },
           "text": {
-            "en": "Founded at Brown in 2010 (tracking >$8T & >900,000 deaths). When an early in-person event shifted mid-semester and Watson transitioned to a centralized outreach CRM, we pivoted to modular 1-pagers built on three goals: brand awareness, broad accessibility, and a demilitarization lens.",
-            "zh": "Costs of War 始于 2010 年，记录逾 8 万亿美元支出与逾 90 万死亡代价。项目中期因活动改期及研究所启用集中化数据库，团队迅速将交付重点转向以“提升认知、降低门槛、去军事化视角”为核心的模块化政策工具包。"
+            "en": "When the April 28 symposium was deferred to early fall, the team shifted focus toward permanent digital outreach assets and a centralized D.C. think-tank and media CRM.",
+            "zh": "原定 4 月 28 日举办的线下研讨会推迟至初秋后，团队将交付重心全面转向永久在线数字工具包与华盛顿智库及媒体 CRM 数据库。"
           }
         },
         {
@@ -901,8 +901,8 @@
         "zh": "布朗大学沃森研究所 · MPA 毕业实证项目"
       },
       "title": {
-        "en": "Costs of War: Bridging Academic Policy Production & Decision Makers",
-        "zh": "战争代价项目：连接学术研究与公共政策决策者"
+        "en": "The Employment Impacts of Cuts to Federal Spending: Not All Cuts Are Created Equal",
+        "zh": "联邦财政削减的就业效应：并非所有削减都等价"
       },
       "abstract": {
         "en": "Three-pronged outreach architecture translating >$8T in post-9/11 fiscal datasets (1,500+ R records, 500+ Excel series) into a 3-part Esri ArcGIS StoryMap, 8 policy toolkits, and a Capitol Hill Policy Brief.",

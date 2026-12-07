@@ -86,6 +86,20 @@
         }
       }
     ],
+    "bayAreaDining": {
+      "label": {
+        "en": "Companion Supply-Chain Note · Bay Area Commercial Dining",
+        "zh": "补充观察 · 湾区商业餐饮与中心厨房供应链"
+      },
+      "title": {
+        "en": "The $19/hr Labor Floor, 35% Cost Threshold & Hub-and-Spoke Kitchens",
+        "zh": "$19/小时用工底线、35% 人力阈值与“中心厨房 + 轻前端”模式"
+      },
+      "body": {
+        "en": "Parallel store-level observations across Bay Area commercial corridors confirm the same cost geometry forcing prepared meals forward. A near-$19/hr entry labor floor routinely pushes full-service kitchens past a 35% labor-cost ratio. Mature restaurant groups increasingly respond with a Hub-and-Spoke architecture—concentrating heavy prep in industrial central kitchens across Sunnyvale and Mountain View to supply compact assembly storefronts in high-rent Palo Alto and San Francisco FiDi—producing a K-shaped split between high-touch social dining and high-efficiency prepared takeaway.",
+        "zh": "在旧金山湾区商圈开展门店观测时，能够观察到驱动便捷正餐渗透的同一组成本力学：接近 $19/小时的一线人力底线往往将传统堂食厨房的人力成本占比推高至 35% 以上。成熟连锁餐饮由此普遍转向 Hub-and-Spoke 枢纽放射架构——将洗切烹调等重工序收口至桑尼维尔（Sunnyvale）与山景城（Mountain View）的工业级中心厨房，再向帕罗奥图（Palo Alto）与旧金山金融区（FiDi）的高租金轻前端门店配送组装，直接造就了高频社交正餐与高效率外带便餐之间的“K 型分化”。"
+      }
+    },
     "pullQuote": {
       "text": {
         "en": "Thirty-nine out of forty-one balance sheets worked like pass-through valves: capital arrived from VCs and infra backers, paid token invoices, and left little operating surplus behind.",
@@ -121,12 +135,12 @@
       "zh": "北美预制餐与包装食品 GTM：四家头部品牌实测"
     },
     "scope": {
-      "en": "4 Leading Brands Tested (incl. CookUnity & HelloFresh)",
-      "zh": "4 家头部品牌实测（含 CookUnity、HelloFresh 等）"
+      "en": "April 2026 Survey (n = 26) · 4 Brands Tested · Bay Area Supply-Chain Notes",
+      "zh": "2026 年 4 月一手问卷 (n = 26) · 4 品牌实测 · 湾区餐饮供应链记录"
     },
     "context": {
-      "en": "When Asian packaged-food operators evaluate North American market entry, desk reports typically focus on aggregate addressable demand rather than cold-chain physics inside retail distribution. Alongside supply-chain research for prospective entrants, I ordered, stored, and tested four leading North American prepared-meal services—including CookUnity and HelloFresh—across three operational criteria: reheated moisture retention, culinary development relative to East Asian retail standards, and friction built into weekly subscription billing.",
-      "zh": "国内预包装食品品牌评估北美市场时，常见方案通常只测算宏观体量，较少在终端零售温区与家用复热条件下测试物性表现。在协助出海品牌做北美货架对标期间，我独立采购并连续实测了包含 CookUnity、HelloFresh 在内的四家北美头部预制餐品牌，重点记录三项实际制约：冷链加热后的水分塌缩、风味研发代差以及周度自动订阅造成的购买阻力。"
+      "en": "When Asian packaged-food operators evaluate North American market entry, desk reports typically focus on aggregate addressable demand rather than cold-chain physics inside retail distribution or unit conversion constraints. Combining an April 2026 primary consumer survey (n = 26; 21 buyers [80.8%] and 5 non-buyers [19.2%]), hands-on product tests across four prepared-meal brands (including CookUnity and HelloFresh), and Bay Area commercial restaurant floor observations, this study isolates why existing incumbents miss repeatable urban demand.",
+      "zh": "国内预包装食品品牌评估北美市场时，常见方案多测算宏观体量，较少核验终端温区复热物性或真实购买门槛。结合 2026 年 4 月开展的一手消费者问卷（n = 26；含 21 位已购用户 [80.8%] 与 5 位未购受访者 [19.2%]）、包含 CookUnity 与 HelloFresh 在内的四家北美品牌家庭实测，以及旧金山湾区商业餐饮门店铺位观测，本研究拆解既有供给在产品物性与结构化履约上的核心断层。"
     },
     "chartImage": "/images/ventures/na-prepared-meals-benchmark.jpg",
     "chartCaption": {
@@ -177,6 +191,20 @@
         }
       }
     ],
+    "bayAreaDining": {
+      "label": {
+        "en": "Companion Supply-Chain Note · Bay Area Commercial Dining",
+        "zh": "补充观察 · 湾区商业餐饮与中心厨房供应链"
+      },
+      "title": {
+        "en": "The $19/hr Labor Floor, 35% Cost Threshold & Hub-and-Spoke Kitchens",
+        "zh": "$19/小时用工底线、35% 人力阈值与“中心厨房 + 轻前端”模式"
+      },
+      "body": {
+        "en": "Parallel store-level observations across Bay Area commercial corridors confirm the same cost geometry forcing prepared meals forward. A near-$19/hr entry labor floor routinely pushes full-service kitchens past a 35% labor-cost ratio. Mature restaurant groups increasingly respond with a Hub-and-Spoke architecture—concentrating heavy prep in industrial central kitchens across Sunnyvale and Mountain View to supply compact assembly storefronts in high-rent Palo Alto and San Francisco FiDi—producing a K-shaped split between high-touch social dining and high-efficiency prepared takeaway.",
+        "zh": "在旧金山湾区商圈开展门店观测时，能够观察到驱动便捷正餐渗透的同一组成本力学：接近 $19/小时的一线人力底线往往将传统堂食厨房的人力成本占比推高至 35% 以上。成熟连锁餐饮由此普遍转向 Hub-and-Spoke 枢纽放射架构——将洗切烹调等重工序收口至桑尼维尔（Sunnyvale）与山景城（Mountain View）的工业级中心厨房，再向帕罗奥图（Palo Alto）与旧金山金融区（FiDi）的高租金轻前端门店配送组装，直接造就了高频社交正餐与高效率外带便餐之间的“K 型分化”。"
+      }
+    },
     "pullQuote": {
       "text": {
         "en": "North American meal-prep is constrained less by household demand than by stalled product engineering: dehydrated frozen starch, dated sauce profiles, and mandatory weekly subscriptions.",
@@ -194,6 +222,13 @@
         "text": {
           "en": "Four leading North American meal services including CookUnity (chilled) and HelloFresh (kit/prepared), tested in home kitchen conditions.",
           "zh": "涵盖 CookUnity（冷藏熟食）与 HelloFresh（配菜与便捷餐）在内的四家北美头部品牌家用厨房实测。"
+        }
+      },
+      {
+        "label": { "en": "Primary Survey (n = 26)", "zh": "一手问卷样本（n = 26）" },
+        "text": {
+          "en": "April 2026 consumer study: 21 buyers (80.8%) and 5 non-buyers (19.2%) across North American Asian/urban households.",
+          "zh": "2026 年 4 月消费者调查：覆盖 21 位已购用户（80.8%）与 5 位未购用户（19.2%）。"
         }
       },
       {
