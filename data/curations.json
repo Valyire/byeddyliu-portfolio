@@ -3,11 +3,11 @@
     "eyebrow": { "en": "Curations & Marginalia", "zh": "阅读框架、艺术观察与策略笔记" },
     "title": {
       "en": "Curations & Marginalia",
-      "zh": "阅读书架、艺术观察与系统思考"
+      "zh": "阅读书架、博物馆空间与策略笔记"
     },
     "subtitle": {
-      "en": "A quiet index organized into three working shelves: analytical reading frameworks, spatial exhibition notes, and decision-making models.",
-      "zh": "以克制的三组书架档案，安放实证分析书单、艺术史与展厅空间观察以及长期跟踪的决策模型。"
+      "en": "Four intellectual anchors arranged across three shelves: carbon lock-in and urban form, LSE Review of Books watchlists, museum spatial notes, and constraint-based decision modeling.",
+      "zh": "以三组书架线索梳理四项长期阅读与观察重点：碳锁定与城市公路形态、LSE Review of Books 书评追踪、美术馆空间尺度，以及约束条件下的博弈决策模型。"
     }
   },
   "shelves": [
@@ -16,64 +16,42 @@
       "index": "01",
       "title": { "en": "Reading & Frameworks", "zh": "阅读与分析框架" },
       "intro": {
-        "en": "Analytical texts, critical book reviews, and quantitative-display classics guiding my approach to political economy, carbon lock-in, and institutional inertia.",
-        "zh": "支撑政治经济学、能源制度锁定及信息视觉表达的核心书目与评论索引。"
+        "en": "Political economy, historical sociology of fossil infrastructure, and empirical methodology watchlists.",
+        "zh": "聚焦碳锁定政治经济学、社会科学因果实证方法与制度分析的核心书目。"
       },
       "items": [
         {
           "title": {
-            "en": "Fossil Capital — Andreas Malm",
-            "zh": "《化石资本》（Fossil Capital）— Andreas Malm"
+            "en": "Carbon Lock-in & Urban Form — Fossil Capital (Andreas Malm, 2016)",
+            "zh": "碳锁定与城市形态 —《化石资本》（Andreas Malm, 2016）"
           },
           "note": {
-            "en": "Essential historical frame for carbon lock-in and path dependence—explaining why industrial transitions stall not for lack of cheaper renewables alone, but because fixed infrastructure and labor-discipline politics anchor fossil investment.",
-            "zh": "理解“碳锁定”（Carbon Lock-in）与能源转型路径依赖的关键著作：工业能源切换之所以迟缓，并不纯粹源自技术成本，更因为固定资产沉淀与劳工组织逻辑深嵌于化石能源基础设施之中。"
+            "en": "Comparing Malm's account of fossil path dependence with highway geography: U.S. interstate freeways bisecting urban cores—locking in private car dependency and fragmented transit—versus Chinese expressways skirting urban perimeters to preserve high-density transit corridors and walkability.",
+            "zh": "将 Andreas Malm 的碳锁定政治经济学对照城市公路地理：美国州际高速公路穿刺城市核心区导致私人汽车路径锁定，而中国城市快速路与高速网络大多绕行外围，从而在城区内保留了高密度公共交通与步行尺度。"
           },
-          "tag": { "en": "Energy & Climate", "zh": "能源转型与锁定" }
+          "tag": { "en": "Carbon Lock-in & Urbanism", "zh": "能源与城市空间" }
         },
         {
           "title": {
-            "en": "LSE Review of Books · Political Economy Watchlist",
-            "zh": "LSE Review of Books · 政治经济学与制度书评追踪"
+            "en": "LSE Review of Books Watchlist",
+            "zh": "LSE Review of Books 学术书评追踪清单"
           },
           "note": {
-            "en": "Ongoing working shelf following LSE Review of Books dispatches on industrial policy, welfare-state fiscal constraints, developmental governance, and post-neoliberal state capacity.",
-            "zh": "长期跟踪 LSE Review of Books 在产业政策、财政约束、发展型国家与监管能力重建领域的学者书评清单。"
+            "en": "Ongoing reading list tracking methodological and political-economy monographs reviewed in LSE Review of Books, anchored by Causal Processes and their Warrant, Analog Labor in a Digital World, and Economy of Traces.",
+            "zh": "持续追踪 LSE Review of Books 政治经济学与研究方法专著书评，近期重点精读三部作品：《Causal Processes and their Warrant》（因果过程及其实证理据）、《Analog Labor in a Digital World》（数字世界中的模拟劳动）与《Economy of Traces》（痕迹经济）。"
           },
-          "tag": { "en": "Political Economy", "zh": "政治经济学书评" }
+          "tag": { "en": "Political Economy & Methods", "zh": "政治经济学书评" }
         },
         {
           "title": {
-            "en": "Seeing Like a State — James C. Scott",
-            "zh": "《国家的视角》（Seeing Like a State）— James C. Scott"
+            "en": "Seeing Like a State — James C. Scott & Quantitative Clarity (Edward Tufte)",
+            "zh": "《国家的视角》与定量视觉表达"
           },
           "note": {
-            "en": "The clearest explanation for why top-down standardization fails whenever statutory legibility erases local practical knowledge (mētis).",
-            "zh": "看清自上而下的统一化规划为何常在抹平地方实践智慧（Mētis）之后产生系统性偏差。"
+            "en": "Keeping Scott's critique of top-down legibility alongside Tufte's data-ink discipline: every statutory map or fiscal table hides what it leaves out.",
+            "zh": "结合 James Scott 对顶层“清晰化规划”失真的剖析与 Edward Tufte 的数据墨水原则：任何统计图表与地图都取决于它决定省略什么。"
           },
-          "tag": { "en": "Governance", "zh": "制度研究" }
-        },
-        {
-          "title": {
-            "en": "The Visual Display of Quantitative Information — Edward R. Tufte",
-            "zh": "《定量信息的视觉展示》— Edward R. Tufte"
-          },
-          "note": {
-            "en": "Taught me to strip drop shadows, decorative gradients, and chartjunk out of policy briefs so audited evidence carries its own weight.",
-            "zh": "在政策图表制作中严格削减阴影、渐变与冗余修饰，让可核验数据本身承担叙事分量。"
-          },
-          "tag": { "en": "Information Craft", "zh": "视觉叙事" }
-        },
-        {
-          "title": {
-            "en": "The Power Broker — Robert A. Caro",
-            "zh": "《权力掮客》（The Power Broker）— Robert A. Caro"
-          },
-          "note": {
-            "en": "Shows how bridge authorities, bond covenants, and quiet statutory clauses reshape urban geography more durably than legislative speeches.",
-            "zh": "精准拆解公共工程局、债券契约与立法附则如何在数十年尺度上改写真实城市地理与财政格局。"
-          },
-          "tag": { "en": "Infrastructure", "zh": "城市与基建" }
+          "tag": { "en": "Methodology", "zh": "方法论准则" }
         }
       ]
     },
@@ -82,53 +60,42 @@
       "index": "02",
       "title": { "en": "Art & Spatial Notes", "zh": "艺术与空间笔记" },
       "intro": {
-        "en": "Drawing on History & Art Management training at UC Davis—examining how wall intervals, curated daylight, and visual pacing structure attention across galleries and archival print.",
-        "zh": "延续自加州大学戴维斯分校历史与艺术管理（History & Art Management）辅修训练：观察展厅间距、天光调度与平面节奏如何安置注意力。"
+        "en": "Reflections from History & Art Management training across Boston museum rooms, New York civic libraries, and Hong Kong public architecture.",
+        "zh": "延续 UC Davis 历史与艺术管理辅修训练：观察波士顿美术馆集群、纽约图书馆建筑与香港公共空间的尺度与节奏。"
       },
       "items": [
         {
           "title": {
-            "en": "History & Art Management · Exhibition Pacing & Archival Display Slots",
-            "zh": "艺术管理与展陈设计 · 展厅节奏与视觉留白档案槽位"
+            "en": "Museum Spaces & Slow Urbanism — Boston Museums",
+            "zh": "博物馆空间与慢城市主义 — 波士顿三大美术馆观察"
           },
           "note": {
-            "en": "Ongoing curatorial notes tracking wall density, label hierarchy, and visitor circulation across institutional galleries—evaluating when sparse hanging allows complex historical objects to register cleanly.",
-            "zh": "持续记录机构美术馆中的墙面密度、展签文字层级与动线设计——考察克制留白与恰当视距如何让历史器物免于被解释文字淹没。"
+            "en": "Comparing exhibition pacing across Boston's Museum of Fine Arts (MFA), the Institute of Contemporary Art (ICA) along the harborfront, and the intimate courtyard rhythm of the Isabella Stewart Gardner Museum—tracing how wall intervals and natural daylight slow visual attention.",
+            "zh": "对照波士顿美术馆（MFA）、波士顿当代艺术学院（ICA）滨海通透展厅以及伊莎贝拉·斯图尔特·加德纳博物馆庭院内敛回廊：考察建筑天光与墙面留白如何主动放慢城市步行与观看节奏。"
           },
-          "tag": { "en": "Curatorial Study", "zh": "策展与展陈" }
+          "tag": { "en": "Museum Pacing · Boston", "zh": "展陈空间 · 波士顿" }
         },
         {
           "title": {
-            "en": "RISD Museum & Negative-Space Display",
-            "zh": "罗德岛设计学院美术馆：墙面间隔与观展呼吸"
+            "en": "New York Library Architecture & Public Reading Rooms",
+            "zh": "纽约公共图书馆建筑与沉默阅读室的尺度秩序"
           },
           "note": {
-            "en": "Walking between Providence galleries demonstrates how generous wall intervals quiet the eye—a proportion that carries directly into page margins and hairline rules.",
-            "zh": "在普罗维登斯展厅走动能够直观体会克制留白对阅读节奏的安定作用，这一比例也直接延续到了网页与图表排版准则中。"
+            "en": "Examining how civic reading-room geometry, timber shelving, and filtered clerestory windows anchor unhurried archival concentration amidst Manhattan density.",
+            "zh": "在高密度曼哈顿都市肌理中，公共阅览室的木构书架、层高比例与高窗天光如何为长时档案研读提供稳定的视觉与心理边界。"
           },
-          "tag": { "en": "Curatorial Pacing", "zh": "空间比例" }
+          "tag": { "en": "Civic Architecture · NY", "zh": "图书馆建筑 · 纽约" }
         },
         {
           "title": {
-            "en": "East Asian Ink Landscapes & Cartographic Perspective",
-            "zh": "东亚山水手卷里的散点透视与地图叙事"
+            "en": "Hong Kong Public Spaces & Vertical Urban Transitions",
+            "zh": "香港公共空间与高密度立体步行的微尺度缓冲"
           },
           "note": {
-            "en": "Scroll painting rejects a fixed single camera in favor of shifting vantage points—structurally closer to multi-scale ArcGIS storytelling than linear perspective.",
-            "zh": "传统手卷不将观者固定于单点视锥，而是随目光推进切换比例尺与景深；多尺度 ArcGIS 空间叙事共享这一组织结构。"
+            "en": "Observing how M+ Victoria Harbour galleries, elevated footbridges, and pocket street plazas negotiate extreme vertical density without losing human-scale transitions.",
+            "zh": "观察香港 M+ 维港展区、空中连廊与街头口袋空间如何在高强度立体开发密度下维持行人与城市界面之间的呼吸过渡。"
           },
-          "tag": { "en": "Art History", "zh": "艺术史" }
-        },
-        {
-          "title": {
-            "en": "M+ Hong Kong · Concrete & Harbor Daylight",
-            "zh": "香港 M+ 博物馆：清水混凝土与维港天光"
-          },
-          "note": {
-            "en": "Heavy concrete volumes softened by filtered Victoria Harbour light, situating postwar Asian visual culture inside an unhurried institutional frame.",
-            "zh": "厚重的清水混凝土体量借过滤后的维港天光柔化，将战后东亚视觉与工业设计置于沉稳、自洽的公共空间框架内。"
-          },
-          "tag": { "en": "Architecture", "zh": "建筑与城市" }
+          "tag": { "en": "Public Space · Hong Kong", "zh": "公共空间 · 香港" }
         }
       ]
     },
@@ -137,20 +104,20 @@
       "index": "03",
       "title": { "en": "Systems & Strategy", "zh": "系统与策略笔记" },
       "intro": {
-        "en": "Decision models and empirical governance puzzles recurring across motorsport telemetry, regulatory fieldwork, and longitudinal measurement.",
-        "zh": "F1 策略建模、生态监管对比与纵向数据测量中反复遇到的决策约束。"
+        "en": "Applied game theory under tight operational constraints, paired with ongoing governance and longitudinal HCI notes.",
+        "zh": "聚焦高约束实时系统中的比较博弈推演、跨流域监管比较及纵向人机测量方法边界。"
       },
       "items": [
         {
           "title": {
-            "en": "Formula 1 Race Strategy & Pre-Committed Decision Modeling",
-            "zh": "F1 比赛进站策略与预设条件博弈建模"
+            "en": "Constraint-Based Strategy — Formula 1 Pit-Wall Game Theory",
+            "zh": "约束下的策略博弈 — F1 围场进站决策树建模"
           },
           "note": {
-            "en": "Modeling pit-wall strategy across undercut windows, tire degradation curves, traffic gaps, and safety-car probabilities highlights why pre-committed trigger trees outperform improvised mid-race calls under time pressure.",
-            "zh": "针对轮胎衰减斜率、净空交通窗口、Undercut 效应及安全车介入概率做条件概率树推演：在高压实时博弈里，赛前预设触发阈值几乎总能胜过临场直觉改口。"
+            "en": "Applying comparative game theory (Nash equilibrium, dominant strategies) alongside tire-degradation slopes, pit-loss deltas, and safety-car probabilities to Formula 1 pit-wall decision modeling under irreducible uncertainty.",
+            "zh": "将比较博弈论（纳什均衡与占优策略）结合轮胎衰减斜率、进站时间损失（Pit-loss）及安全车概率分布，用于建模实时 F1 进站窗口（Undercut/Overcut）下的多方最优反应。"
           },
-          "tag": { "en": "Decision Modeling", "zh": "策略建模" }
+          "tag": { "en": "Game Theory · F1", "zh": "博弈论 · F1 策略" }
         },
         {
           "title": {
@@ -158,32 +125,21 @@
             "zh": "适度准入验证对社区信号密度的维持"
           },
           "note": {
-            "en": "Zero-friction open channels rapidly accumulate automated solicitation noise. Requiring verifiable institutional credentials at entry slows early growth while preserving long-run information signal.",
-            "zh": "无门槛开放信道往往迅速积聚推广噪声；在入口设置低摩擦但可核验的资格约束，能有效保护长期信息密度。"
+            "en": "Requiring verifiable institutional credentials at entry slows early signup velocity slightly while insulating structured discussions against automated noise.",
+            "zh": "在社区入口设置低摩擦但可核验的资格门槛，虽微幅放缓前期增速，但能有效隔绝自动化营销噪声，维持长期信息密度。"
           },
           "tag": { "en": "Mechanism Design", "zh": "机制设计" }
         },
         {
           "title": {
-            "en": "Delta Smelt vs. Rio Grande Silvery Minnow · Comparative Implementation",
-            "zh": "加州 Delta Smelt 与新墨西哥 Rio Grande Silvery Minnow 保护机制对比"
+            "en": "Delta Smelt vs. Rio Grande Silvery Minnow & Oeahc HCI Log",
+            "zh": "跨流域物种治理比较与 Oeahc 纵向人机测量笔记"
           },
           "note": {
-            "en": "Ongoing policy inquiry comparing endangered-fish artificial propagation, release protocols, recurring appropriations, and river monitoring outcomes between California's Bay-Delta and New Mexico.",
-            "zh": "持续开展中的流域政策对照笔记：比较加州三角洲银鱼与新墨西哥格兰德河银鮈的人工繁育放流策略、经费可持续性与监测评估口径。"
+            "en": "Working comparative notes contrasting endangered-fish hatchery and funding governance across California and New Mexico alongside longitudinal self-tracking methodology (/notes/essays/oeahc-ten-day-hci-log).",
+            "zh": "同步记录加州 Bay-Delta 与新墨西哥格兰德河濒危鱼类繁育及经费监管比较，以及归档于 /notes/essays/oeahc-ten-day-hci-log 的 n=1 人机互动内生性测量边界。"
           },
-          "tag": { "en": "Watershed Governance", "zh": "生态政策比较" }
-        },
-        {
-          "title": {
-            "en": "Oeahc n=1 HCI Measurement & Prompt-Tuning Endogeneity",
-            "zh": "Oeahc 十日人机互动记录与调参内生性边界（Methodological Note）"
-          },
-          "note": {
-            "en": "Methodological log at /notes/essays/oeahc-ten-day-hci-log documenting why longitudinal human–AI tracking must decouple duration from turn density and guard against bidirectional endogeneity when users tune prompts mid-study.",
-            "zh": "归档于 /notes/essays/oeahc-ten-day-hci-log 的方法论记录：说明为何纵向人机观察必须分离时长与轮次密度，并控制参与者中途调参带来的内生偏误。"
-          },
-          "tag": { "en": "Measurement Rigor", "zh": "测量方法论" }
+          "tag": { "en": "Empirical Inquiries", "zh": "在研方法笔记" }
         }
       ]
     }

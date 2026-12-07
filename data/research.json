@@ -997,5 +997,121 @@
         "zh": ["州级法规测绘", "利益相关方协同", "濒危栖息地保护"]
       }
     }
+  ],
+  "empiricalStudies": [
+    {
+      "id": "china-middle-class",
+      "slug": "chinese-middle-class",
+      "year": "2023",
+      "venue": {
+        "en": "SOC 195 · UC Davis",
+        "zh": "加州大学戴维斯分校 SOC 195"
+      },
+      "title": {
+        "en": "The Westernization Paradox of China's Middle Class",
+        "zh": "中国中产阶层的“西方化悖论”：消费现代性与价值观保守性"
+      },
+      "question": {
+        "en": "Does rapid first-generation middle-class expansion—growing from ~3% in 2000 to 50.8% (700M+) by 2018—generate Western political liberalization as Lipset's classical modernization thesis predicts?",
+        "zh": "当第一代中产阶层在极短周期内从 2000 年约 3% 扩展至 2018 年的 50.8%（逾 7 亿人口）时，是否会如李普塞特古典现代化理论预测那样同步转向西方政治与个人主义价值观？"
+      },
+      "methodEvidence": {
+        "en": "Synthesized CSIS longitudinal demographic series alongside primary Ningbo respondent surveys (82.2% affirming Confucian/Taoist ethics; 54.3% finding foreign political models inapplicable; 49.4% expressing cultural confidence) and Changsha parent interviews (n = 322 families: 53.3% linking education directly to social mobility; 52.4% spending on academic extracurriculars vs. 8.8% on arts/sports), supplemented by national savings panels (Zhou, 2005).",
+        "zh": "将 CSIS 宏观分层序列与宁波一线访谈数据（82.2% 认同儒家或道家伦理、54.3% 认为外来政治价值模式不契合、49.4% 表达明确文化自信）、长沙家长调查（n = 322：53.3% 将学历直接关联阶层跃升，52.4% 校外支出投向学科补习而仅 8.8% 投向艺术体育）以及全国储蓄问卷并置检验。"
+      },
+      "keyFinding": {
+        "en": "Challenges Lipset's linear modernization hypothesis: compressed industrialization produces households that consume global brands while reinforcing Confucian family stewardship, frugality, and institutional pragmatism.",
+        "zh": "实证反驳了线性现代化推论：压缩式工业化塑造出“在日用与符号层面全球化消费、在家庭伦理与制度认同层面维持稳健保守与实用主义”的复合中产心态。"
+      },
+      "image": "/images/research/chinese-middle-class-chart.jpg",
+      "imageCaption": {
+        "en": "Middle-class expansion (~3% to 50.8% / 700M+), cultural alignment, and parental investment distribution (n = 322).",
+        "zh": "中国中产比例扩展（~3% 至 50.8% / 7 亿+）、价值取向与长沙家庭教育投资分布（n = 322）。"
+      }
+    },
+    {
+      "id": "csa-fast-fashion-esg",
+      "slug": "fast-fashion-framing",
+      "year": "2023",
+      "venue": {
+        "en": "CSA 2023 Annual Conference Presenter · Supervised by Prof. Alana Stein",
+        "zh": "加州社会学学会（CSA）2023 年会报告 · 指导教授 Alana Stein"
+      },
+      "title": {
+        "en": "Environmental & Supply-Chain Frameworks in Global Fast Fashion (2017–2023)",
+        "zh": "全球快时尚的环境与供应链媒介框架研究（2017–2023）"
+      },
+      "question": {
+        "en": "Did the COVID-19 supply-chain disruption shift global news media framing of fast-fashion sustainability away from individual consumer shaming toward structural offshoring and ESG accountability?",
+        "zh": "COVID-19 引发的供应链中断，是否促使全球新闻媒体对快时尚环保议题的叙事重心从个体消费自律转向结构性离岸排污与企业 ESG 问责？"
+      },
+      "methodEvidence": {
+        "en": "Constructed a four-pillar qualitative codebook across 20 operational indicators—(1) ecological degradation, (2) resource exploitation, (3) environmental inequality, and (4) societal consumption tendencies—coding 18 English reports (100 context mentions) drawn evenly from pre-COVID (2017–2020) and post-pandemic (2020–2023) periods in the World News Database.",
+        "zh": "围绕“生态退化、资源剥削、环境不平等、社会消费倾向”四大支柱构建含 20 项操作指标的质性编码本，在 World News Database 抽取疫情前（2017–2020）与疫情后（2020–2023）各 9 篇权威英文长报道共 100 处语境锚点进行前后对照编码。"
+      },
+      "keyFinding": {
+        "en": "Environmental exploitation (32%) and political-economy offshoring (26%) dominated framing overall, while post-pandemic reporting expanded critical scrutiny on supplier compliance and core-periphery waste transfers.",
+        "zh": "环境剥削（32%）与政治经济外包结构（26%）主导整体媒介讨论，且 2020 年后报道对品牌供应链真实合规及跨国生态转移的批判比重明显上升。"
+      },
+      "image": "",
+      "imageCaption": { "en": "", "zh": "" }
+    },
+    {
+      "id": "bay-delta-governance",
+      "slug": "",
+      "year": "Sep–Oct 2026",
+      "venue": {
+        "en": "Environment California · Volunteer Policy & Regulatory Analysis",
+        "zh": "Environment California · 志愿政策分析与联盟简报"
+      },
+      "title": {
+        "en": "Bay-Delta Protected-Area & Endangered Habitat Governance",
+        "zh": "加州海湾三角洲保护区与濒危物种栖息地治理"
+      },
+      "question": {
+        "en": "How do statutory watershed protections, competing agricultural water-export claims, and salinity/flow standards collide across California's Sacramento–San Joaquin Bay-Delta?",
+        "zh": "在加州萨克拉门托-圣华金河口三角洲（Bay-Delta），法定生态保护区规则、农业灌溉水权竞争与淡水流量标准之间如何产生制度摩擦？"
+      },
+      "methodEvidence": {
+        "en": "Conducted regulatory rule-tracking and prepared multi-stakeholder coalition policy briefs directed at California state environmental and resource agencies regarding Bay-Delta protected-area boundaries and endangered Delta Smelt habitat standards.",
+        "zh": "围绕萨克拉门托-圣华金河口三角洲保护区划界与濒危物种 Delta Smelt（三角洲胡瓜鱼）栖息地水文指标开展州级法规追踪，面向加州环境与自然资源监管机构撰写多方保护联盟简报。"
+      },
+      "keyFinding": {
+        "en": "Translating technical hydrological habitat thresholds into agency-specific administrative comment filings improves coalition coordination when statutory water mandates face seasonal allocation pressure.",
+        "zh": "将技术性水文生态阈值转化为精准匹配各州级机构议程的行政意见简报，能够在水权分配高压窗口期内提升跨环保组织的协调效力。"
+      },
+      "image": "/images/research/bay-delta-governance-map.jpg",
+      "imageCaption": {
+        "en": "Bay-Delta Governance: Protected-area boundaries, critical habitat corridors, and estuary flow channel mapping.",
+        "zh": "加州 Bay-Delta 保护区边界、关键栖息地走廊与河口水道空间制图。"
+      }
+    },
+    {
+      "id": "maritime-industrial-capacity",
+      "slug": "",
+      "year": "2023",
+      "venue": {
+        "en": "UC Davis Brick Seminar · Peace & Security Studies",
+        "zh": "加州大学戴维斯分校 Brick Seminar · 和平与安全专题"
+      },
+      "title": {
+        "en": "Maritime Industrial Capacity & Modern Force Integration",
+        "zh": "海军工业产能约束与信息化条件下合成力量整合"
+      },
+      "question": {
+        "en": "How does domestic shipbuilding de-industrialization constrain the U.S. Navy's surface combatant fleet, and how do information-age defense networks alter combined-arms command integration?",
+        "zh": "美国本土造船与制造业空心化如何刚性约束水面舰艇编队规模与维护周期，同时现代信息技术又如何重构多兵种合成力量的整合方式？"
+      },
+      "methodEvidence": {
+        "en": "Two Peace & Security seminar analyses produced at UC Davis Brick Seminar: (a) tracing dry-dock bottlenecks, skilled shipyard labor attrition, and long-lead hull schedules constraining U.S. surface combatants; and (b) evaluating command-and-control re-integration across distributed sensor and synthetic force architectures.",
+        "zh": "在 UC Davis Brick Seminar 和平与安全研讨中完成的双篇结构分析：（一）追踪干船坞产能缺口、造船技术工人流失与舰体长周期交付对美国海军水面主战舰队的制约；（二）分析现代传感器与信息网络下合成编队指挥链路的重构特征。"
+      },
+      "keyFinding": {
+        "en": "Hardware procurement timelines remain governed by physical industrial-base capacity rather than fiscal appropriations alone, creating a widening lag between strategic doctrine and deployable hull inventory.",
+        "zh": "装备规模并非单纯由国会拨款决定，而从根本上受限于实体工业底座与维修船坞周转效率，从而在战略条令与实际可部署舰体之间拉出持续扩大的时间差。"
+      },
+      "image": "",
+      "imageCaption": { "en": "", "zh": "" }
+    }
   ]
 }

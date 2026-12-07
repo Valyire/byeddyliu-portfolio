@@ -9,7 +9,7 @@ import { PageFade } from "./EditorialMotion";
 
 export function PapersArchiveView() {
   const { lang } = useLanguage();
-  const { papers } = researchData;
+  const { empiricalStudies } = researchData;
 
   return (
     <PageFade className="mx-auto max-w-7xl px-6 py-14 sm:px-10 sm:py-20">
@@ -29,50 +29,89 @@ export function PapersArchiveView() {
         </p>
         <h1 className="font-editorial text-3xl sm:text-4xl text-[#161615] dark:text-[#EFECE6] leading-[1.12] mb-4">
           {lang === "en"
-            ? "Empirical Papers & Policy Memos"
-            : "实证论文与政策研究报告"}
+            ? "Empirical Papers & Policy Monographs"
+            : "实证专论与政策研究档案"}
         </h1>
         <p className="text-[15.5px] leading-[1.75] text-[#6B6862] dark:text-[#9B968E]">
           {lang === "en"
-            ? "Quantitative studies, UN policy memos, conference manuscripts, and California environmental briefs."
-            : "涵盖联合国政策备忘录、CSA 会议论文、中国中产定量专论与加州流域环境治理简报。"}
+            ? "Structured empirical research across compressed modernization, fast-fashion ESG framing, California Bay-Delta habitat governance, and maritime industrial capacity."
+            : "收录中国中产阶层调查、CSA 快时尚 ESG 媒介分析、加州 Bay-Delta 栖息地治理以及海军工业产能约束四项实证研究。"}
         </p>
       </header>
 
       <div className="divide-y divide-[var(--hairline)] border-y border-[var(--hairline)]">
-        {papers.map((paper) => (
+        {empiricalStudies.map((study, idx) => (
           <article
-            key={paper.id}
-            className="py-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start"
+            key={study.id}
+            className="py-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start"
           >
-            <div className="lg:col-span-4 space-y-1">
-              <div className="text-xs text-[#7C2D36] dark:text-[#C05A66]">
-                {paper.year}
+            <div className="lg:col-span-4 space-y-2 lg:sticky lg:top-24">
+              <div className="font-mono text-xs text-[#7C2D36] dark:text-[#C05A66]">
+                0{idx + 1} · {study.year}
               </div>
               <div className="text-xs leading-relaxed text-[#6B6862] dark:text-[#9B968E]">
-                {paper.venue[lang]}
+                {study.venue[lang]}
               </div>
-              <div className="pt-2 text-xs text-[#6B6862]/80 dark:text-[#9B968E]/80">
-                {paper.methods[lang].join(" · ")}
-              </div>
-            </div>
-
-            <div className="lg:col-span-8 space-y-3 max-w-[65ch]">
-              <h2 className="font-editorial text-xl sm:text-2xl text-[#161615] dark:text-[#EFECE6] leading-snug">
-                {paper.title[lang]}
-              </h2>
-              <p className="text-[14.5px] leading-[1.75] text-[#6B6862] dark:text-[#9B968E]">
-                {paper.abstract[lang]}
-              </p>
-              {paper.slug && (
-                <div className="pt-1">
+              {study.slug && (
+                <div className="pt-2">
                   <Link
-                    href={`/research/${paper.slug}`}
-                    className="text-xs text-[#7C2D36] dark:text-[#C05A66] underline underline-offset-4"
+                    href={`/research/${study.slug}`}
+                    className="text-xs text-[#161615] dark:text-[#EFECE6] underline decoration-[var(--hairline)] underline-offset-4 hover:decoration-[#7C2D36] dark:hover:decoration-[#C05A66]"
                   >
-                    {lang === "en" ? "Read full case study →" : "阅读完整研究 →"}
+                    {lang === "en" ? "Open full case page →" : "阅读完整专页 →"}
                   </Link>
                 </div>
+              )}
+            </div>
+
+            <div className="lg:col-span-8 space-y-6 max-w-[68ch]">
+              <h2 className="font-editorial text-2xl sm:text-3xl text-[#161615] dark:text-[#EFECE6] leading-snug">
+                {study.title[lang]}
+              </h2>
+
+              <dl className="divide-y divide-[var(--hairline)] border-y border-[var(--hairline)]">
+                <div className="py-4 grid grid-cols-1 sm:grid-cols-12 gap-2 sm:gap-4">
+                  <dt className="sm:col-span-3 font-mono text-[11px] uppercase tracking-wider text-[#7C2D36] dark:text-[#C05A66] pt-0.5">
+                    {lang === "en" ? "Question" : "研究问题"}
+                  </dt>
+                  <dd className="sm:col-span-9 text-[15px] leading-[1.75] text-[#161615]/85 dark:text-[#EFECE6]/85">
+                    {study.question[lang]}
+                  </dd>
+                </div>
+
+                <div className="py-4 grid grid-cols-1 sm:grid-cols-12 gap-2 sm:gap-4">
+                  <dt className="sm:col-span-3 font-mono text-[11px] uppercase tracking-wider text-[#7C2D36] dark:text-[#C05A66] pt-0.5">
+                    {lang === "en" ? "Method & Evidence" : "方法与实证"}
+                  </dt>
+                  <dd className="sm:col-span-9 text-[15px] leading-[1.75] text-[#6B6862] dark:text-[#9B968E]">
+                    {study.methodEvidence[lang]}
+                  </dd>
+                </div>
+
+                <div className="py-4 grid grid-cols-1 sm:grid-cols-12 gap-2 sm:gap-4">
+                  <dt className="sm:col-span-3 font-mono text-[11px] uppercase tracking-wider text-[#7C2D36] dark:text-[#C05A66] pt-0.5">
+                    {lang === "en" ? "Key Finding" : "核心发现"}
+                  </dt>
+                  <dd className="sm:col-span-9 text-[15px] leading-[1.75] text-[#161615] dark:text-[#EFECE6]">
+                    {study.keyFinding[lang]}
+                  </dd>
+                </div>
+              </dl>
+
+              {study.image && study.image.trim() !== "" && (
+                <figure className="border border-[var(--hairline)] bg-[#ECE8E0]/40 dark:bg-[#1A1917]/60">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={study.image}
+                    alt={study.imageCaption[lang] || study.title[lang]}
+                    className="w-full h-auto block"
+                  />
+                  {study.imageCaption[lang] && (
+                    <figcaption className="border-t border-[var(--hairline)] px-4 py-3 text-xs leading-relaxed text-[#6B6862] dark:text-[#9B968E]">
+                      {study.imageCaption[lang]}
+                    </figcaption>
+                  )}
+                </figure>
               )}
             </div>
           </article>

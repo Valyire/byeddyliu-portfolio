@@ -217,6 +217,28 @@ export function AboutView() {
         </div>
       </section>
 
+      {/* Clean Hairline Credential Rows */}
+      <section className="py-12 border-b border-[var(--hairline)]">
+        <p className="text-xs font-medium text-[#7C2D36] dark:text-[#C05A66] mb-4">
+          {lang === "en" ? "Credentials & Profile" : "学历、认证与工具档案"}
+        </p>
+        <dl className="divide-y divide-[var(--hairline)] border-y border-[var(--hairline)]">
+          {aboutData.credentials.map((row) => (
+            <div
+              key={row.label.en}
+              className="py-4 grid grid-cols-1 sm:grid-cols-12 gap-2 sm:gap-6 items-baseline"
+            >
+              <dt className="sm:col-span-3 font-mono text-xs text-[#7C2D36] dark:text-[#C05A66]">
+                {row.label[lang]}
+              </dt>
+              <dd className="sm:col-span-9 text-sm leading-relaxed text-[#161615] dark:text-[#EFECE6]">
+                {row.value[lang]}
+              </dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+
       {/* Three-Lens Experience Dossier */}
       <section className="py-16 border-b border-[var(--hairline)]">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 border-b border-[var(--hairline)] mb-8">

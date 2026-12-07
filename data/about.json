@@ -11,14 +11,46 @@
   "portraitImage": "/images/editorial/providence-dusk.jpg",
   "narrative": {
     "en": [
-      "Born in Hangzhou and educated in California and New England, I work on policy analysis, cross-border commercial fieldwork, and empirical research software. Across graduate work at Brown University's Watson Institute, watershed regulatory research in California, and field interviews across the San Francisco Bay Area, my focus has been how formal policy and business models perform under operational constraints.",
-      "Operating between Hangzhou, Hong Kong, Davis, Providence, and the San Francisco Bay Area, I maintain independent field studies while developing search-grounded research tools including Diplosync and OSINT Nexus."
+      "I am Haoyi (Eddy) Liu, working across APAC and North America on public policy research, cross-border commercial fieldwork, and empirical research tools.",
+      "My path has moved between Hangzhou, California (UC Davis, BA in International Relations, Minor in History & Art Management), Providence (Brown University Watson Institute, MPA), the San Francisco Bay Area, and Hong Kong. Across these settings, the recurring thread is empirical friction: how federal budgets actually translate into labor markets, why first-hand consumer behavior contradicts industry consensus, and where general-purpose AI stops being useful without human analytical judgment.",
+      "Outside formal research and commercial projects, I spend time in museums, read political economy and history, and follow decision-making under constraints—from geopolitical strategy to Formula 1 pit-wall modeling."
     ],
     "zh": [
-      "出生于杭州，先后求学于加州大学戴维斯分校与布朗大学，主要从事公共政策分析、跨境商业田野调研与实证研究工具开发。从布朗大学沃森研究所的防务财政核验、加州海湾三角洲环境监管追踪，到旧金山湾区产业访谈，关注重点集中在制度条文与商业模型在实际运行中的具体约束。",
-      "日常往返于杭州、香港、戴维斯、普罗维登斯与旧金山湾区之间，在持续开展田野调查的同时，开发维护 Diplosync 与 OSINT Nexus 等研究辅助工具。"
+      "我是刘浩一（Eddy Liu），长期往返于亚太与北美，从事公共政策研究、跨境商业田野调研与实证研究工具构建。",
+      "过去几年，我的学习和工作轨迹先后经过杭州、加州戴维斯（UC Davis 国际关系学士，历史与艺术管理副修）、罗德岛普罗维登斯（布朗大学沃森研究所公共事务硕士 MPA）、旧金山湾区与香港。贯穿这些不同场景的是一条相似的线索：观察宏观制度与一线现实之间的摩擦——从联邦预算如何转化为就业乘数、北美消费现场为何与行业共识背道而驰，到通用 AI 在何处触及研判边界。",
+      "研究与项目之外，我常逛美术馆，读政治经济学与历史书评，也长期关注约束条件下的复杂决策系统——从地缘博弈框架到 F1 赛事进站策略建模。"
     ]
   },
+  "credentials": [
+    {
+      "label": { "en": "Education", "zh": "教育背景" },
+      "value": {
+        "en": "Brown University (MPA, Watson Institute, 2024–2025) · UC Davis (BA International Relations; Minor History & Art Management, 2020–2024)",
+        "zh": "布朗大学（公共事务硕士 MPA，沃森研究所，2024–2025）· 加州大学戴维斯分校（国际关系学士；历史与艺术管理副修，2020–2024）"
+      }
+    },
+    {
+      "label": { "en": "Certifications", "zh": "专业认证" },
+      "value": {
+        "en": "UNESCO (AI & Rule of Law) · UNODA",
+        "zh": "联合国教科文组织 UNESCO（AI 与法治）· 联合国裁军事务厅 UNODA"
+      }
+    },
+    {
+      "label": { "en": "Tools", "zh": "研究与工程工具" },
+      "value": {
+        "en": "R / RStudio · Python · Advanced Excel · Esri ArcGIS StoryMaps · Maltego · Adobe Premiere Pro & After Effects",
+        "zh": "R / RStudio · Python · Advanced Excel · Esri ArcGIS StoryMaps · Maltego · Adobe Premiere Pro & After Effects"
+      }
+    },
+    {
+      "label": { "en": "Languages", "zh": "工作语言" },
+      "value": {
+        "en": "Mandarin (Native) · English (Fluent) · Cantonese & Spanish (Conversational)",
+        "zh": "中文普通话（母语）· 英文（流利）· 粤语与西班牙语（日常交流）"
+      }
+    }
+  ],
   "timeline": {
     "en": ["Hangzhou", "Davis, CA", "Providence, RI", "SF Bay Area", "Hong Kong"],
     "zh": ["杭州", "加州戴维斯", "普罗维登斯", "旧金山湾区", "中国香港"]
@@ -166,8 +198,8 @@
           "role": { "en": "Research Event Coordinator", "zh": "学术研讨会与外联统筹" },
           "period": "Jan – May 2025",
           "detail": {
-            "en": "Built a structured outreach CRM covering Washington think-tank researchers, congressional staffers, and policy journalists alongside a 90-minute Educational Effort panel.",
-            "zh": "搭建覆盖华盛顿智库学者、国会幕僚与政策记者的分类外联数据库，并落地 90 分钟专题学术对谈议程。"
+            "en": "Built a structured outreach CRM covering Washington think-tank researchers, congressional staffers, and policy journalists to extend Watson Institute research past single-day events.",
+            "zh": "搭建覆盖华盛顿智库学者、国会幕僚与政策记者的分类外联数据库，延续沃森研究所成果的长期政策触达。"
           }
         }
       ]
@@ -176,23 +208,23 @@
   "stack": {
     "en": [
       "R / RStudio",
-      "Python (Basics)",
+      "Python",
+      "Advanced Excel",
       "Esri ArcGIS StoryMaps",
-      "Excel (Pivot Tables, VLOOKUP)",
-      "Adobe Premiere Pro & After Effects",
-      "Next.js & MDX"
+      "Maltego",
+      "Adobe Premiere Pro & After Effects"
     ],
     "zh": [
-      "R / RStudio 计量分析",
-      "Python 基础开发",
+      "R / RStudio",
+      "Python",
+      "Advanced Excel",
       "Esri ArcGIS StoryMaps",
-      "高级 Excel（数据透视与建模）",
-      "Adobe Premiere Pro & After Effects",
-      "Next.js & MDX"
+      "Maltego",
+      "Adobe Premiere Pro & After Effects"
     ]
   },
   "languages": {
-    "en": ["Mandarin (Native)", "English (Publication-Grade)", "Cantonese (Conversational)", "Spanish (Conversational)"],
-    "zh": ["中文普通话（母语）", "英文（出版级学术与商务）", "粤语（日常交流）", "西班牙语（日常交流）"]
+    "en": ["Mandarin (Native)", "English (Fluent)", "Cantonese & Spanish (Conversational)"],
+    "zh": ["中文普通话（母语）", "英文（流利）", "粤语与西班牙语（日常交流）"]
   }
 }

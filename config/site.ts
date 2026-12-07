@@ -194,24 +194,31 @@ export const siteConfig: SiteConfig = {
     updated: "Dec 2026",
     items: [
       {
-        label: { en: "Reading", zh: "在读" },
+        label: { en: "Carbon Lock-in & Urban Form", zh: "碳锁定与城市形态" },
         value: {
-          en: "Seeing Like a State — James C. Scott",
-          zh: "《国家的视角》— James C. Scott",
+          en: "Andreas Malm's Fossil Capital (2016) vs. US inner-city freeways and Chinese perimeter expressways",
+          zh: "结合 Andreas Malm《化石资本》比较中美高速路网对城市交通与步行密度的锁定差异",
         },
       },
       {
-        label: { en: "Research", zh: "研究" },
+        label: { en: "LSE Review of Books", zh: "在读政治经济学书评" },
         value: {
-          en: "Bay Area AI enterprise procurement & California watershed governance",
-          zh: "旧金山湾区 AI 企业采购审查与加州流域保护法规",
+          en: "Causal Processes and their Warrant · Analog Labor in a Digital World · Economy of Traces",
+          zh: "Causal Processes and their Warrant · Analog Labor in a Digital World · Economy of Traces",
         },
       },
       {
-        label: { en: "Tools", zh: "工具" },
+        label: { en: "Museum & Urban Observation", zh: "美术馆与城市空间" },
         value: {
-          en: "Diplosync & OSINT Nexus",
-          zh: "Diplosync 与 OSINT Nexus",
+          en: "Boston (MFA, ICA, Gardner) · New York public reading rooms · Hong Kong civic transitions",
+          zh: "波士顿美术馆集群（MFA/ICA/Gardner）· 纽约图书馆空间 · 香港公共街道尺度",
+        },
+      },
+      {
+        label: { en: "Constraint Strategy", zh: "约束博弈建模" },
+        value: {
+          en: "Nash equilibrium & tire-degradation trees in Formula 1 pit-wall decision modeling",
+          zh: "纳什均衡、占优策略与轮胎衰减曲线下的 F1 进站实时博弈模型",
         },
       },
     ],
