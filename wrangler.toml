@@ -1,0 +1,15 @@
+name = "byeddyliu"
+compatibility_date = "2026-12-08"
+pages_build_output_dir = "out"
+
+# Required & optional runtime environment variables / secrets
+# Configure these under Cloudflare Pages -> Settings -> Variables and Secrets (never commit secrets):
+#
+# - CF_ACCOUNT_ID          Cloudflare Account ID (used in Email Sending REST endpoint)
+# - CF_EMAIL_API_TOKEN     Scoped API Token with Account -> Email Sending -> Edit
+# - DESTINATION_EMAIL      Recipient inbox (defaults to toread001s@gmail.com)
+# - CONTACT_FROM_EMAIL     Verified sender address (defaults to hello@byeddyliu.com)
+# - TURNSTILE_SECRET_KEY   Turnstile server verification secret
+# - TURNSTILE_HOSTNAMES    Comma-separated allowed hostnames (e.g. byeddyliu.com,www.byeddyliu.com)
+# - NEXT_PUBLIC_TURNSTILE_SITE_KEY   Public Turnstile sitekey (build-time)
+# - NEXT_PUBLIC_DOCS_BASE_URL        Optional R2 custom domain (e.g. https://docs.byeddyliu.com)
