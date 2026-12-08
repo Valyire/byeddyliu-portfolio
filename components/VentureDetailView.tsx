@@ -7,6 +7,7 @@ import venturesData from "@/data/ventures.json";
 import { useLanguage } from "./LanguageProvider";
 import { PageFade, ParallaxPhotoBand } from "./EditorialMotion";
 import { CaseLongFormBody, CaseMetadataBar } from "./EditorialCasePrimitives";
+import { DheAfricaLogisticsDiagram } from "./DheAfricaLogisticsDiagram";
 
 type VentureProject = (typeof venturesData.projects)[number];
 
@@ -67,6 +68,8 @@ export function VentureDetailView({ project }: { project: VentureProject }) {
           </div>
         ))}
       </div>
+
+      {project.slug === "dheafrica" && <DheAfricaLogisticsDiagram />}
 
       <CaseLongFormBody
         narrative={project.narrative}

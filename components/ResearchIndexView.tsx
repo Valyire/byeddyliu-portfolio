@@ -89,8 +89,8 @@ export function ResearchIndexView() {
             src="/images/research/bay-delta-governance-map.jpg"
             alt={
               lang === "en"
-                ? "Bay-Delta Governance: Protected-area, critical habitat, and estuary flow channel mapping"
-                : "加州河口三角洲（Bay-Delta）保护区、关键栖息地与河道治理空间制图"
+                ? "Cartographic governance framework schematic — Sacramento–San Joaquin Bay-Delta protected areas, critical habitat corridors, and estuary flow channels."
+                : "加州海湾三角洲（Bay-Delta）保护区、关键栖息地与河道治理空间框架示意。"
             }
             className="w-full h-auto block"
           />
@@ -99,8 +99,8 @@ export function ResearchIndexView() {
               {lang === "en" ? "Map 01." : "图版 01."}
             </span>
             {lang === "en"
-              ? "Bay-Delta Governance: Protected-area, critical habitat, and estuary flow channel mapping across California's Sacramento–San Joaquin Delta."
-              : "加州萨克拉门托-圣华金河口三角洲（Bay-Delta）保护区、关键栖息地与河道治理空间制图。"}
+              ? "Cartographic governance framework schematic — Sacramento–San Joaquin Bay-Delta protected areas, critical habitat corridors, and estuary flow channels."
+              : "加州海湾三角洲（Bay-Delta）保护区、关键栖息地与河道治理空间框架示意。"}
           </figcaption>
         </figure>
       </section>

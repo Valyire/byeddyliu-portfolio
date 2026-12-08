@@ -34,3 +34,14 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# raw source archives & oversized binaries (Cloudflare Pages 25 MiB per-file limit)
+/materials/
+/raw/
+*.mp4
+*.zip
+*.pptm
+*.pptx
+*.docx
+*.heic
+*.cr2

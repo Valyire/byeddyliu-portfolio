@@ -196,8 +196,8 @@
       "galleryImages": [
         {
           "src": "/images/lab/osint-nexus-interface.jpg",
-          "caption_en": "OSINT Nexus interface schematic: live ingestion across official portals, Telegram, X, and personal repositories feeding relational entity mapping, geospatial nodes, and gated human-judgment checks.",
-          "caption_zh": "OSINT Nexus 工作台架构示意：汇集官方门户、Telegram、X 与个人知识库一手信源，经实体关系网络与空间节点映射后进入人工研判闸口。"
+          "caption_en": "Conceptual workbench architecture — live ingestion across official portals, Telegram, X, and personal repositories feeding Maltego/ArcGIS mapping and human-in-the-loop analytical skill checks.",
+          "caption_zh": "概念工作台架构示意：汇集官方门户、Telegram、X 与个人知识库一手信源，经 Maltego / ArcGIS 实体空间映射后进入人工研判闸口。"
         }
       ],
       "externalLinks": [],

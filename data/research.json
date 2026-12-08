@@ -113,16 +113,16 @@
           "zh": "核心实证问题：在联邦财政赤字削减压力下，不同门类的政府开支压缩常被宏观上视作等价操作。项目协同项目主任 Dr. Stephanie Savell 及资深研究员 William D. Hartung（Quincy Institute）、Dr. Heidi Peltier，实证比较同等联邦预算在国防军工采购与医疗健康、公共教育、清洁能源基础设施等民用公共部门之间重新配置时所产生的本土就业乘数与经济效应差异。"
         },
         "methodology": {
-          "en": "1:1 Verification & Non-Partisan Rigor: Before producing any public visual or policy brief, the team processed 1,500+ records in R and audited 500+ empirical Excel tables line by line against Dr. Heidi Peltier's underlying economic series and Crawford & Lutz's >$8T post-9/11 war-outlay baseline. For the one-page Capitol Hill Policy Brief, subjective advocacy prose was systematically stripped in favor of audited axis footnotes and source attributions so the document could retain bipartisan analytical credibility in Washington, D.C.",
-          "zh": "1:1 数据校验与无党派严谨性：在绘制任何公开图表或制作政策简报前，团队在 R 中清洗比对了逾 1,500 条原始记录，并对逾 500 份 Excel 统计表进行逐行 1:1 校验，确保所有指标完整追溯至 Dr. Heidi Peltier 的实证序列与 Crawford & Lutz 逾 8 万亿美元战争成本基准。面向华盛顿立法受众的 1 页国会山政策简报刻意剔除所有主观评论修饰，仅保留可核验的统计口径与原始脚注，以维持非党派研究公信力。"
+          "en": "1:1 Verification & Non-Partisan Rigor: Under MPA Faculty Director David Blanding and Costs of War Director Dr. Stephanie Savell, the team processed 1,500+ records in R and audited 500+ empirical Excel tables line by line against Dr. Heidi Peltier's underlying economic series, Crawford & Lutz's >$8T post-9/11 war-outlay baseline (2021), and Crawford's ~387,000 direct civilian death toll across Iraq and Syria (2023). Working alongside Washington consultant Taisha Saintil on Congressional issue framing and Watson Senior Events Manager Ellen White on format planning, all subjective commentary was stripped from the public materials so every table and StoryMap chapter retained bipartisan analytical credibility.",
+          "zh": "1:1 数据校验与无党派严谨性：在 MPA 项目主任 David Blanding 与 Costs of War 主任 Dr. Stephanie Savell 指导下，团队在 R 中清洗比对逾 1,500 条记录，并对逾 500 份 Excel 序列开展逐行 1:1 校验，使全部图表完整追溯至 Dr. Heidi Peltier 实证数据、Crawford & Lutz (2021) 逾 8 万亿美元后 9/11 战争开支基准，以及 Crawford (2023) 关于伊拉克与叙利亚约 38.7 万直接平民伤亡的核算口径。结合华盛顿顾问 Taisha Saintil 的国会山议题校准与沃森研究所高级活动经理 Ellen White 的宣传协同，公开简报与 StoryMap 均剔除主观评论，仅保留可核验的统计注记。"
         },
         "findings": {
           "en": "3-Part Esri ArcGIS StoryMap Architecture: We structured the public spatial narrative into three interactive parts anchored from a direct cover-page index—(Part I) Federal Budget Allocation across defense baselines and post-9/11 outlays; (Part II) Sectoral Job Multipliers contrasting clean energy, healthcare, and education against Pentagon procurement; and (Part III) Fiscal Deficit-Reduction Pathways showing how sectoral reallocation alters long-run employment resilience.",
           "zh": "三部曲 Esri ArcGIS StoryMap 空间叙事架构：公开版空间叙事设置封面快速索引并划分为三个递进章节——第一部分拆解五角大楼基准预算与后 9/11 战争支出的联邦分配结构；第二部分直观对照清洁能源、医疗、教育与国防采购的单位预算就业乘数；第三部分则对比不同联邦赤字削减与部门再配置路径下的长期宏观就业影响。"
         },
         "reflection": {
-          "en": "Institutional Pivot: When the originally scheduled April 28 symposium at Watson Institute was deferred to early fall, the team led an immediate operational pivot—shifting deliverables away from single-day event collateral toward an evergreen digital outreach toolkit (eight modular one-pagers, the cloud StoryMap, and a centralized Washington think-tank and policy-media CRM) so faculty findings stayed actionable across upcoming appropriations cycles.",
-          "zh": "制度转轨与长期外联：原定于 4 月 28 日举办的沃森研究所专题研讨会推迟至初秋后，团队迅速主导了交付方案的制度性调整——将原本服务单场线下活动的材料转向永久可检索的数字外联工具包（8 份模块化单页工具包、云端 StoryMap 及华盛顿智库/政策媒体 CRM 数据库），保证研究成果在后续拨款周期中持续发挥政策参考效用。"
+          "en": "Institutional Pivot & Two-Week Sprint: When the 90-minute seminar (Research Presentation by Dr. Peltier, moderated panel with Dr. Peltier and William D. Hartung led by Dr. Savell, and live audience Q&A) shifted from April 28 to early September—and a mid-April shift converted the planned policy newsletter deliverable—the team executed a rapid two-week pivot: shipping eight standardized one-page Policy Toolkits (four domestic, four international) matched against active Congressional bills alongside the cloud StoryMap and outreach database onboarding.",
+          "zh": "制度转轨与两周冲刺交付：原定 4 月 28 日举行的 90 分钟专题研讨会（Dr. Peltier 研究报告、Dr. Savell 主持的 Peltier 与 William D. Hartung 对谈及现场问答）顺延至九月初，叠加四月中旬原政策通讯刊物取消，团队在两周内迅速转轨交付：对照美国国会活跃法案目录完成八份标准化单页 Policy Toolkits（4 项国内议题 + 4 项国际议题），并与云端 ArcGIS StoryMap 及全职人员外联数据库交接体系合并留存。"
         }
       },
       "methodologySteps": [
@@ -170,15 +170,15 @@
         {
           "label": { "en": "Collaborators & Faculty", "zh": "合作者与项目学者" },
           "text": {
-            "en": "Co-authored with Ella Corbett, Sophia Campbell, and Michael Vogel alongside Director Dr. Stephanie Savell and Senior Fellows William D. Hartung (Quincy Institute) & Dr. Heidi Peltier.",
-            "zh": "与 Ella Corbett、Sophia Campbell、Michael Vogel 共同完成，协同项目主任 Dr. Stephanie Savell 及资深研究员 William D. Hartung（Quincy Institute）、Dr. Heidi Peltier。"
+            "en": "Co-authored with Ella Corbett, Sophia Campbell, and Michael Vogel under Dr. Stephanie Savell and MPA Faculty Director David Blanding alongside William D. Hartung, Dr. Heidi Peltier, Ellen White, and D.C. consultant Taisha Saintil.",
+            "zh": "与 Ella Corbett、Sophia Campbell、Michael Vogel 共同完成；由项目主任 Dr. Stephanie Savell、MPA 主任 David Blanding 指导，协同 William D. Hartung、Dr. Heidi Peltier、Ellen White 及华盛顿顾问 Taisha Saintil。"
           }
         },
         {
-          "label": { "en": "Institutional Pivot", "zh": "制度转轨与长效交付" },
+          "label": { "en": "Event & Two-Week Pivot", "zh": "活动设计与两周转轨" },
           "text": {
-            "en": "When the April 28 symposium was deferred to early fall, the team shifted focus toward permanent digital outreach assets and a centralized D.C. think-tank and media CRM.",
-            "zh": "原定 4 月 28 日举办的线下研讨会推迟至初秋后，团队将交付重心全面转向永久在线数字工具包与华盛顿智库及媒体 CRM 数据库。"
+            "en": "The 90-minute webinar shifted from April 28 to early September; a mid-April pivot converted the policy newsletter into eight standardized one-page Toolkits built in two weeks.",
+            "zh": "90 分钟专题研讨会由 4 月 28 日顺延至九月初；四月中旬通讯稿方案取消后，团队于两周内转轨交付 8 份标准化单页工具包。"
           }
         },
         {
@@ -186,6 +186,64 @@
           "text": {
             "en": "Public 3-part Esri ArcGIS StoryMap published April 21, 2025, linked above and embedded inline.",
             "zh": "三部曲 Esri ArcGIS StoryMap 已于 2025 年 4 月 21 日公开发布，本页已支持交互浏览与直达访问。"
+          }
+        }
+      ],
+      "tables": [
+        {
+          "title": {
+            "en": "Eight Standardized Policy Toolkits (4 Domestic · 4 International)",
+            "zh": "八份标准化单页政策工具包清单（4 项国内议题 · 4 项国际议题）"
+          },
+          "headers": {
+            "en": ["Track", "Toolkit Topic", "Legislative & Empirical Rationale"],
+            "zh": ["分类轨道", "专题议题", "国会法案对接与实证依据"]
+          },
+          "rows": {
+            "en": [
+              ["Domestic", "Defense Budget", "Benchmarks proposed ~$1T Pentagon expansion against non-defense public-investment multipliers."],
+              ["Domestic", "Mental Health in the Military", "Synthesizes post-9/11 veteran psychological injury and long-term federal care obligations."],
+              ["Domestic", "Police Militarization", "Tracks surplus military equipment transfers and domestic law-enforcement oversight bills."],
+              ["Domestic", "Surveillance", "Maps post-9/11 domestic surveillance authorities alongside Congressional reauthorization debates."],
+              ["International", "2001 AUMF", "Distills Dr. Stephanie Savell's 22+ country operations data for AUMF repeal/reform staffers."],
+              ["International", "China", "Contextualizes U.S.–China defense spending comparisons and congressional appropriations riders."],
+              ["International", "Refugee Displacement", "Translates 38M–60M displaced people across eight post-9/11 theaters into an accessible brief."],
+              ["International", "Sexual Assault", "Highlights sexual trauma, reporting barriers, and oversight provisions across armed services."]
+            ],
+            "zh": [
+              ["国内议题", "Defense Budget（国防预算）", "将逼近万亿美元规模的五角大楼预算增量置于民用投资机会成本框架下对比。"],
+              ["国内议题", "Mental Health in the Military（军人心理健康）", "梳理后 9/11 退伍军人心理创伤与长期联邦医疗照护拨款压力。"],
+              ["国内议题", "Police Militarization（警务军事化）", "追踪军用盈余装备下放地方警局的统计及国会监督提案。"],
+              ["国内议题", "Surveillance（监控权限延展）", "整理后 9/11 国内监控法条沿革与国会重授权争议焦点。"],
+              ["国际议题", "2001 AUMF（2001 年军事授权法）", "浓缩 Dr. Stephanie Savell 覆盖 22+ 国家的行动图谱，服务国会授权废止或修订讨论。"],
+              ["国际议题", "China（对华防务议题）", "对照中美防务预算核算口径与国会拨款法案附加条款背景。"],
+              ["国际议题", "Refugee Displacement（战争流离失所）", "提炼后 9/11 八大战区 3,800 万至 6,000 万流离失所人口规模及迁移路径。"],
+              ["国际议题", "Sexual Assault（军中性侵害议题）", "汇总服役期间性创伤报案门槛与立法问责条款依据。"]
+            ]
+          }
+        },
+        {
+          "title": {
+            "en": "MPA Capstone Strategic Outreach Recommendations (Conclusions)",
+            "zh": "MPA 毕业项目战略外联建议清单（报告结论）"
+          },
+          "headers": {
+            "en": ["Recommendation", "Operational Mechanism"],
+            "zh": ["核心建议方向", "可落地执行机制"]
+          },
+          "rows": {
+            "en": [
+              ["Align with Congressional Priorities", "Continuously track active House/Senate legislation on Congress.org so research briefs match live committee calendars."],
+              ["Preserve Reusable Briefing Templates", "Maintain the 3-part Esri ArcGIS StoryMap and standardized 1-page toolkit format for incoming staff replication."],
+              ["Expand Off-Campus Partnerships", "Co-host dialogues with external D.C. policy peers (such as Quincy Institute) and coordinate early with student groups."],
+              ["Sustain Post-Release Distribution", "Publish concise takeaways after paper launches and media citations to sustain legislator and staffer recall."]
+            ],
+            "zh": [
+              ["锚定国会立法议程优先级", "定期追踪 Congress.org 上的活跃提案动向，使政策简报主题贴合委员会审查窗口。"],
+              ["沉淀可复用数字与简报模板", "延续三部曲 Esri ArcGIS StoryMap 与标准化单页工具包版式，方便全职团队持续扩充议题。"],
+              ["拓展校外智库与校内社群协同", "加强与华盛顿研究机构（如 Quincy Institute）联合发声，并提前联动沃森办公室及学生组织扩大声量。"],
+              ["强化发稿与会后的长尾分发", "在论文发布或媒体引用后持续释出精简版图表结论，延长立法幕僚阅读记忆周期。"]
+            ]
           }
         }
       ],

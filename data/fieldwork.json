@@ -135,12 +135,12 @@
       "zh": "北美预制餐与包装食品 GTM：四家头部品牌实测"
     },
     "scope": {
-      "en": "April 2026 Survey (n = 26) · 4 Brands Tested · Bay Area Supply-Chain Notes",
-      "zh": "2026 年 4 月一手问卷 (n = 26) · 4 品牌实测 · 湾区餐饮供应链记录"
+      "en": "April 2026 Survey (n = 26) · 2-Week / 20-Meal Audit (4 Brands × 3 Formats) · Bay Area Supply-Chain Notes",
+      "zh": "2026 年 4 月一手问卷 (n = 26) · 两周 20 份四品牌三形态实测 · 湾区餐饮供应链记录"
     },
     "context": {
-      "en": "When Asian packaged-food operators evaluate North American market entry, desk reports typically focus on aggregate addressable demand rather than cold-chain physics inside retail distribution or unit conversion constraints. Combining an April 2026 primary consumer survey (n = 26; 21 buyers [80.8%] and 5 non-buyers [19.2%]), hands-on product tests across four prepared-meal brands (including CookUnity and HelloFresh), and Bay Area commercial restaurant floor observations, this study isolates why existing incumbents miss repeatable urban demand.",
-      "zh": "国内预包装食品品牌评估北美市场时，常见方案多测算宏观体量，较少核验终端温区复热物性或真实购买门槛。结合 2026 年 4 月开展的一手消费者问卷（n = 26；含 21 位已购用户 [80.8%] 与 5 位未购受访者 [19.2%]）、包含 CookUnity 与 HelloFresh 在内的四家北美品牌家庭实测，以及旧金山湾区商业餐饮门店铺位观测，本研究拆解既有供给在产品物性与结构化履约上的核心断层。"
+      "en": "When Asian packaged-food operators evaluate North American market entry, desk reports typically focus on aggregate addressable demand rather than cold-chain physics inside retail distribution or unit conversion constraints. Combining an April 2026 primary consumer survey (n = 26; 21 buyers [80.8%] and 5 non-buyers [19.2%]), a two-week hands-on audit of 20 meals (5 per brand across fish, meat, egg, dairy, and vegetarian SKUs) spanning four leading prepared-meal services and three delivery formats—HelloFresh (Meal Kit), CookUnity (Chilled), Factor 75 (Chilled / Frozen), and Trifecta (Frozen / Vacuum)—plus Bay Area commercial restaurant floor observations, this study isolates why existing incumbents miss repeatable urban demand.",
+      "zh": "国内预包装食品品牌评估北美市场时，常见方案多测算宏观体量，较少核验终端温区复热物性或真实购买门槛。结合 2026 年 4 月开展的一手消费者问卷（n = 26；含 21 位已购用户 [80.8%] 与 5 位未购受访者 [19.2%]）、历时两周共 20 份餐品的横向家庭实测（覆盖鱼、肉、蛋、奶及素食每品牌各 5 餐，囊括 HelloFresh [半成品菜包]、CookUnity [冷藏鲜食]、Factor 75 [冷藏/冷冻] 与 Trifecta [冷冻真空] 四家品牌与三种配送温区形态），以及旧金山湾区商业餐饮门店铺位观测，本研究拆解既有供给在产品物性与结构化履约上的核心断层。"
     },
     "chartImage": "/images/ventures/na-prepared-meals-benchmark.jpg",
     "chartCaption": {
@@ -220,8 +220,8 @@
       {
         "label": { "en": "Brands Benchmarked", "zh": "实测品牌样本" },
         "text": {
-          "en": "Four leading North American meal services including CookUnity (chilled) and HelloFresh (kit/prepared), tested in home kitchen conditions.",
-          "zh": "涵盖 CookUnity（冷藏熟食）与 HelloFresh（配菜与便捷餐）在内的四家北美头部品牌家用厨房实测。"
+          "en": "HelloFresh (Meal Kit), CookUnity (Chilled), Factor 75 (Chilled / Frozen), and Trifecta (Frozen / Vacuum): 20 meals over two weeks (5 per brand across fish, meat, egg, dairy, and vegetarian SKUs).",
+          "zh": "HelloFresh（半成品菜包）、CookUnity（冷藏鲜食）、Factor 75（冷藏/冷冻）与 Trifecta（冷冻真空）：两周 20 份实测，每品牌 5 餐覆盖鱼、肉、蛋、奶与素食。"
         }
       },
       {
