@@ -3,12 +3,12 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  --font-display: var(--font-instrument-serif), var(--font-noto-serif-sc),
+  --font-display: var(--font-serif-en), var(--font-serif-zh),
     "Noto Serif SC", "Songti SC", "STSong", Georgia, serif;
-  --font-serif: var(--font-instrument-serif), var(--font-noto-serif-sc),
+  --font-serif: var(--font-serif-en), var(--font-serif-zh),
     "Noto Serif SC", "Songti SC", "STSong", Georgia, serif;
-  --font-sans: var(--font-inter), -apple-system, BlinkMacSystemFont,
-    "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", sans-serif;
+  --font-sans: var(--font-sans-en), var(--font-sans-zh), -apple-system,
+    BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", sans-serif;
   --font-mono: var(--font-jetbrains-mono), ui-monospace, Consolas, Menlo,
     monospace;
 }
@@ -56,6 +56,7 @@ body {
 
 .font-editorial {
   font-family: var(--font-display);
+  letter-spacing: -0.015em;
 }
 
 .font-editorial:lang(zh) {
@@ -63,16 +64,63 @@ body {
   letter-spacing: 0.02em;
 }
 
-/* Gentle continuous slow-zoom for full-bleed Hero photography */
-@keyframes kenBurns {
+/* Editorial left-to-right 1px hairline draw underline */
+.editorial-link-underline {
+  position: relative;
+}
+
+.editorial-link-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 1px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.editorial-link-underline:hover::after,
+.editorial-link-underline:focus-visible::after {
+  transform: scaleX(1);
+}
+
+/* Gentle atmospheric drift for Hero photography */
+@keyframes kenBurnsAmbient {
   0% {
-    transform: scale(1) translate3d(0, 0, 0);
+    transform: scale(1.02) translate3d(0, 0, 0);
   }
   100% {
-    transform: scale(1.06) translate3d(-0.8%, -0.6%, 0);
+    transform: scale(1.055) translate3d(-0.6%, -0.4%, 0);
   }
 }
 
-.animate-ken-burns {
-  animation: kenBurns 30s ease-in-out infinite alternate;
+.animate-ken-burns-ambient {
+  animation: kenBurnsAmbient 28s ease-in-out infinite alternate;
+}
+
+/* Barely perceptible mist sheen drift across upper sky band */
+@keyframes mistDrift {
+  0% {
+    transform: translate3d(-4%, 0, 0);
+  }
+  100% {
+    transform: translate3d(4%, 0, 0);
+  }
+}
+
+.animate-mist-drift {
+  animation: mistDrift 30s ease-in-out infinite alternate;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ken-burns-ambient,
+  .animate-mist-drift {
+    animation: none;
+  }
+  .editorial-link-underline::after {
+    transition: none;
+  }
 }

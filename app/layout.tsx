@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import {
-  Instrument_Serif,
-  Inter,
+  Cormorant_Garamond,
   JetBrains_Mono,
+  Noto_Sans_SC,
   Noto_Serif_SC,
+  Plus_Jakarta_Sans,
 } from "next/font/google";
 import "./globals.css";
 import { siteConfig } from "@/config/site";
@@ -11,34 +12,42 @@ import { LanguageProvider } from "@/components/LanguageProvider";
 import { Navbar } from "@/components/Navbar";
 import { SiteFooter } from "@/components/SiteFooter";
 
-const instrumentSerif = Instrument_Serif({
-  weight: ["400"],
+const cormorantGaramond = Cormorant_Garamond({
+  weight: ["300", "400", "500", "600"],
   style: ["normal", "italic"],
   subsets: ["latin"],
   display: "swap",
-  variable: "--font-instrument-serif",
-});
-
-const inter = Inter({
-  weight: ["400", "500"],
-  subsets: ["latin"],
-  display: "swap",
-  variable: "--font-inter",
-});
-
-const jetbrainsMono = JetBrains_Mono({
-  weight: ["400"],
-  subsets: ["latin"],
-  display: "swap",
-  variable: "--font-jetbrains-mono",
+  variable: "--font-serif-en",
 });
 
 const notoSerifSc = Noto_Serif_SC({
-  weight: ["400", "500", "600"],
+  weight: ["300", "400", "500"],
   subsets: ["latin"],
   display: "swap",
   preload: false,
-  variable: "--font-noto-serif-sc",
+  variable: "--font-serif-zh",
+});
+
+const plusJakartaSans = Plus_Jakarta_Sans({
+  weight: ["300", "400", "500", "600"],
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-sans-en",
+});
+
+const notoSansSc = Noto_Sans_SC({
+  weight: ["300", "400", "500"],
+  subsets: ["latin"],
+  display: "swap",
+  preload: false,
+  variable: "--font-sans-zh",
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  weight: ["300", "400"],
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-jetbrains-mono",
 });
 
 export const metadata: Metadata = {
@@ -92,7 +101,7 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const fontClasses = `${instrumentSerif.variable} ${inter.variable} ${jetbrainsMono.variable} ${notoSerifSc.variable}`;
+  const fontClasses = `${cormorantGaramond.variable} ${notoSerifSc.variable} ${plusJakartaSans.variable} ${notoSansSc.variable} ${jetbrainsMono.variable}`;
 
   return (
     <html lang="en" className={fontClasses} suppressHydrationWarning>

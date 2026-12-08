@@ -1,8 +1,14 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useRef, useState } from "react";
 import Link from "next/link";
-import { AnimatePresence, motion } from "framer-motion";
+import {
+  AnimatePresence,
+  motion,
+  useReducedMotion,
+  useScroll,
+  useTransform,
+} from "framer-motion";
 import { siteConfig, type FeaturedWorkItem } from "@/config/site";
 import { useLanguage } from "./LanguageProvider";
 import { EDITORIAL_EASE } from "./EditorialMotion";
@@ -10,67 +16,182 @@ import { EDITORIAL_EASE } from "./EditorialMotion";
 export function HomeView() {
   const { lang } = useLanguage();
   const [hoveredWork, setHoveredWork] = useState<FeaturedWorkItem | null>(null);
+  const heroRef = useRef<HTMLElement | null>(null);
+  const shouldReduceMotion = useReducedMotion();
+
+  const { scrollYProgress } = useScroll({
+    target: heroRef,
+    offset: ["start start", "end start"],
+  });
+  const backdropY = useTransform(scrollYProgress, [0, 1], ["0%", "14%"]);
+  const scrimOpacity = useTransform(scrollYProgress, [0, 1], [0.18, 0.58]);
+
   const activePreview =
     hoveredWork && hoveredWork.imageUrl ? hoveredWork : null;
 
   return (
     <div>
-      {/* 1. Full-Viewport Editorial Gallery Hero */}
-      <section className="relative min-h-[100svh] w-full overflow-hidden flex flex-col justify-end bg-[#12161D] text-[#F7F5F0]">
-        <motion.img
-          src={siteConfig.heroBackdrop}
-          alt={siteConfig.heroBackdropAlt[lang]}
-          initial={{ scale: 1.04, opacity: 0.92 }}
-          animate={{ scale: 1, opacity: 1 }}
-          transition={{ duration: 1.35, ease: EDITORIAL_EASE }}
-          className="absolute inset-0 h-full w-full object-cover object-center"
-        />
+      {/* 1. Full-Viewport Editorial Gallery Hero (Dark Misty Victoria Harbour Lock-In) */}
+      <section
+        ref={heroRef}
+        className="relative min-h-[100svh] w-full overflow-hidden flex flex-col justify-end bg-[#12161D] text-[#F5F3EE]"
+      >
+        {/* Atmospheric Drift + Scroll Parallax Wrapper */}
+        <motion.div
+          style={shouldReduceMotion ? undefined : { y: backdropY }}
+          initial={shouldReduceMotion ? { scale: 1.02 } : { scale: 1.07 }}
+          animate={{ scale: 1.02 }}
+          transition={
+            shouldReduceMotion
+              ? { duration: 0 }
+              : { duration: 2.0, ease: EDITORIAL_EASE }
+          }
+          className="absolute inset-0 h-full w-full pointer-events-none"
+        >
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={siteConfig.heroBackdrop}
+            alt={siteConfig.heroBackdropAlt[lang]}
+            className={`h-full w-full object-cover object-center ${
+              shouldReduceMotion ? "" : "animate-ken-burns-ambient"
+            }`}
+          />
+        </motion.div>
+
+        {/* Barely Perceptible Upper-Middle Drifting Mist Sheen */}
+        <div
+          aria-hidden="true"
+          className="absolute inset-x-0 top-0 h-[55%] overflow-hidden pointer-events-none opacity-[0.08]"
+        >
+          <div
+            className={`h-full w-[120%] -ml-[10%] bg-gradient-to-r from-transparent via-white/35 to-transparent blur-2xl ${
+              shouldReduceMotion ? "" : "animate-mist-drift"
+            }`}
+          />
+        </div>
+
+        {/* Lightweight Inline SVG Film Grain Overlay */}
+        <svg
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 h-full w-full opacity-[0.035] mix-blend-overlay"
+        >
+          <filter id="editorial-hero-grain">
+            <feTurbulence
+              type="fractalNoise"
+              baseFrequency="0.82"
+              numOctaves="3"
+              stitchTiles="stitch"
+            />
+          </filter>
+          <rect
+            width="100%"
+            height="100%"
+            filter="url(#editorial-hero-grain)"
+          />
+        </svg>
 
         {/* Atmospheric Gradient Scrim — preserves serene sky while anchoring bottom editorial typography */}
         <div
           aria-hidden="true"
           className="absolute inset-0 bg-gradient-to-b from-[#0B0E14]/45 via-[#0B0E14]/15 to-[#0B0E14]/82 pointer-events-none"
         />
+        <motion.div
+          aria-hidden="true"
+          style={shouldReduceMotion ? undefined : { opacity: scrimOpacity }}
+          className="absolute inset-0 bg-[#0B0E14] pointer-events-none"
+        />
 
         {/* Bottom-Anchored Editorial Masthead */}
-        <motion.div
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.85, delay: 0.12, ease: EDITORIAL_EASE }}
-          className="relative z-10 mx-auto w-full max-w-7xl px-6 sm:px-10 pt-32 pb-12 sm:pb-16"
-        >
+        <div className="relative z-10 mx-auto w-full max-w-7xl px-6 sm:px-10 pt-32 pb-12 sm:pb-16">
           <div className="border-t border-white/20 pt-8 sm:pt-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end">
             <div className="lg:col-span-7 space-y-3">
-              <p className="font-mono text-[11px] uppercase tracking-[0.24em] text-[#E6E2DA]/80">
+              <motion.p
+                initial={shouldReduceMotion ? false : { opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={
+                  shouldReduceMotion
+                    ? { duration: 0 }
+                    : { duration: 0.7, delay: 0.3, ease: EDITORIAL_EASE }
+                }
+                className="font-mono text-[11px] uppercase tracking-[0.24em] text-[#F5F3EE]/70"
+              >
                 {siteConfig.person.baseLocation[lang]}
-              </p>
-              <h1 className="font-editorial text-4xl sm:text-5xl lg:text-[3.75rem] leading-[1.04] tracking-[-0.015em] text-[#FAF8F4]">
-                Eddy Liu · 刘浩一
-              </h1>
+              </motion.p>
+
+              {/* Baseline Mask Entrance with Optically Balanced EN/CJK Lockup */}
+              <div className="overflow-hidden">
+                <motion.h1
+                  initial={
+                    shouldReduceMotion ? false : { y: "105%", opacity: 0 }
+                  }
+                  animate={{ y: "0%", opacity: 1 }}
+                  transition={
+                    shouldReduceMotion
+                      ? { duration: 0 }
+                      : { duration: 0.95, delay: 0.42, ease: EDITORIAL_EASE }
+                  }
+                  className="font-editorial text-4xl sm:text-5xl lg:text-[3.75rem] leading-[1.06] tracking-[-0.01em] text-[#F5F3EE] font-light"
+                >
+                  <span>Eddy Liu</span>
+                  <span className="mx-3.5 opacity-45 font-light">·</span>
+                  <span className="font-[family-name:var(--font-serif-zh)] text-[0.80em] font-light tracking-[0.12em] align-[0.03em]">
+                    刘浩一
+                  </span>
+                </motion.h1>
+              </div>
             </div>
 
-            <div className="lg:col-span-5 flex flex-col justify-end space-y-5">
-              <p className="max-w-md text-[15px] sm:text-[15.5px] leading-[1.75] text-[#ECE8E0]/90">
+            <motion.div
+              initial={shouldReduceMotion ? false : { opacity: 0, y: 12 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={
+                shouldReduceMotion
+                  ? { duration: 0 }
+                  : { duration: 0.85, delay: 0.62, ease: EDITORIAL_EASE }
+              }
+              className="lg:col-span-5 flex flex-col justify-end space-y-5"
+            >
+              <p className="max-w-md font-light text-[15px] leading-[1.75] text-[#F5F3EE]/85">
                 {siteConfig.person.heroIntro[lang]}
               </p>
 
               <div className="flex flex-wrap items-center gap-6 text-xs">
                 <a
                   href="#index"
-                  className="text-[#FAF8F4] border-b border-white/35 pb-0.5 hover:border-white transition-colors"
+                  className="group inline-flex items-center gap-1.5 text-[#F5F3EE] border-b border-white/35 pb-0.5 hover:border-white transition-colors"
                 >
-                  {lang === "en" ? "Selected works ↓" : "工作与研究索引 ↓"}
+                  <span>
+                    {lang === "en" ? "Selected works" : "工作与研究索引"}
+                  </span>
+                  <motion.span
+                    aria-hidden="true"
+                    animate={
+                      shouldReduceMotion ? undefined : { y: [0, 3, 0] }
+                    }
+                    transition={
+                      shouldReduceMotion
+                        ? undefined
+                        : {
+                            duration: 2.8,
+                            repeat: Infinity,
+                            ease: "easeInOut",
+                          }
+                    }
+                    className="inline-block transition-transform duration-300 group-hover:translate-y-1"
+                  >
+                    ↓
+                  </motion.span>
                 </a>
                 <Link
                   href="/about"
-                  className="text-[#E6E2DA]/80 hover:text-white transition-colors"
+                  className="editorial-link-underline text-[#F5F3EE]/80 hover:text-white transition-colors"
                 >
                   {lang === "en" ? "About & CV" : "关于与履历"}
                 </Link>
               </div>
-            </div>
+            </motion.div>
           </div>
-        </motion.div>
+        </div>
       </section>
 
       {/* 2. Asymmetric Two-Column Editorial Index */}

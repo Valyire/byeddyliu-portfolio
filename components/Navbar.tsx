@@ -3,7 +3,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { AnimatePresence, motion } from "framer-motion";
+import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { ChevronDown, Menu, Moon, Sun, X } from "lucide-react";
 import { siteConfig } from "@/config/site";
 import { useLanguage } from "./LanguageProvider";
@@ -18,6 +18,7 @@ export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const closeTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const pathname = usePathname();
+  const shouldReduceMotion = useReducedMotion();
 
   useEffect(() => {
     setOpenDropdown(null);
@@ -25,10 +26,17 @@ export function Navbar() {
   }, [pathname]);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 48);
+    const onScroll = () => {
+      const threshold = pathname === "/" ? window.innerHeight * 0.85 : 48;
+      setScrolled(window.scrollY > threshold);
+    };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
+    window.addEventListener("resize", onScroll, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
   }, [pathname]);
 
   const isHome = pathname === "/";
@@ -46,13 +54,20 @@ export function Navbar() {
   };
 
   return (
-    <header
+    <motion.header
+      initial={shouldReduceMotion ? false : { opacity: 0, y: -6 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={
+        shouldReduceMotion
+          ? { duration: 0 }
+          : { duration: 0.7, delay: 0.15, ease: EASE }
+      }
       className={`${
         isHome ? "fixed top-0 inset-x-0" : "sticky top-0"
-      } z-40 transition-colors duration-300 ${
+      } z-40 transition-colors duration-500 ${
         overHero
-          ? "bg-gradient-to-b from-[#0B0E14]/65 via-[#0B0E14]/25 to-transparent border-b border-white/10 text-[#F7F5F0]"
-          : "bg-[#F5F3EE]/92 dark:bg-[#111110]/92 backdrop-blur-md border-b border-[var(--hairline)] text-[#161615] dark:text-[#EFECE6]"
+          ? "bg-gradient-to-b from-[#0B0E14]/55 via-[#0B0E14]/20 to-transparent border-b border-white/10 text-[#F5F3EE]"
+          : "bg-[#F5F3EE]/85 dark:bg-[#111110]/85 backdrop-blur-md border-b border-[var(--hairline)] text-[#161615] dark:text-[#EFECE6]"
       }`}
     >
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-10">
@@ -99,7 +114,7 @@ export function Navbar() {
                 <Link
                   key={item.id}
                   href={item.href}
-                  className={`text-xs tracking-wide transition-colors ${navLinkColor}`}
+                  className={`editorial-link-underline py-1 text-xs tracking-wide transition-colors ${navLinkColor}`}
                 >
                   {item.label[lang]}
                 </Link>
@@ -116,7 +131,7 @@ export function Navbar() {
                 <Link
                   href={item.href}
                   onFocus={() => handleMouseEnter(item.id)}
-                  className={`inline-flex items-center gap-1 py-2 text-xs tracking-wide transition-colors ${navLinkColor}`}
+                  className={`editorial-link-underline inline-flex items-center gap-1 py-1 text-xs tracking-wide transition-colors ${navLinkColor}`}
                 >
                   <span>{item.label[lang]}</span>
                   <ChevronDown
@@ -326,6 +341,6 @@ export function Navbar() {
           </motion.div>
         )}
       </AnimatePresence>
-    </header>
+    </motion.header>
   );
 }

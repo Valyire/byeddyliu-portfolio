@@ -121,7 +121,7 @@
         "zh": "41 家里的 39 家账面结构更像一根资金导管：钱从 VC 和算力投资方流进来，转手结清推理账单，账上留不下多少真实经营结余。"
       }
     },
-    "essayHref": "/notes/essays/two-out-of-forty-one",
+    "essayHref": "/ventures/bay-area-ai",
     "essayLabel": {
       "en": "Read full field essay: Two Out of Forty-One →",
       "zh": "阅读完整田野随笔：《41 家里的 2 家》→"
@@ -308,7 +308,7 @@
         "zh": "北美便捷正餐市场的制约并不在于消费需求不足，而在于既有产品仍沿用老化工艺：冷冻复热导致米饭脱水、酱料风味陈旧，并叠加刚性的周度订阅锁死条款。"
       }
     },
-    "essayHref": "/notes/essays/the-frozen-rice-problem",
+    "essayHref": "/ventures/na-food-study",
     "essayLabel": {
       "en": "Read full field essay: The Frozen Rice Problem →",
       "zh": "阅读完整实测随笔：《冷冻米饭的物理难题》→"
@@ -331,7 +331,7 @@
       {
         "label": { "en": "Companion Note", "zh": "延伸策略对照" },
         "text": {
-          "en": "For the domestic private-label retail counterpart—55/30/15 SKU structure and four-stage launch gates—see /notes/essays/china-private-label-retail-blueprint.",
+          "en": "For the domestic private-label retail counterpart—55/30/15 SKU structure and four-stage launch gates—see /notes/china-private-label-retail-blueprint.",
           "zh": "国内精选自有品牌零售的 55/30/15 商品框架与四阶段启动路径分析，见随笔《中国版 Trader Joe's：精选自有品牌零售的战略边界与启动蓝图》。"
         }
       }

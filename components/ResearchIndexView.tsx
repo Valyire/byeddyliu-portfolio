@@ -63,7 +63,7 @@ export function ResearchIndexView() {
             </p>
             <div className="pt-2">
               <Link
-                href="/notes/essays/infrastructure-and-carbon-lock-in"
+                href="/notes/infrastructure-and-carbon-lock-in"
                 className="text-xs text-[#7C2D36] dark:text-[#C05A66] underline underline-offset-4 hover:opacity-80"
               >
                 {lang === "en"

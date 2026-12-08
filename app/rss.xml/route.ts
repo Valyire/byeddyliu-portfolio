@@ -22,7 +22,7 @@ export async function GET() {
 
   const itemsXml = notes
     .map((post) => {
-      const link = `${baseUrl}/notes/essays/${post.slug}/`;
+      const link = `${baseUrl}/notes/${post.slug}/`;
       const pubDate = new Date(`${post.date}T00:00:00Z`).toUTCString();
       const title = `${post.title_en} · ${post.title_zh}`;
       const description = `${post.summary_en}\n\n${post.summary_zh}`;
@@ -43,7 +43,7 @@ export async function GET() {
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>By Eddy Liu — Notes &amp; Essays (byeddyliu.com)</title>
-    <link>${escapeXml(baseUrl)}/notes/essays/</link>
+    <link>${escapeXml(baseUrl)}/notes/</link>
     <description>Bilingual policy notes, Bay Area and North American commercial fieldwork, and empirical method essays by Haoyi (Eddy) Liu / 刘浩一.</description>
     <language>en-us</language>
     <lastBuildDate>${buildDate}</lastBuildDate>

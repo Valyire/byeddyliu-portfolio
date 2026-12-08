@@ -33,11 +33,11 @@ export function EssayArticleView({
     <PageFade className="mx-auto max-w-7xl px-6 py-14 sm:px-10">
       <div className="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-[var(--hairline)] mb-12">
         <Link
-          href="/notes/essays"
+          href="/notes"
           className="inline-flex items-center gap-2 text-xs text-[#6B6862] dark:text-[#9B968E] hover:text-[#7C2D36] dark:hover:text-[#C05A66] transition-colors"
         >
           <ArrowLeft className="h-3.5 w-3.5" />
-          <span>{lang === "en" ? "Back to Essays" : "返回随笔列表"}</span>
+          <span>{lang === "en" ? "Back to Notes" : "返回随笔与阅读"}</span>
         </Link>
 
         <div className="flex items-center gap-3 text-xs">

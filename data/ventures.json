@@ -157,27 +157,27 @@
       "pdfUrl": ""
     },
     {
-      "slug": "fieldwork",
+      "slug": "bay-area-ai",
       "index": "02",
-      "category": { "en": "Primary Fieldwork & Strategy", "zh": "产业田野与战略调研" },
-      "role": { "en": "Independent Research & Strategy Consultant", "zh": "独立研究与策略顾问" },
+      "category": { "en": "Primary Fieldwork · SF Bay Area", "zh": "一线田野调研 · 旧金山湾区" },
+      "role": { "en": "Independent Field Researcher", "zh": "独立田野研究者" },
       "title": {
-        "en": "North America & Bay Area Fieldwork",
-        "zh": "北美消费品牌准入与旧金山湾区 AI 一线田野"
+        "en": "Two Out of Forty-One: Bay Area AI Startup Field Study",
+        "zh": "41 家里的 2 家：旧金山湾区 AI 创业生态八个月田野调研"
       },
       "tagline": {
-        "en": "Eight months interviewing 41 AI startups across nine industries in the San Francisco Bay Area (finding only 2 with sustainable operating cash flow) alongside hands-on benchmarking across four leading North American prepared-meal brands.",
-        "zh": "历时八个月访谈旧金山湾区九个行业共 41 家 AI 初创公司（仅 2 家实现正向现金流），并亲身实测四家北美头部预制餐与包装食品品牌，记录产品物理约束、风味断层与商业模式摩擦。"
+        "en": "Eight-month non-random field study of 41 AI startups across 9 Bay Area industries (5 reviewed via VC financial reports, 36 via primary interviews): only 2 pre-existing cross-border e-commerce incumbents showed positive operating cash flow at the time of observation.",
+        "zh": "历时八个月追踪旧金山湾区九个行业 41 家 AI 初创公司（5 家直查 VC 财务报告 + 36 家一线访谈评估）：仅 2 家由跨境电商切入的企业在观察期具备正向经营现金流。"
       },
-      "period": "Jun 2025 – Present",
+      "period": "Jun 2025 – Feb 2026",
       "location": {
-        "en": "San Francisco Bay Area & North America",
-        "zh": "旧金山湾区与北美多城"
+        "en": "San Francisco Bay Area",
+        "zh": "旧金山湾区"
       },
       "coverImage": "/images/editorial/pacific-coast.jpg",
       "methods": {
-        "en": ["Founder Interviews", "FDA Label Audits", "Shelf Margin Modeling", "Commissary Unit Econ"],
-        "zh": ["创始人一对一访谈", "FDA 合规测绘", "商超账期毛利拆解", "餐饮单店单位经济"]
+        "en": ["41 Startup Interviews", "5 VC Financial Audits", "UC Berkeley & Stanford Checks", "Unit Economics"],
+        "zh": ["41 家创业公司访谈", "5 份 VC 财务报告核验", "Berkeley / Stanford 交叉讨论", "单位经济拆解"]
       },
       "highlights": [
         {
@@ -186,95 +186,105 @@
         },
         {
           "value": "2 / 41",
-          "label": { "en": "Self-Sustaining Operating Cash Flow", "zh": "具持续正向现金流公司" }
+          "label": { "en": "Positive Operating Cash Flow at Observation", "zh": "观察期具备正向经营现金流" }
         },
         {
-          "value": "4 Brands",
-          "label": { "en": "NA Meal-Prep Tested (CookUnity, HelloFresh…)", "zh": "北美头部预制餐品牌实测" }
+          "value": "5 + 36",
+          "label": { "en": "VC Financial Reports + Primary Interviews", "zh": "VC 财报直核 + 一线深度访谈" }
         }
       ],
       "narrative": {
         "context": {
-          "en": "Market reports compiled from abroad tend to produce neat projections alongside flawed operational assumptions. Beginning in mid-2025, I conducted field research across two separate sectors: primary interviews with AI startup founders in San Francisco, and retail-aisle benchmarking alongside packaged-food operators planning North American entry.",
-          "zh": "跨洋编制的市场报告往往呈现工整的增长预测，却与一线货架或采购账期脱节。自 2025 年中起，我在两个互不重合的现场展开实地调查：一是在旧金山访谈 AI 初创公司经营情况，二是随计划进入北美市场的预包装食品运营方核对商超渠道。"
+          "en": "Eight months of primary Bay Area fieldwork behind founder pitch decks, focusing on recurring operating budgets and runway without external subsidies.",
+          "zh": "脱离演示厅话术，连续八个月直查 41 家湾区 AI 初创的付费留存与主营现金流存续能力。"
         },
         "methodology": {
-          "en": "In San Francisco, semi-structured interviews bypassed model benchmarks to focus on procurement timelines, SOC-2 and zero-data-retention clauses, and whether heavy reasoning queries eroded fixed monthly seat revenue. On the consumer side, fieldwork mapped FDA nutrition-panel requirements, wholesale slotting allowances, and ambient versus cold-chain spoilage across packaged-food SKUs and Bay Area commercial kitchens.",
-          "zh": "在湾区访谈中，议题刻意绕开模型跑分演示，集中询问大客户采购周期、零数据留存合规条款，以及高频推理账单是否压缩了固定订阅席位毛利。在食品与餐饮端，则逐项对照 FDA 营养标签规定、常温与冷链头程损耗、批发商扣点以及湾区商圈中餐厨房的排班人效。"
+          "en": "Two-tier financial evidence: VC-provided financial reports directly reviewed for 5 startups; primary founder interviews and disclosed mechanics for 36 startups; insufficient disclosures classified as unverified.",
+          "zh": "两级财务核验口径：5 家直接审阅 VC 提供财报，36 家开展创始人访谈并严谨将披露不足样本归入「无法确认」。"
         },
         "findings": {
-          "en": "Both sectors encountered the same constraint: mid-chain unit economics outweigh top-of-funnel demand narratives. Domestic e-commerce food brands routinely lost margin once pallet minimums, slotting fees, and 60-day broker payment terms applied. Similarly, Bay Area AI products stalled at renewal unless they embedded cleanly into systems of record and routed routine tasks to smaller, lower-cost models.",
-          "zh": "两个行业呈现出相似规律：决定长期存续的关键通常位于中游账期、合规与渠道成本之中。国内线上畅销食品一旦叠加托盘起订量、商超进场费与六十天回款周期，原有定价便难以为继；湾区 AI 软件即便初期演示突出，若未能嵌入客户核心记录系统并建立大小模型分层路由，试点结束后仍面临停用。"
+          "en": "Only 2 pre-existing cross-border e-commerce operators demonstrated positive operating cash flow at the time of observation; 39 cycled external venture and infra investor capital back into GPU and inference invoices.",
+          "zh": "仅 2 家既有跨境电商主体具备观察期正向经营现金流；其余 39 家沦为融资输血与算力账单之间的资金导管。"
         },
         "reflection": {
-          "en": "Moving between enterprise software operators and wholesale logistics keeps assumptions grounded in verifiable unit costs rather than narrative momentum.",
-          "zh": "在软件团队与实体货运账期之间交叉对照，有助于让商业判断始终回到可核验的单位成本，而非停留在叙事层面。"
+          "en": "Software defensibility rests on proprietary workflows, distribution control, or physical margins underneath rather than bare prompt wrappers.",
+          "zh": "脱离工作流锚点与真实毛利底座的包装层，在基础模型快速迭代中难以构筑有效护城河。"
         }
       },
-      "methodologySteps": [
+      "methodologySteps": [],
+      "keyFindings": { "en": [], "zh": [] },
+      "pullQuote": { "text": { "en": "", "zh": "" } },
+      "marginNotes": [],
+      "galleryImages": [],
+      "externalLinks": [],
+      "pdfUrl": ""
+    },
+    {
+      "slug": "na-food-study",
+      "index": "03",
+      "category": { "en": "Consumer & Retail Supply Chain", "zh": "消费零售与餐饮供应链田野" },
+      "role": { "en": "Independent Research & Strategy Consultant", "zh": "独立研究与策略顾问" },
+      "title": {
+        "en": "North America Prepared Meals & Bay Area Dining Supply Chain",
+        "zh": "北美预制餐实测（n = 26）与湾区商业餐饮供应链解剖"
+      },
+      "tagline": {
+        "en": "Two-week 20-meal benchmark across HelloFresh, CookUnity, Factor 75, and Trifecta paired with an April 2026 consumer survey (n = 26) and store-level Bay Area dining unit economics across FiDi, Palo Alto, and San Jose.",
+        "zh": "两周 20 份餐品横向实测（HelloFresh / CookUnity / Factor 75 / Trifecta）叠加 2026 年 4 月一手问卷（n = 26）与旧金山 FiDi、帕罗奥图及圣何塞餐饮供应链深度拆解。"
+      },
+      "period": "Jun 2025 – Apr 2026",
+      "location": {
+        "en": "San Francisco Bay Area & North America",
+        "zh": "旧金山湾区与北美市场"
+      },
+      "coverImage": "",
+      "methods": {
+        "en": ["2-Week 4-Brand Audit", "April 2026 Survey (n=26)", "Bay Area Store Floor Economics", "FDA Label Checks"],
+        "zh": ["4 品牌两周 20 餐实测", "2026 年 4 月问卷 (n=26)", "湾区门店成本观测", "FDA 标签核对"]
+      },
+      "highlights": [
         {
-          "title": { "en": "Regulatory & Label Screening", "zh": "FDA 标签与进口合规排查" },
-          "detail": {
-            "en": "Checked additive lists, bilingual nutrition formatting, and CBP clearance prerequisites before projecting retail price ladders.",
-            "zh": "先行排查食品添加剂清单、英文营养成分表规范与清关前提条件，再反推零售建议价与利润空间。"
-          }
+          "value": "4 Brands / 20 Meals",
+          "label": { "en": "HelloFresh · CookUnity · Factor 75 · Trifecta", "zh": "三大配送形态共 20 份样本实测" }
         },
         {
-          "title": { "en": "SF AI Operator Interviews", "zh": "旧金山 AI 团队访谈" },
-          "detail": {
-            "en": "Documented enterprise security review delays, usage-tier unit economics, and workflow retention mechanics from founders.",
-            "zh": "围绕企业安全审计周期、阶梯模型路由毛利与日常留存机制开展一线创始人访谈并整理笔记。"
-          }
+          "value": "n = 26",
+          "label": { "en": "Primary Survey (76.2% <= $15 Price Cap)", "zh": "一手问卷（76.2% 锚定 <= $15）" }
         },
         {
-          "title": { "en": "Distributor & Kitchen Unit Economics", "zh": "渠道毛利与商圈餐饮实测" },
-          "detail": {
-            "en": "Benchmarked regional distributor margins against direct-to-restaurant commissary delivery and neighborhood repeat cadence.",
-            "zh": "对比区域食品批发商分级利润、中央厨房配送半径以及湾区本地商圈餐饮的复购密度。"
-          }
+          "value": "~$19/hr · 35%",
+          "label": { "en": "Bay Area Wage Floor & Labor-Cost Redline", "zh": "湾区时薪底线与人力成本红线" }
         }
       ],
-      "keyFindings": {
-        "en": [
-          "Packaged-food margins frequently collapse mid-chain unless slotting allowances, broker cuts, and shelf-life rotation are baked in before export.",
-          "Enterprise AI teams win renewal budgets by owning compliance logs and core record workflows—not by beating generic benchmarks by three points.",
-          "Bay Area dining survival relies heavily on commissary scheduling discipline and weekday repeat customers rather than grand-opening social hype."
-        ],
-        "zh": [
-          "消费食品出海若只算 FOB 离岸价与终端零售价，极易在进场费、分销回款期和临期折价环节亏损。",
-          "企业级 AI 能否续约取决于是否接管核心审计台账与合规记录，而非单次基准测试多出几个百分点。",
-          "湾区商业餐饮的抗周期能力几乎完全依赖后厨备餐人效和工作日常客密度，而不是开业首月排队热度。"
-        ]
-      },
-      "pullQuote": {
-        "text": {
-          "en": "Whether looking at enterprise AI procurement or a jar of chili crisp waiting for a grocery endcap, middle-of-chain friction decides what actually stays.",
-          "zh": "不管是企业采购 AI 软件，还是辣椒酱试图摆上北美商超货架，决定生死的从来不是开头有多热闹，而是中游那些枯燥的规则与账期。"
-        }
-      },
-      "marginNotes": [
-        {
-          "label": { "en": "Geography", "zh": "田野范围" },
-          "text": {
-            "en": "Primary interviews in San Francisco & South Bay; retail benchmarking across California & Northeast supermarkets.",
-            "zh": "主要访谈集中在旧金山及南湾，零售与商超标的对标覆盖加州及美东主流亚超与连锁店。"
-          }
+      "narrative": {
+        "context": {
+          "en": "Bridging Bay Area commercial dining unit-cost constraints with household prepared-meal demand.",
+          "zh": "打通湾区商业餐饮用工租金红线与北美家庭便捷正餐需求。"
         },
-        {
-          "label": { "en": "Related Essays", "zh": "延伸随笔" },
-          "text": {
-            "en": "Expanded field essays published at /notes/essays/two-out-of-forty-one and /notes/essays/the-frozen-rice-problem.",
-            "zh": "完整长文分析见《41 家里的 2 家》与《冷冻米饭的物理难题》。"
-          }
+        "methodology": {
+          "en": "Two-week product tasting, April 2026 survey (21 buyers, 5 non-buyers), and FiDi/Palo Alto/San Jose commercial dining audits.",
+          "zh": "居家 1100W 微波实测、n=26 问卷调查与金三角商圈门店一线记录。"
+        },
+        "findings": {
+          "en": "De-hydrated frozen starch, aged sauces, and rigid weekly subscriptions collide directly with buyers favoring <=$15 non-subscription grocery aisles (71.4% Weee!/Yamibuy/Amazon).",
+          "zh": "微波干米饭脱水与周订锁死摩擦，与 71.4% 信赖亚裔线上商超的单买偏好形成显著错位。"
+        },
+        "reflection": {
+          "en": "Middle-of-chain packaging physics and non-recurring retail distribution decide market traction.",
+          "zh": "中游复热工程与非订阅制零售渠道共同决定出海食品的真实留存。"
         }
-      ],
+      },
+      "methodologySteps": [],
+      "keyFindings": { "en": [], "zh": [] },
+      "pullQuote": { "text": { "en": "", "zh": "" } },
+      "marginNotes": [],
       "galleryImages": [],
       "externalLinks": [],
       "pdfUrl": ""
     },
     {
       "slug": "dheafrica",
-      "index": "03",
+      "index": "04",
       "category": { "en": "Global Supply Chain", "zh": "跨国供应链协同" },
       "role": { "en": "Field Project & Supply-Chain Coordinator", "zh": "实地项目与供应链协调人" },
       "title": {

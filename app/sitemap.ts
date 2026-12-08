@@ -18,8 +18,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/ventures/",
     "/lab/",
     "/notes/",
-    "/notes/essays/",
-    "/notes/curations/",
     "/about/",
   ];
 
@@ -27,7 +25,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...researchData.caseStudies.map((c) => `/research/${c.slug}/`),
     ...venturesData.projects.map((p) => `/ventures/${p.slug}/`),
     ...labData.artifacts.map((a) => `/lab/${a.slug}/`),
-    ...getAllNotes().map((n) => `/notes/essays/${n.slug}/`),
+    ...getAllNotes().map((n) => `/notes/${n.slug}/`),
   ];
 
   return [...staticPaths, ...dynamicPaths].map((routePath) => ({

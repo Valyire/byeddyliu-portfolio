@@ -272,11 +272,11 @@ export const siteConfig: SiteConfig = {
       },
     },
     {
-      slug: "two-out-of-forty-one",
-      href: "/notes/essays/two-out-of-forty-one",
+      slug: "bay-area-ai",
+      href: "/ventures/bay-area-ai",
       title: {
-        en: "Two Out of Forty-One — Bay Area AI Startup Field Notes",
-        zh: "41 家里的 2 家 — 旧金山湾区 AI 初创田野笔记",
+        en: "Two Out of Forty-One — Bay Area AI Startup Field Study",
+        zh: "41 家里的 2 家 — 旧金山湾区 AI 初创田野调研",
       },
       domain: { en: "Commercial Fieldwork", zh: "商业田野调研" },
       year: "2026",
@@ -370,7 +370,7 @@ export const siteConfig: SiteConfig = {
           id: "costs-of-war",
           href: "/research/costs-of-war",
           label: {
-            en: "Costs of War & Spatial GIS",
+            en: "Costs of War & GIS",
             zh: "战争代价项目与空间 GIS",
           },
           caption: {
@@ -379,36 +379,15 @@ export const siteConfig: SiteConfig = {
           },
         },
         {
-          id: "south-china-sea",
-          href: "/research/south-china-sea",
-          label: {
-            en: "South China Sea Policy Exercise",
-            zh: "南海局势政策推演备忘录",
-          },
-          caption: {
-            en: "Brown MPA 48-Hour Exercise · UN DPPA Audience",
-            zh: "布朗 MPA 48 小时推演 · 模拟受众 UN DPPA",
-          },
-        },
-        {
           id: "papers",
           href: "/research/papers",
           label: {
-            en: "Empirical Papers & Policy",
-            zh: "实证论文与政策档案",
+            en: "Papers & Policy Exercises",
+            zh: "实证论文与政策推演",
           },
           caption: {
-            en: "Fast Fashion ESG, Middle Class & Bay-Delta",
-            zh: "快时尚 ESG、中国中产研究与加州流域治理",
-          },
-        },
-        {
-          id: "agenda",
-          href: "/research#agenda",
-          label: { en: "Research Agenda", zh: "核心研究议程" },
-          caption: {
-            en: "Environmental governance & green infrastructure",
-            zh: "环境治理、绿色基建与跨区域实证政策",
+            en: "Middle Class, Fast Fashion, Bay-Delta & SCS",
+            zh: "中国中产、快时尚 ESG、加州流域与南海推演",
           },
         },
       ],
@@ -422,7 +401,7 @@ export const siteConfig: SiteConfig = {
           id: "ucircle",
           href: "/ventures/ucircle",
           label: {
-            en: "Ucircle Campus Platform",
+            en: "Ucircle Platform",
             zh: "Ucircle 高校社区项目",
           },
           caption: {
@@ -431,23 +410,35 @@ export const siteConfig: SiteConfig = {
           },
         },
         {
-          id: "fieldwork",
-          href: "/ventures/fieldwork",
+          id: "bay-area-ai",
+          href: "/ventures/bay-area-ai",
           label: {
-            en: "NA & Bay Area Fieldwork",
-            zh: "北美消费与湾区 AI 田野",
+            en: "Bay Area AI Field Study",
+            zh: "湾区 41 家 AI 初创田野调研",
           },
           caption: {
-            en: "41 AI startups & 4 NA prepared-meal brands",
-            zh: "41 家 AI 初创访谈与 4 家北美预制餐实测",
+            en: "41 startups · 5 VC reports + 36 interviews",
+            zh: "41 家样本 · 5 份 VC 财报 + 36 家访谈",
+          },
+        },
+        {
+          id: "na-food-study",
+          href: "/ventures/na-food-study",
+          label: {
+            en: "NA Food & Dining Study",
+            zh: "北美预制餐与湾区餐饮研究",
+          },
+          caption: {
+            en: "4 brands (20 meals) · n=26 survey · Golden Triangle",
+            zh: "4 品牌实测 · n=26 问卷 · 金三角餐饮经济",
           },
         },
         {
           id: "dheafrica",
           href: "/ventures/dheafrica",
           label: {
-            en: "DHEAfrica Supply Chain",
-            zh: "DHEAfrica 跨国医疗供应链",
+            en: "DHEAfrica Logistics",
+            zh: "DHEAfrica 跨国医疗物流",
           },
           caption: {
             en: "UC Davis & Congolese clinic freight coordination",
@@ -462,24 +453,24 @@ export const siteConfig: SiteConfig = {
       label: { en: "Lab", zh: "实验室" },
       children: [
         {
-          id: "diplosync",
-          href: "/lab/diplosync",
-          label: {
-            en: "Diplosync (IR Research Prototype)",
-            zh: "Diplosync 国际关系研究原型",
-          },
+          id: "osint-nexus",
+          href: "/lab/osint-nexus",
+          label: { en: "OSINT Nexus", zh: "OSINT Nexus · 情报工作台" },
           caption: {
-            en: "Search-grounded IR reasoning & drafting",
-            zh: "检索锚定地缘推理与写作组织",
+            en: "Open-corpus ingestion, Maltego & human judgment",
+            zh: "开放语料汇入、Maltego 映射与人工研判",
           },
         },
         {
-          id: "osint-nexus",
-          href: "/lab/osint-nexus",
-          label: { en: "OSINT Nexus", zh: "OSINT Nexus 开源情报" },
+          id: "diplosync",
+          href: "/lab/diplosync",
+          label: {
+            en: "Diplosync",
+            zh: "Diplosync · 国际关系学术原型",
+          },
           caption: {
-            en: "Open-source signal triage & spatial mapping",
-            zh: "公开信号汇集与空间实体映射",
+            en: "Google AI Studio · search-grounded writing",
+            zh: "检索锚定分析与长篇写作工具",
           },
         },
         {
@@ -500,26 +491,6 @@ export const siteConfig: SiteConfig = {
       id: "notes",
       href: "/notes",
       label: { en: "Notes", zh: "随笔" },
-      children: [
-        {
-          id: "essays",
-          href: "/notes/essays",
-          label: { en: "Essays & Field Notes", zh: "田野笔记与随笔" },
-          caption: {
-            en: "Bilingual MDX dispatches",
-            zh: "中英双语长文随笔",
-          },
-        },
-        {
-          id: "curations",
-          href: "/notes/curations",
-          label: { en: "Curations & Reading List", zh: "展陈观察与个人书架" },
-          caption: {
-            en: "Exhibitions, strategy notes & books",
-            zh: "美术馆笔记、博弈思考与书单",
-          },
-        },
-      ],
     },
     {
       id: "about",

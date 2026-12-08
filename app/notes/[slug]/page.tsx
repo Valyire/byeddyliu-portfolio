@@ -20,7 +20,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const post = getNoteBySlug(slug);
-  if (!post) return { title: "Essay Not Found" };
+  if (!post) return { title: "Note Not Found" };
 
   return {
     title: `${post.title_en} · ${post.title_zh}`,
@@ -34,7 +34,7 @@ export async function generateMetadata({
   };
 }
 
-export default async function EssayDetailPage({
+export default async function NoteDetailPage({
   params,
 }: {
   params: Promise<{ slug: string }>;
