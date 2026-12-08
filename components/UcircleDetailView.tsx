@@ -142,46 +142,82 @@ export function UcircleDetailView() {
           <div className="max-w-[68ch] space-y-5">
             <h2 className="font-editorial text-2xl sm:text-[1.75rem] text-[#161615] dark:text-[#EFECE6]">
               {lang === "en"
-                ? "01. Fragmented Groups & The Student Union Gap"
-                : "01. 碎片化微信群与学联数字化缺口"}
+                ? "01. The Fragmented Student Ecosystem"
+                : "01. 碎片化的海外学生生态与工具缺口"}
             </h2>
             <p className="text-[15.5px] leading-[1.75] text-[#161615]/85 dark:text-[#EFECE6]/85">
               {lang === "en"
-                ? "Before arriving in California, Boston, or London, overseas Chinese students relied on fragmented WeChat groups for course registration (Pass Time), housing subleases, second-hand trading, parcel forwarding, and peer Q&A. Open chat groups were routinely overrun by commercial spam accounts."
-                : "赴美或赴英就读之前，中国留学生长期依靠分散的微信群处理选课（Pass Time）、租房转租、二手闲置、海外转运与校内互助；由于缺乏身份过滤，公开群聊通常在一个学期内便被商业广告账号占满。"}
+                ? "Before arriving in California, Boston, or London, incoming international students depended on sprawling WeChat chat threads for course registration (Pass Time), apartment subleases, second-hand furniture turnover, cross-border parcel forwarding, and roommate matching. With zero identity screening at entry, public group chats were routinely saturated by commercial spam and unverified brokers within weeks of orientation."
+                : "赴加州、波士顿或伦敦就读之前，留学生长期依靠分散的微信群处理选课（Pass Time）、租房转租、二手家具流通与跨境转运。由于缺少入口核验，公开群聊往往在迎新几周内便被商业广告账号与灰产中介淹没。"}
             </p>
             <p className="text-[15.5px] leading-[1.75] text-[#161615]/85 dark:text-[#EFECE6]/85">
               {lang === "en"
-                ? "Student unions (CSSAs) faced a parallel administrative bottleneck: they lacked lightweight tools to verify student status against university domains, organize more than 100 course-specific groups per campus, and digitize local merchant discounts beyond physical cards."
-                : "海外高校中国学联（CSSA）也面临相应的管理瓶颈：缺乏轻量化软件工具来自动核验在校生邮箱、管理单校上百个按课程划分的互助群组，并将周边商户优惠纳入可核销的线上目录。"}
+                ? "Student unions (CSSAs) faced a parallel administrative bottleneck: volunteers possessed strong event-organizing credibility on campus, yet lacked lightweight software tooling to authenticate active university emails, index more than 100 course-specific study chats, or digitize neighborhood business discounts beyond short-lived plastic cards."
+                : "各校中国学联（CSSA）也面临对称的结构短板：学生组织具备校内公信力与迎新动员能力，却缺少轻量级数字系统来自动化核验校内邮箱、管理每校上百个按课程划分的学业群组，或把零散商户折扣纳入可持续核销的数字账簿。"}
             </p>
           </div>
 
           {/* Bespoke Visual Component 1: 3-Layer System Diagram */}
           <UcircleSystemDiagram />
 
-          {/* Section 2: August 2025 Unit Economics Review & Strategic Sunset */}
-          <div className="max-w-[68ch]">
+          {/* Sections 2–4: Zero-CAC, Identity Gate & B2B2C, August 2025 Sunset */}
+          <div className="max-w-[68ch] space-y-10 mt-10">
+            <section className="space-y-4">
+              <h2 className="font-editorial text-2xl sm:text-[1.75rem] text-[#161615] dark:text-[#EFECE6]">
+                {lang === "en"
+                  ? "02. Zero-CAC Architecture & Modular Replication"
+                  : "02. 零买量增长架构与跨校模块化复制"}
+              </h2>
+              <p className="text-[15.5px] leading-[1.75] text-[#161615]/85 dark:text-[#EFECE6]/85">
+                {lang === "en"
+                  ? "Rather than purchasing transient ad bursts during fall orientation, we engineered a repeatable acquisition SOP anchored around three annual academic peaks: Pass Time course registration, the July housing migration window, and fall arrival. Each campus received Swiss-grid modular visual posters and partner announcements for UC/Boston chapters alongside UCL CSSA, deployed under a standardized \"4+2\" publishing cadence coordinating eight or more structured community hubs per campus."
+                  : "团队没有把有限资金消耗在开学季一次性竞价广告上，而是围绕选课窗口（Pass Time）、七月租房高峰与九月入学季三大年度周期搭建可复用内容体系：面向美国七校及伦敦大学学院（UCL）学联统一输出瑞士网格（Swiss-grid）模块化视觉海报，按标准化“4+2”运营 SOP 协同推进单校 8+ 核心场景社群运转。"}
+              </p>
+              <p className="text-[15.5px] leading-[1.75] text-[#161615]/85 dark:text-[#EFECE6]/85">
+                {lang === "en"
+                  ? "Verified WeChat Index attribution confirmed the resulting compounding loop: 97.41% of discovery arrived organically—split across Official Account long-form guides (73.58%), WeChat Search intent (23.83%), and Video Channels (2.59%)—with 0% paid ad dependency across multi-campus expansion."
+                  : "微信指数后台归因核验证实了复利效应：全站 97.41% 流量来自微信自然触达（公众号沉淀图文占 73.58%，搜一搜精准检索占 23.83%，视频号占 2.59%），在保持 0% 付费广告投放的前提下跑通跨校规模化冷启动。"}
+              </p>
+            </section>
+
+            <section className="space-y-4 pt-6 border-t border-[var(--hairline)]">
+              <h2 className="font-editorial text-2xl sm:text-[1.75rem] text-[#161615] dark:text-[#EFECE6]">
+                {lang === "en"
+                  ? "03. Identity Gate & B2B2C Commercialization"
+                  : "03. 学术邮箱准入闸口与 B2B2C 本地商业化"}
+              </h2>
+              <p className="text-[15.5px] leading-[1.75] text-[#161615]/85 dark:text-[#EFECE6]/85">
+                {lang === "en"
+                  ? "Every account inside the Mini-Program passed a mandatory .edu or .ac.uk email verification check before unlocking campus housing threads or the A–Z faculty and 100+ course-code directory (such as UCL's AMER0010–0039 sequences). By suppressing broker noise early, ordinary student listings stayed credible—for instance, a single student second-hand post on the UCL plaza accumulated 517 organic views within five days—scaling the platform to 15,000+ verified students across eight campuses."
+                  : "小程序从产品底层强制要求所有用户完成 .edu 或 .ac.uk 学术邮箱验证码核验，方可解锁本校租房贴与按 A–Z 院系及 100+ 课程编号索引的“课友群”矩阵（如 UCL 的 AMER0010–0039 序列）。门槛清晰降低了广场噪音量级，单条 UCL 学生二手帖在 5 天内即可获得 517 次自然浏览，平台累计沉淀美英 8 校 15,000+ 实名认证在校生。"}
+              </p>
+              <p className="text-[15.5px] leading-[1.75] text-[#161615]/85 dark:text-[#EFECE6]/85">
+                {lang === "en"
+                  ? "That verified zip-code density powered local B2B2C onboarding: more than 100 neighborhood merchants across Boston and London Bloomsbury (mapped by walking distance from <300m to 561m from UCL along Gower St, Ridgmount St, and Goodge St) integrated directly with the £3/year digital CSSA membership card inside the Mini-Program."
+                  : "实名且精确到校区邮编的流量池，使本地 B2B2C 合作拥有明确转化依据：团队陆续接入波士顿及伦敦 Bloomsbury（按距 UCL 步行距离由不足 300 米至 561 米排列，覆盖 Gower St、Ridgmount St 与 Goodge St）逾 100 家生活及餐饮商户，并与 £3/年的数字学联会员卡打通线上核销。"}
+              </p>
+            </section>
+
             <section className="my-10 border-l-2 border-[#7C2D36] dark:border-[#C05A66] pl-6 py-1 space-y-4">
               <div className="text-xs font-medium text-[#7C2D36] dark:text-[#C05A66]">
                 {lang === "en"
-                  ? "02. August 2025 Unit Economics Review & Strategic Sunset"
-                  : "02. 2025 年 8 月单位经济复核与战略归档"}
+                  ? "04. August 2025 Unit Economics Retrospective & Strategic Sunset"
+                  : "04. 2025 年 8 月单位经济复盘与主动战略归档"}
               </div>
               <h2 className="font-editorial text-2xl sm:text-[1.75rem] text-[#161615] dark:text-[#EFECE6]">
                 {lang === "en"
                   ? "Why We Voluntarily Archived the Standalone Mini-Program"
-                  : "为什么团队决定主动归档独立小程序"}
+                  : "为什么团队选择在规模平稳时主动归档独立小程序"}
               </h2>
               <p className="text-[15.5px] leading-[1.75] text-[#161615]/85 dark:text-[#EFECE6]/85">
                 {lang === "en"
-                  ? "By mid-2025, top-line metrics appeared sound: 15,000+ verified student accounts and low customer acquisition cost. A unit-economics review conducted in August 2025, however, showed that moderating hundreds of course-level WeChat groups per campus, building bespoke student-union features, and sustaining multi-city offline merchant partnerships in Boston and London depended on heavy bilateral human operations."
-                  : "至 2025 年年中，项目在注册规模与自然获取指标上保持稳定（15,000+ 实名用户、零付费买量成本）。但在 2025 年 8 月进行单位经济（Unit Economics）核算时，结果显示单校上百个课友群的日常维护、面向不同学联的定制开发以及波士顿、伦敦多城市线下商户对接，均需要持续投入高强度双边人力运营。"}
+                  ? "By mid-2025, top-line vanity numbers looked healthy: 15,000+ verified accounts and near-zero paid acquisition cost. Yet a rigorous unit-economics review conducted in August 2025 laid bare the underlying operational ceiling. Moderating more than 100 course-level groups per university, maintaining bespoke student-union integrations, and servicing fragmented local merchant campaigns in Boston and London demanded heavy bilateral manual operations."
+                  : "至 2025 年年中，前端规模与流量指标依然平稳（15,000+ 实名账户、零付费买量）。但在 2025 年 8 月进行的单位经济（Unit Economics）复核中，业务天花板清晰显现：单校上百个课友群的内容风控、响应不同学联定制需求以及波士顿、伦敦多城线下商户的反复排期对账，高度依赖重人力双边统筹。"}
               </p>
               <p className="text-[15.5px] leading-[1.75] text-[#161615]/85 dark:text-[#EFECE6]/85">
                 {lang === "en"
-                  ? "That operational overhead did not scale cleanly against low-ticket £3/year membership pricing and seasonal merchant cycles. Rather than subsidizing unscalable manual workflows, the team proactively archived the standalone Mini-Program in August 2025 while retaining its standardized private-traffic SOPs and ongoing shareholder advisory structure."
-                  : "在 £3/年低客单价会员卡及强季节性商户投放约束下，重人力双边运营难以随校数增加摊薄成本。团队于 2025 年 8 月主动归档了独立小程序，保留标准化私域与内容运营 SOP，本人继续以股东及顾问身份参与战略评估。"}
+                  ? "Low-ticket £3/year digital membership fees and seasonal merchant windows could not absorb that recurring labor load across additional campuses without eroding quality. Rather than prolonging unscalable bilateral overhead, we proactively archived the standalone Mini-Program in August 2025—preserving our standardized acquisition SOPs and continuing my role in an ongoing shareholder and strategic advisory capacity."
+                  : "低客单价的 £3/年数字会员费与高度集中在学期初的商户预算，不足以在继续拓校的同时摊薄持续增长的人力运维成本。与其依靠低效人工继续补贴平台，团队于 2025 年 8 月决定主动战略归档独立小程序，将可复用的私域内容 SOP 资产封存留档，本人亦持续作为股东及顾问参与杭州全岸科技的后续战略评估。"}
               </p>
             </section>
           </div>

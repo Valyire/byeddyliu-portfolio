@@ -1,15 +1,26 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 import Link from "next/link";
-import { ArrowLeft } from "lucide-react";
+import { ArrowLeft, ChevronDown } from "lucide-react";
 import researchData from "@/data/research.json";
 import { useLanguage } from "./LanguageProvider";
 import { PageFade } from "./EditorialMotion";
 
+interface DigestSection {
+  index: string;
+  title: { en: string; zh: string };
+  body: { en: string; zh: string };
+}
+
 export function PapersArchiveView() {
   const { lang } = useLanguage();
   const { empiricalStudies } = researchData;
+  const [openDigests, setOpenDigests] = useState<Record<string, boolean>>({});
+
+  const toggleDigest = (id: string) => {
+    setOpenDigests((prev) => ({ ...prev, [id]: !prev[id] }));
+  };
 
   return (
     <PageFade className="mx-auto max-w-7xl px-6 py-14 sm:px-10 sm:py-20">
@@ -113,6 +124,54 @@ export function PapersArchiveView() {
                   )}
                 </figure>
               )}
+
+              {"extendedDigest" in study &&
+                Array.isArray(study.extendedDigest) &&
+                study.extendedDigest.length > 0 && (
+                  <div className="border border-[var(--hairline)] bg-[#ECE8E0]/30 dark:bg-[#1A1917]/50">
+                    <button
+                      type="button"
+                      onClick={() => toggleDigest(study.id)}
+                      aria-expanded={Boolean(openDigests[study.id])}
+                      className="w-full flex items-center justify-between gap-4 px-5 py-3.5 text-left text-xs font-medium text-[#161615] dark:text-[#EFECE6] hover:text-[#7C2D36] dark:hover:text-[#C05A66] transition-colors cursor-pointer"
+                    >
+                      <span>
+                        {openDigests[study.id]
+                          ? lang === "en"
+                            ? "Hide Reading Digest (4 Sections)"
+                            : "收起精读摘要（四节实证详述）"
+                          : lang === "en"
+                          ? "Extended Reading Digest (4 Sections)"
+                          : "展开精读摘要（四节实证详述）"}
+                      </span>
+                      <ChevronDown
+                        className={`h-4 w-4 shrink-0 transition-transform duration-200 ${
+                          openDigests[study.id] ? "rotate-180" : ""
+                        }`}
+                      />
+                    </button>
+
+                    {openDigests[study.id] && (
+                      <div className="border-t border-[var(--hairline)] divide-y divide-[var(--hairline)] px-5">
+                        {(study.extendedDigest as DigestSection[]).map((sec) => (
+                          <div key={sec.index} className="py-5 space-y-1.5">
+                            <div className="flex items-baseline gap-2.5">
+                              <span className="font-mono text-[11px] text-[#7C2D36] dark:text-[#C05A66]">
+                                {sec.index}
+                              </span>
+                              <h3 className="font-editorial text-lg text-[#161615] dark:text-[#EFECE6]">
+                                {sec.title[lang]}
+                              </h3>
+                            </div>
+                            <p className="text-[14.5px] leading-[1.75] text-[#6B6862] dark:text-[#9B968E]">
+                              {sec.body[lang]}
+                            </p>
+                          </div>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                )}
             </div>
           </article>
         ))}

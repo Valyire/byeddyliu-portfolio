@@ -86,20 +86,6 @@
         }
       }
     ],
-    "bayAreaDining": {
-      "label": {
-        "en": "Companion Supply-Chain Note · Bay Area Commercial Dining",
-        "zh": "补充观察 · 湾区商业餐饮与中心厨房供应链"
-      },
-      "title": {
-        "en": "The $19/hr Labor Floor, 35% Cost Threshold & Hub-and-Spoke Kitchens",
-        "zh": "$19/小时用工底线、35% 人力阈值与“中心厨房 + 轻前端”模式"
-      },
-      "body": {
-        "en": "Parallel store-level observations across Bay Area commercial corridors confirm the same cost geometry forcing prepared meals forward. A near-$19/hr entry labor floor routinely pushes full-service kitchens past a 35% labor-cost ratio. Mature restaurant groups increasingly respond with a Hub-and-Spoke architecture—concentrating heavy prep in industrial central kitchens across Sunnyvale and Mountain View to supply compact assembly storefronts in high-rent Palo Alto and San Francisco FiDi—producing a K-shaped split between high-touch social dining and high-efficiency prepared takeaway.",
-        "zh": "在旧金山湾区商圈开展门店观测时，能够观察到驱动便捷正餐渗透的同一组成本力学：接近 $19/小时的一线人力底线往往将传统堂食厨房的人力成本占比推高至 35% 以上。成熟连锁餐饮由此普遍转向 Hub-and-Spoke 枢纽放射架构——将洗切烹调等重工序收口至桑尼维尔（Sunnyvale）与山景城（Mountain View）的工业级中心厨房，再向帕罗奥图（Palo Alto）与旧金山金融区（FiDi）的高租金轻前端门店配送组装，直接造就了高频社交正餐与高效率外带便餐之间的“K 型分化”。"
-      }
-    },
     "pullQuote": {
       "text": {
         "en": "Thirty-nine out of forty-one balance sheets worked like pass-through valves: capital arrived from VCs and infra backers, paid token invoices, and left little operating surplus behind.",
@@ -191,19 +177,90 @@
         }
       }
     ],
+    "surveyNuances": {
+      "title": {
+        "en": "Granular Survey Nuances & Conversion Triggers (n = 26)",
+        "zh": "消费场景、退避诱因与真实转化细节（n = 26）"
+      },
+      "items": [
+        {
+          "label": { "en": "Primary Consumption Occasions", "zh": "核心食用场景" },
+          "detail": {
+            "en": "Demand concentrates in weekday lunches, rushed weeknight dinners, and late-night snacks where full cooking exceeds a 20-minute budget.",
+            "zh": "高频购买集中于工作日午餐、下班后简餐与深夜加餐场景，共同约束是完整备菜与洗锅时间需控制在二十分钟以内。"
+          }
+        },
+        {
+          "label": { "en": "Secondary Repurchase Deterrents", "zh": "复购次级障碍" },
+          "detail": {
+            "en": "Beyond menu fatigue and flat seasoning (66.7%), buyers repeatedly flagged misleading tray portion sizes and excessive single-use thermal packaging waste.",
+            "zh": "除菜单轮换少与风味平庸（66.7%）外，受访者反复指出包装盒视觉与实际份量落差以及过度隔热包材造成的丢弃负担。"
+          }
+        },
+        {
+          "label": { "en": "Reheat Equipment Split", "zh": "复热方式分布" },
+          "detail": {
+            "en": "While 66.7% require a 3–5 minute microwave cycle, secondary household segments rely on 10-minute skillet stir-fries, air-fryer/oven crisping, or sealed water-bath pouches.",
+            "zh": "虽有 66.7% 消费者锁定 3–5 分钟微波复热窗口，其余家庭用户则倾向 10 分钟平底锅快炒、空气炸锅/烤箱或水浴袋复热。"
+          }
+        },
+        {
+          "label": { "en": "Stated Anxiety vs. Conversion Reality", "zh": "口头顾虑与转化权重" },
+          "detail": {
+            "en": "Among non-buyers (n = 5, 1–5 scale), 'zero-additive / organic' clean labels scored only 2.6 / 5.0—far below restaurant-grade taste and freshness (4.6 / 5.0) and complex hard-to-cook regional dishes (4.6 / 5.0).",
+            "zh": "在未购人群（n = 5，1–5 分）中，“零添加/有机”标签仅获 2.6 / 5.0 分，显著低于接近堂食口感（4.6 / 5.0）与家常难自制硬菜（4.6 / 5.0）。"
+          }
+        }
+      ]
+    },
     "bayAreaDining": {
       "label": {
-        "en": "Companion Supply-Chain Note · Bay Area Commercial Dining",
-        "zh": "补充观察 · 湾区商业餐饮与中心厨房供应链"
+        "en": "Section A · Bay Area Commercial Dining Cost Floor & Operational Architecture",
+        "zh": "专题延展 · 湾区商业餐饮成本底线与运营架构"
       },
       "title": {
-        "en": "The $19/hr Labor Floor, 35% Cost Threshold & Hub-and-Spoke Kitchens",
-        "zh": "$19/小时用工底线、35% 人力阈值与“中心厨房 + 轻前端”模式"
+        "en": "From $19/hr Wages & 35%/10% Redlines to Hub-and-Spoke Kitchens",
+        "zh": "当一线时薪逼近 $19、人工与租金触及 35% / 10% 红线：湾区餐饮的三重演进"
       },
-      "body": {
-        "en": "Parallel store-level observations across Bay Area commercial corridors confirm the same cost geometry forcing prepared meals forward. A near-$19/hr entry labor floor routinely pushes full-service kitchens past a 35% labor-cost ratio. Mature restaurant groups increasingly respond with a Hub-and-Spoke architecture—concentrating heavy prep in industrial central kitchens across Sunnyvale and Mountain View to supply compact assembly storefronts in high-rent Palo Alto and San Francisco FiDi—producing a K-shaped split between high-touch social dining and high-efficiency prepared takeaway.",
-        "zh": "在旧金山湾区商圈开展门店观测时，能够观察到驱动便捷正餐渗透的同一组成本力学：接近 $19/小时的一线人力底线往往将传统堂食厨房的人力成本占比推高至 35% 以上。成熟连锁餐饮由此普遍转向 Hub-and-Spoke 枢纽放射架构——将洗切烹调等重工序收口至桑尼维尔（Sunnyvale）与山景城（Mountain View）的工业级中心厨房，再向帕罗奥图（Palo Alto）与旧金山金融区（FiDi）的高租金轻前端门店配送组装，直接造就了高频社交正餐与高效率外带便餐之间的“K 型分化”。"
-      }
+      "intro": {
+        "en": "Store-level observations across San Francisco Financial District (FiDi), Palo Alto (University Ave), and San Jose (Santana Row) explain why household prepared meals keep gaining demand despite weak incumbent execution. With the 2026 San Francisco minimum wage floor approaching $19/hour, full-service kitchens routinely hit a 35% labor-cost redline alongside a 10% occupancy rent ceiling—forcing three distinct operational adaptations.",
+        "zh": "面向旧金山金融区（FiDi）、帕罗奥图 University Ave 及圣何塞 Santana Row 商圈的门店一线成本观察，揭示了便捷正餐在既有产品并不完美的前提下仍持续扩容的结构诱因。随着 2026 年旧金山最低时薪底线逼近 $19/小时，传统堂食厨房普遍面临 35% 人力成本红线与 10% 租金占收比天花板，迫使区域连锁体系沿着三条具体路径重构运营。"
+      },
+      "responses": [
+        {
+          "index": "01",
+          "title": {
+            "en": "Hub-and-Spoke Supply Chains",
+            "zh": "枢纽—分支中心厨房（Hub-and-Spoke）"
+          },
+          "body": {
+            "en": "Operators separate heavy back-of-house preparation from high-rent dining corridors. Multi-unit brands such as Zareen's centralize spice blending, protein marination, and batch sauce work in lower-cost Sunnyvale and Mountain View commissaries to feed compact final-assembly storefronts on Palo Alto's University Ave.",
+            "zh": "餐饮品牌把高耗时初加工与高租金前厅拆开配置。以 Zareen's 等湾区多店品牌为例，将复杂香料研磨、肉类腌制与慢炖底料收口至桑尼维尔（Sunnyvale）与山景城（Mountain View）的低成本中央厨房，再向帕罗奥图等核心商圈的轻量化前端门店每日配送组装。"
+          }
+        },
+        {
+          "index": "02",
+          "title": {
+            "en": "Predictive Ops & Last-Mile Automation",
+            "zh": "三日需求预测与末端自动化履约"
+          },
+          "body": {
+            "en": "To trim prep waste and peak-hour labor pressure, operators deploy 3-day AI order forecasting reaching 85–90% accuracy (as seen across chains including Zareen's and Sweetgreen), pair automated robotic portioning with human final finishing inside formats like Sweetgreen's Infinite Kitchen, and pilot sidewalk delivery robots (Serve Robotics in Redwood City and parts of San Francisco) to offset steep urban courier fees.",
+            "zh": "面对排班刚性与外送费率压力，部分成熟门店引入准确率达 85–90% 的三日滚动 AI 备料预测（如 Zareen's 与 Sweetgreen），在 Sweetgreen Infinite Kitchen 中采用“机械臂自动定量分装 + 人工收尾打包”模式压缩后厨人手，并在红木城及旧金山部分街区测试 Serve Robotics 人行道无人配送车，以对冲高昂的最后一公里人力派送成本。"
+          }
+        },
+        {
+          "index": "03",
+          "title": {
+            "en": "Smaller Leases & K-Shaped Bifurcation",
+            "zh": "铺位面积收缩与消费端 K 型分化"
+          },
+          "body": {
+            "en": "New Bay Area restaurant footprints are leasing 30–50% smaller than pre-pandemic baselines while dedicating square footage to mobile pickup infrastructure—such as Chipotle's drive-up Chipotlane format, lifting per-square-foot revenue by roughly 20%. Consumer spend splits sharply into a K-shaped curve: high-touch social and business destinations (La Mar, China Live) at the top versus speed-and-value formats (Raising Cane's) and sub-$15 weekday prepared meals at the base.",
+            "zh": "新签商圈餐饮租约面积较疫情前普遍缩水 30–50%，转而将有限坪效让渡给移动自提动线（例如 Chipotle 增设独立取餐通道 Chipotlane 后，单位平方英尺营收提升约 20%）。终端消费随之呈现明确的 K 型分化：一端维持面向社交与商务宴请的强体验地标（如 La Mar、China Live），另一端则高速向高周转平价快餐（如 Raising Cane's）以及 $15 以内的工作日标准化预制正餐收敛。"
+          }
+        }
+      ]
     },
     "pullQuote": {
       "text": {

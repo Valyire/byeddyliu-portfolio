@@ -1085,7 +1085,53 @@
       "imageCaption": {
         "en": "Middle-class expansion (~3% to 50.8% / 700M+), cultural alignment, and parental investment distribution (n = 322).",
         "zh": "中国中产比例扩展（~3% 至 50.8% / 7 亿+）、价值取向与长沙家庭教育投资分布（n = 322）。"
-      }
+      },
+      "extendedDigest": [
+        {
+          "index": "01",
+          "title": {
+            "en": "The Puzzle: Compressed Class Formation vs. Modernization Theory",
+            "zh": "核心悖论：压缩式扩张与李普塞特假说的反差"
+          },
+          "body": {
+            "en": "Classical Western modernization theory (Seymour Martin Lipset) posits that rapid middle-income expansion generates individualist values and liberal political convergence. China's post-2000 middle class expanded from roughly ~3% of households in 2000 to 50.8% (over 700 million people) by 2018—compressing a century of stratification into two decades without replicating Western political attitudes.",
+            "zh": "李普塞特古典现代化理论预设中等收入群体壮大将同步推动个人主义转向与政治价值观趋同。然而中国中产比例自 2000 年约 3% 在短短十余年间跃升至 2018 年的 50.8%（逾 7 亿人），以高度压缩的轨迹完成了西方百年的阶层扩张，却并未表现出相应的政治西方化趋向。"
+          }
+        },
+        {
+          "index": "02",
+          "title": {
+            "en": "Cultural Continuity & Pragmatic Thrift",
+            "zh": "消费国际化背后的节俭储蓄理性"
+          },
+          "body": {
+            "en": "Synthesizing Zhou Xiaohong's (2005) national consumer panel alongside Miao Ying's (2017–2018) Ningbo fieldwork exposes a sharp split between outward consumer symbols and household balance sheets: over half of urban middle-class respondents emphasized saving discipline and 39% affirmed frugality as moral prudence despite buying global apparel and entertainment—while 82.2% in Ningbo continued endorsing Confucian or Taoist ethical norms.",
+            "zh": "对照周晓虹（2005）全国问卷与 Miao Ying（2017–2018）宁波一线调查可见，表面消费符号与家庭账本理性存在明确分层：逾半数家庭始终把防风险高储蓄视为刚性纪律、39% 坚持将节俭视作核心品德；在宁波样本中，更有 82.2% 受访者持续认同儒家或道家伦理规范。"
+          }
+        },
+        {
+          "index": "03",
+          "title": {
+            "en": "Confucian Family Hierarchy & GPA-Oriented Education",
+            "zh": "儒家代际托举与绩点（GPA）导向的教育配置"
+          },
+          "body": {
+            "en": "Changsha parent data (Zou, Anderson & Tsey, 2014; n = 322 families) demonstrates that rising disposable income intensified intergenerational academic pressure rather than eroding filial hierarchy: over two-thirds expected college completion+, 53.3% directly equated higher education with social status preservation, and 52.4% of extracurricular budgets funded exam-prep and GPA improvement compared to just 8.8% for arts or athletics.",
+            "zh": "长沙 322 户父母样本（Zou, Anderson & Tsey, 2014）揭示财富增长不仅未瓦解家庭权威，反而强化了代际学业投入：逾三分之二家庭期望子女完成本科及以上学历，53.3% 将学历直接等同于阶层地位锚点；课外预算中 52.4% 集中于围绕升学考评与 GPA 表现的学科补习，仅 8.8% 投向艺术或体育兴趣培养。"
+          }
+        },
+        {
+          "index": "04",
+          "title": {
+            "en": "Institutional Legitimacy & Geopolitical Backlash",
+            "zh": "第一代受益记忆、制度合法性与外部视角摩擦"
+          },
+          "body": {
+            "en": "Unlike Western cohorts born into mature welfare baselines, China's first-generation middle class experienced state infrastructure buildout and macro stability directly as personal mobility—accounting for why 54.3% in Ningbo viewed foreign political models as poorly suited to Chinese realities and 49.4% articulated explicit cultural confidence.",
+            "zh": "与生于成熟福利基线之上的西方中产不同，中国第一代中产亲历了交通基建完善与城市就业扩容所带来的个人跃升，并将稳定公共秩序视作资产安全的前提；这也解释了宁波样本中为何 54.3% 认为外来政治文化模板不契合本土国情、且 49.4% 表达出明确的文化自信。"
+          }
+        }
+      ]
     },
     {
       "id": "csa-fast-fashion-esg",

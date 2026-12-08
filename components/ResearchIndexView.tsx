@@ -61,6 +61,16 @@ export function ResearchIndexView() {
             <p className="text-[15px] leading-[1.75] text-[#6B6862] dark:text-[#9B968E]">
               {overview.agenda.intro[lang]}
             </p>
+            <div className="pt-2">
+              <Link
+                href="/notes/essays/infrastructure-and-carbon-lock-in"
+                className="text-xs text-[#7C2D36] dark:text-[#C05A66] underline underline-offset-4 hover:opacity-80"
+              >
+                {lang === "en"
+                  ? "Companion Essay: Infrastructure as Destiny →"
+                  : "延伸随笔：《基础设施即路径》→"}
+              </Link>
+            </div>
           </div>
 
           <div className="lg:col-span-7 divide-y divide-[var(--hairline)] border-y border-[var(--hairline)]">

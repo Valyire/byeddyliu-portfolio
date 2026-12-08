@@ -197,6 +197,27 @@ export function FieldworkDetailView() {
               </figure>
             )}
 
+            {/* Granular Survey Nuances */}
+            {studyB.surveyNuances && (
+              <div className="my-10 border-y border-[var(--hairline)] py-6 space-y-5">
+                <h3 className="font-editorial text-xl sm:text-2xl text-[#161615] dark:text-[#EFECE6]">
+                  {studyB.surveyNuances.title[lang]}
+                </h3>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                  {studyB.surveyNuances.items.map((item, idx) => (
+                    <div key={idx} className="space-y-1.5">
+                      <div className="text-[11px] font-mono text-[#7C2D36] dark:text-[#C05A66]">
+                        {item.label[lang]}
+                      </div>
+                      <p className="text-[13.5px] leading-[1.7] text-[#6B6862] dark:text-[#9B968E]">
+                        {item.detail[lang]}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
             {/* Bespoke Visual 2: Three Structural Frictions Editorial Table */}
             <div className="my-10">
               <h3 className="font-editorial text-xl sm:text-2xl text-[#161615] dark:text-[#EFECE6] mb-4">
@@ -251,18 +272,38 @@ export function FieldworkDetailView() {
               </div>
             </div>
 
-            {/* Bay Area Commercial Dining & Hub-and-Spoke Supply Chain */}
+            {/* Bay Area Commercial Dining & Operational Responses */}
             {studyB.bayAreaDining && (
-              <div className="my-10 border border-[var(--hairline)] bg-[#ECE8E0]/45 dark:bg-[#1A1917]/60 p-6 sm:p-7 space-y-2.5">
-                <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#7C2D36] dark:text-[#C05A66]">
-                  {studyB.bayAreaDining.label[lang]}
+              <div className="my-10 border border-[var(--hairline)] bg-[#ECE8E0]/45 dark:bg-[#1A1917]/60 p-6 sm:p-8 space-y-6">
+                <div className="space-y-2.5 border-b border-[var(--hairline)] pb-5">
+                  <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#7C2D36] dark:text-[#C05A66]">
+                    {studyB.bayAreaDining.label[lang]}
+                  </div>
+                  <h3 className="font-editorial text-xl sm:text-2xl text-[#161615] dark:text-[#EFECE6]">
+                    {studyB.bayAreaDining.title[lang]}
+                  </h3>
+                  <p className="text-[14.5px] leading-[1.75] text-[#6B6862] dark:text-[#9B968E]">
+                    {studyB.bayAreaDining.intro[lang]}
+                  </p>
                 </div>
-                <h3 className="font-editorial text-xl text-[#161615] dark:text-[#EFECE6]">
-                  {studyB.bayAreaDining.title[lang]}
-                </h3>
-                <p className="text-[14.5px] leading-[1.75] text-[#6B6862] dark:text-[#9B968E]">
-                  {studyB.bayAreaDining.body[lang]}
-                </p>
+
+                <div className="divide-y divide-[var(--hairline)]">
+                  {studyB.bayAreaDining.responses.map((resp) => (
+                    <div key={resp.index} className="py-5 first:pt-0 last:pb-0 space-y-1.5">
+                      <div className="flex items-baseline gap-2.5">
+                        <span className="font-mono text-[11px] text-[#7C2D36] dark:text-[#C05A66]">
+                          {resp.index}
+                        </span>
+                        <h4 className="font-editorial text-lg text-[#161615] dark:text-[#EFECE6]">
+                          {resp.title[lang]}
+                        </h4>
+                      </div>
+                      <p className="text-[14px] leading-[1.7] text-[#6B6862] dark:text-[#9B968E]">
+                        {resp.body[lang]}
+                      </p>
+                    </div>
+                  ))}
+                </div>
               </div>
             )}
 
