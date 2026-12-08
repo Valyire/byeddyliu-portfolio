@@ -8,7 +8,8 @@ import { siteConfig } from "@/config/site";
 import { useLanguage } from "./LanguageProvider";
 import { PageFade } from "./EditorialMotion";
 
-const TURNSTILE_SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY || "";
+const TURNSTILE_SITE_KEY =
+  process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY || "0x4AAAAAAGlnsKFPaL3xdEa-";
 
 declare global {
   interface Window {
@@ -41,6 +42,7 @@ export function AboutView() {
   const [status, setStatus] = useState<
     "idle" | "submitting" | "sent" | "fallback" | "error"
   >("idle");
+  const [errorDetail, setErrorDetail] = useState("");
   const widgetContainerRef = useRef<HTMLDivElement | null>(null);
   const widgetIdRef = useRef<string | null>(null);
 
@@ -48,9 +50,8 @@ export function AboutView() {
     aboutData.experienceLenses[activeLensIdx] || aboutData.experienceLenses[0];
 
   useEffect(() => {
-    if (!TURNSTILE_SITE_KEY || !turnstileReady || !widgetContainerRef.current) {
-      return;
-    }
+    if (!TURNSTILE_SITE_KEY || !widgetContainerRef.current) return;
+    if (!turnstileReady && !window.turnstile) return;
     if (!window.turnstile || widgetIdRef.current) return;
 
     widgetIdRef.current = window.turnstile.render(widgetContainerRef.current, {
@@ -70,6 +71,7 @@ export function AboutView() {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setStatus("submitting");
+    setErrorDetail("");
 
     try {
       const res = await fetch("/api/contact", {
@@ -89,6 +91,7 @@ export function AboutView() {
       const result = (await res.json()) as {
         ok?: boolean;
         fallbackMailto?: boolean;
+        error?: string;
       };
       if (result.ok) {
         setStatus("sent");
@@ -98,8 +101,9 @@ export function AboutView() {
         setStatus("fallback");
         return;
       }
-      throw new Error("Contact endpoint rejected submission");
-    } catch {
+      throw new Error(result.error || "Contact endpoint rejected submission");
+    } catch (err) {
+      setErrorDetail(err instanceof Error ? err.message : "");
       setStatus("error");
     } finally {
       if (widgetIdRef.current && window.turnstile) {
@@ -462,8 +466,8 @@ export function AboutView() {
               {status === "error" && (
                 <p className="text-xs text-[#7C2D36] dark:text-[#C05A66]">
                   {lang === "en"
-                    ? `Submission error. Please write directly to ${siteConfig.contacts.email}.`
-                    : `提交失败，请直接写信至 ${siteConfig.contacts.email}。`}
+                    ? `Submission error${errorDetail ? ` (${errorDetail})` : ""}. Please write directly to ${siteConfig.contacts.email}.`
+                    : `提交失败${errorDetail ? `（${errorDetail}）` : ""}，请直接写信至 ${siteConfig.contacts.email}。`}
                 </p>
               )}
 
