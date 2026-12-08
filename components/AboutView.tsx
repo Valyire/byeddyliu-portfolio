@@ -1,28 +1,67 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
+import Script from "next/script";
 import { CheckCircle2, FileText, Linkedin, Mail, Send } from "lucide-react";
 import aboutData from "@/data/about.json";
 import { siteConfig } from "@/config/site";
 import { useLanguage } from "./LanguageProvider";
 import { PageFade } from "./EditorialMotion";
 
+const TURNSTILE_SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY || "";
+
+declare global {
+  interface Window {
+    turnstile?: {
+      render: (
+        container: HTMLElement,
+        options: {
+          sitekey: string;
+          action?: string;
+          theme?: "light" | "dark" | "auto";
+          callback?: (token: string) => void;
+          "expired-callback"?: () => void;
+          "error-callback"?: () => void;
+        }
+      ) => string;
+      reset: (widgetId?: string) => void;
+    };
+  }
+}
+
 export function AboutView() {
-  const { lang } = useLanguage();
+  const { lang, theme } = useLanguage();
   const [activeLensIdx, setActiveLensIdx] = useState(0);
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [message, setMessage] = useState("");
-  const [status, setStatus] = useState<"idle" | "submitting" | "sent" | "error">(
-    "idle"
-  );
+  const [botcheck, setBotcheck] = useState("");
+  const [turnstileToken, setTurnstileToken] = useState("");
+  const [turnstileReady, setTurnstileReady] = useState(false);
+  const [status, setStatus] = useState<
+    "idle" | "submitting" | "sent" | "fallback" | "error"
+  >("idle");
+  const widgetContainerRef = useRef<HTMLDivElement | null>(null);
+  const widgetIdRef = useRef<string | null>(null);
 
   const activeLens =
     aboutData.experienceLenses[activeLensIdx] || aboutData.experienceLenses[0];
 
-  const isPlaceholderKey = siteConfig.web3formsAccessKey.includes(
-    "YOUR_WEB3FORMS_ACCESS_KEY"
-  );
+  useEffect(() => {
+    if (!TURNSTILE_SITE_KEY || !turnstileReady || !widgetContainerRef.current) {
+      return;
+    }
+    if (!window.turnstile || widgetIdRef.current) return;
+
+    widgetIdRef.current = window.turnstile.render(widgetContainerRef.current, {
+      sitekey: TURNSTILE_SITE_KEY,
+      action: "contact",
+      theme: theme === "dark" ? "dark" : "light",
+      callback: (token) => setTurnstileToken(token),
+      "expired-callback": () => setTurnstileToken(""),
+      "error-callback": () => setTurnstileToken(""),
+    });
+  }, [turnstileReady, theme]);
 
   const mailtoHref = `mailto:${siteConfig.contacts.email}?subject=${encodeURIComponent(
     `[${siteConfig.domain}] Correspondence from ${name || "Reader"}`
@@ -32,33 +71,41 @@ export function AboutView() {
     e.preventDefault();
     setStatus("submitting");
 
-    if (isPlaceholderKey) {
-      setTimeout(() => setStatus("sent"), 250);
-      return;
-    }
-
     try {
-      const res = await fetch(siteConfig.web3formsEndpoint, {
+      const res = await fetch("/api/contact", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
           Accept: "application/json",
         },
         body: JSON.stringify({
-          access_key: siteConfig.web3formsAccessKey,
-          subject: `[${siteConfig.domain}] Note from ${name}`,
-          from_name: `${siteConfig.domain} Correspondence`,
           name,
           email,
           message,
-          botcheck: "",
+          botcheck,
+          turnstileToken,
         }),
       });
-      const result = (await res.json()) as { success?: boolean };
-      if (!res.ok || !result.success) throw new Error("Failed");
-      setStatus("sent");
+      const result = (await res.json()) as {
+        ok?: boolean;
+        fallbackMailto?: boolean;
+      };
+      if (result.ok) {
+        setStatus("sent");
+        return;
+      }
+      if (result.fallbackMailto) {
+        setStatus("fallback");
+        return;
+      }
+      throw new Error("Contact endpoint rejected submission");
     } catch {
       setStatus("error");
+    } finally {
+      if (widgetIdRef.current && window.turnstile) {
+        window.turnstile.reset(widgetIdRef.current);
+        setTurnstileToken("");
+      }
     }
   };
 
@@ -319,20 +366,34 @@ export function AboutView() {
         </div>
 
         <div className="lg:col-span-7">
-          {status === "sent" ? (
+          {TURNSTILE_SITE_KEY && (
+            <Script
+              src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit"
+              strategy="afterInteractive"
+              onLoad={() => setTurnstileReady(true)}
+            />
+          )}
+
+          {status === "sent" || status === "fallback" ? (
             <div className="border border-[var(--hairline)] bg-[#ECE8E0]/50 dark:bg-[#1A1917] p-8 space-y-4">
               <CheckCircle2 className="h-6 w-6 text-[#7C2D36] dark:text-[#C05A66]" />
               <h3 className="font-editorial text-2xl">
-                {lang === "en" ? "Message Prepared" : "留言已就绪"}
+                {status === "sent"
+                  ? lang === "en"
+                    ? "Note Dispatched"
+                    : "留言已送达"
+                  : lang === "en"
+                    ? "Direct Mail Fallback"
+                    : "已生成直邮链接"}
               </h3>
               <p className="text-xs sm:text-sm text-[#6B6862] dark:text-[#9B968E]">
-                {isPlaceholderKey
+                {status === "sent"
                   ? lang === "en"
-                    ? `Web3Forms is awaiting an ACCESS_KEY in config/site.ts. You can write directly to ${siteConfig.contacts.email} below.`
-                    : `当前表单处于预览模式（在 config/site.ts 配置 Web3Forms ACCESS_KEY 后即可直发）。也可点击下方直接发送邮件至 ${siteConfig.contacts.email}。`
+                    ? "Thank you for writing. Your note was verified and dispatched through Cloudflare Pages."
+                    : "感谢来信，您的留言已通过 Cloudflare 边缘节点发出。"
                   : lang === "en"
-                    ? "Thank you for writing. Your note has been sent."
-                    : "感谢来信，留言已发出。"}
+                    ? `Edge mail relay secret is not yet enabled on this deployment. You can send the drafted note directly to ${siteConfig.contacts.email} below.`
+                    : `当前边缘邮件密钥尚未绑定，请点击下方直接通过邮箱发送至 ${siteConfig.contacts.email}。`}
               </p>
               <a
                 href={mailtoHref}
@@ -344,6 +405,16 @@ export function AboutView() {
             </div>
           ) : (
             <form onSubmit={handleSubmit} className="space-y-4">
+              <input
+                type="text"
+                name="botcheck"
+                tabIndex={-1}
+                autoComplete="off"
+                value={botcheck}
+                onChange={(e) => setBotcheck(e.target.value)}
+                className="hidden"
+                aria-hidden="true"
+              />
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label className="block text-xs text-[#6B6862] dark:text-[#9B968E] mb-1.5">
@@ -383,6 +454,10 @@ export function AboutView() {
                   className="w-full border border-[var(--hairline)] bg-transparent px-3.5 py-2.5 text-sm focus:border-[#7C2D36] focus:outline-none"
                 />
               </div>
+
+              {TURNSTILE_SITE_KEY && (
+                <div ref={widgetContainerRef} className="pt-1" />
+              )}
 
               {status === "error" && (
                 <p className="text-xs text-[#7C2D36] dark:text-[#C05A66]">

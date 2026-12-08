@@ -3,11 +3,14 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  --font-display: "Instrument Serif", "Noto Serif SC", Georgia, "Songti SC", serif;
-  --font-serif: "Instrument Serif", "Noto Serif SC", Georgia, "Songti SC", serif;
-  --font-sans: "Inter", "Noto Sans SC", -apple-system, BlinkMacSystemFont,
-    "PingFang SC", "Hiragino Sans GB", sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, Consolas, Menlo, monospace;
+  --font-display: var(--font-instrument-serif), var(--font-noto-serif-sc),
+    "Noto Serif SC", "Songti SC", "STSong", Georgia, serif;
+  --font-serif: var(--font-instrument-serif), var(--font-noto-serif-sc),
+    "Noto Serif SC", "Songti SC", "STSong", Georgia, serif;
+  --font-sans: var(--font-inter), -apple-system, BlinkMacSystemFont,
+    "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, Consolas, Menlo,
+    monospace;
 }
 
 :root {

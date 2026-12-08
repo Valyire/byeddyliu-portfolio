@@ -142,6 +142,17 @@ export const UCIRCLE_GALLERY_IMAGES: GalleryImageItem[] = [
 export const DIPLOSYNC_SCREENSHOTS: GalleryImageItem[] = [];
 
 export const HERO_IMAGE_URL = "/images/editorial/hk-street.jpg";
+export const DOCS_BASE_URL = (
+  process.env.NEXT_PUBLIC_DOCS_BASE_URL || "/docs"
+).replace(/\/$/, "");
+export const DOCS_ASSETS = {
+  westernizationParadox: `${DOCS_BASE_URL}/westernization-paradox.pdf`,
+  costsOfWarBrief: `${DOCS_BASE_URL}/costs-of-war-capitol-hill-brief.pdf`,
+  cvPolicyResearch: `${DOCS_BASE_URL}/cv-policy-research.pdf`,
+  cvStrategyComms: `${DOCS_BASE_URL}/cv-strategy-comms.pdf`,
+  cvHigherEdOps: `${DOCS_BASE_URL}/cv-highered-ops.pdf`,
+  phdResearchProposal: `${DOCS_BASE_URL}/phd-research-proposal.pdf`,
+};
 export const COW_ARCGIS_URL =
   "https://storymaps.arcgis.com/stories/56bdb2b46f6f4d4488da74331e7dd6a6";
 export const ARCGIS_EMBED_URL = COW_ARCGIS_URL;
@@ -383,8 +394,8 @@ export const siteConfig: SiteConfig = {
     linkedinLabel: "linkedin.com/in/Liuhy20",
   },
   downloads: {
-    cvEnUrl: "/docs/Haoyi-Liu-CV-EN.pdf",
-    cvZhUrl: "/docs/Haoyi-Liu-CV-ZH.pdf",
+    cvEnUrl: DOCS_ASSETS.cvPolicyResearch,
+    cvZhUrl: DOCS_ASSETS.cvPolicyResearch,
   },
   arcgisEmbedUrl: COW_ARCGIS_URL,
   web3formsAccessKey: WEB3FORMS_ACCESS_KEY,

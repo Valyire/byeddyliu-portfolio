@@ -1,0 +1,4 @@
+/rss /rss.xml 301
+/feed /rss.xml 301
+/papers /research/papers/ 301
+/cv /docs/cv-policy-research.pdf 302
