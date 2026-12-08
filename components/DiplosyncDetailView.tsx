@@ -3,10 +3,9 @@
 import React from "react";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import { DIPLOSYNC_SCREENSHOTS } from "@/config/site";
 import { useLanguage } from "./LanguageProvider";
 import { PageFade } from "./EditorialMotion";
-import { CaseGallery, CaseMetadataBar } from "./EditorialCasePrimitives";
+import { CaseMetadataBar } from "./EditorialCasePrimitives";
 import { DiplosyncWorkflowDiagram } from "./DiplosyncWorkflowDiagram";
 
 export function DiplosyncDetailView() {
@@ -151,21 +150,54 @@ export function DiplosyncDetailView() {
           {/* Bespoke Visual Component 2: Three-Pillar Workflow Diagram */}
           <DiplosyncWorkflowDiagram />
 
-          {/* Configurable UI Capture Slot */}
-          {DIPLOSYNC_SCREENSHOTS.length > 0 ? (
-            <CaseGallery images={DIPLOSYNC_SCREENSHOTS} />
-          ) : (
-            <section className="my-10 border border-[var(--hairline)] bg-[#ECE8E0]/35 dark:bg-[#1A1917]/50 px-6 py-8">
-              <div className="font-mono text-[11px] text-[#7C2D36] dark:text-[#C05A66] mb-1.5">
-                {lang === "en" ? "INTERFACE CAPTURES" : "界面截图槽位"}
-              </div>
-              <p className="text-xs leading-relaxed text-[#6B6862] dark:text-[#9B968E] max-w-xl">
+          {/* Illustrative Worked Example */}
+          <section className="my-10 border border-[var(--hairline)] bg-[#ECE8E0]/40 dark:bg-[#1A1917]/60 p-6 sm:p-8 space-y-6">
+            <div className="border-b border-[var(--hairline)] pb-4 flex flex-wrap items-baseline justify-between gap-2">
+              <h2 className="font-editorial text-2xl text-[#161615] dark:text-[#EFECE6]">
                 {lang === "en"
-                  ? "Workspace UI captures can be added cleanly at any time via DIPLOSYNC_SCREENSHOTS in config/site.ts."
-                  : "后续如需补充 Google AI Studio 实际界面截图，只需向 config/site.ts 的 DIPLOSYNC_SCREENSHOTS 数组添加条目，本区块将自动切换为高清可放大画廊。"}
-              </p>
-            </section>
-          )}
+                  ? "Illustrative Worked Example"
+                  : "实证研判流程示意"}
+              </h2>
+              <span className="font-mono text-[11px] text-[#7C2D36] dark:text-[#C05A66]">
+                {lang === "en" ? "3-Step Provenance Audit" : "三步溯源核验流"}
+              </span>
+            </div>
+
+            <div className="divide-y divide-[var(--hairline)]">
+              <div className="pb-5 space-y-1.5">
+                <div className="font-mono text-[11px] text-[#7C2D36] dark:text-[#C05A66]">
+                  Step 01 · {lang === "en" ? "Input Corpus" : "输入语料底座"}
+                </div>
+                <p className="text-[14px] leading-[1.7] text-[#161615]/85 dark:text-[#EFECE6]/85">
+                  {lang === "en"
+                    ? "Load a dated primary diplomatic communiqué alongside newly published international relations journal articles and the researcher's own archival policy notes."
+                    : "导入带明确签署日期的一手外交公报原文，并列近期出版的国际关系学术期刊文献与个人既有实证研究底稿。"}
+                </p>
+              </div>
+
+              <div className="py-5 space-y-1.5">
+                <div className="font-mono text-[11px] text-[#7C2D36] dark:text-[#C05A66]">
+                  Step 02 · {lang === "en" ? "Grounded Synthesis" : "检索锚定草稿"}
+                </div>
+                <p className="text-[14px] leading-[1.7] text-[#161615]/85 dark:text-[#EFECE6]/85">
+                  {lang === "en"
+                    ? "Generate structured comparative analytical paragraphs with inline passage attribution—forcing every treaty article or maritime zone claim back to an exact uploaded source."
+                    : "生成结构化对比分析段落，每条条约条款、海岸警卫规则或机构引文均附随逐段原文锚定，消除脱离底稿的虚构推论。"}
+                </p>
+              </div>
+
+              <div className="pt-5 space-y-1.5">
+                <div className="font-mono text-[11px] text-[#7C2D36] dark:text-[#C05A66]">
+                  Step 03 · {lang === "en" ? "Human Editorial Audit" : "人工批判终审"}
+                </div>
+                <p className="text-[14px] leading-[1.7] text-[#161615]/85 dark:text-[#EFECE6]/85">
+                  {lang === "en"
+                    ? "Highlighted editorial margin check: the researcher explicitly flags and rejects an over-generalized causal leap—or an overly hedged symmetrical conclusion produced by safety-aligned defaults—before committing text to the policy brief."
+                    : "研究者人工复核闸口：标出并删改模型因安全对齐倾向产生的折中模棱两可结论，或跨文献不当外推的因果跳跃，确保定稿备忘录逻辑自洽且保留明确政策判断。"}
+                </p>
+              </div>
+            </div>
+          </section>
 
           {/* Cross-Link Card: The Two-Tool Research Stack */}
           <section className="mt-14 border border-[var(--hairline)]">

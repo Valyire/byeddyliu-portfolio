@@ -9,67 +9,67 @@ export function DheAfricaLogisticsDiagram() {
   const stages = [
     {
       index: "01",
-      tag: lang === "en" ? "Receiving Criteria" : "受援标准前置",
+      tag: lang === "en" ? "Community Origin" : "社区缘起",
       title:
         lang === "en"
-          ? "Partner Clinics & Spec Check"
-          : "受援机构需求与技术校核",
+          ? "Davis Gathering & Brick Seminar"
+          : "社区结识与学会实践化",
       entities:
         lang === "en"
-          ? "Dr. Adelard Lilimo · Partner Congolese Medical Institutions"
-          : "Dr. Adelard Lilimo · 刚果合作医疗机构",
+          ? "Dr. Adelard Lilimo · DHEAfrica · UC Davis Brick Seminar"
+          : "Dr. Adelard Lilimo · DHEAfrica · UC Davis Brick Seminar",
       detail:
         lang === "en"
-          ? "Confirm local voltage compatibility, consumable shelf-life rules, and non-commercial port exemption criteria before collecting campus pledges."
-          : "在校园认捐启动前先行确认受援诊所供电制式、耗材效期约束及目的港非商业捐赠免税准入标准。",
+          ? "Met Dr. Adelard Lilimo at a local Davis church gathering and expanded UC Davis Brick Seminar beyond classroom discussions into tangible civic logistics."
+          : "在戴维斯本地教堂聚会结识 DHEAfrica 创始人 Dr. Adelard Lilimo，推动 Brick Seminar 从课堂学术讨论延展至落地跨国协作。",
     },
     {
       index: "02",
-      tag: lang === "en" ? "Campus & Community" : "多方协同募集",
+      tag: lang === "en" ? "Needs-vs-Stock Audit" : "需求库存比对",
       title:
         lang === "en"
-          ? "UC Davis & Local Mobilization"
-          : "戴维斯校内机构与教堂动员",
+          ? "Inventory & Spec Reconciliation"
+          : "缺口核查与先期盘点",
       entities:
         lang === "en"
-          ? "Brick Seminar · ASUCD · Student Health · AggieSurplus · Local Churches"
-          : "Brick Seminar · 学生会 (ASUCD) · 校医院 · AggieSurplus · 本地教堂",
+          ? "Partner Congolese Clinics ↔ Existing DHEAfrica Stock"
+          : "刚果合作医疗机构 ↔ DHEAfrica 现有仓储库存",
       detail:
         lang === "en"
-          ? "Consolidate surplus clinical hardware from university offices alongside student-club sorting and local church community drives."
-          : "将校医院与校产余物处（AggieSurplus）的合规调拨器械，与学生社团及本地教堂的社区募集包材汇入同一收集点。",
+          ? "Systematically cross-checked Congolese medical clinic requests against existing stock to filter out redundant or incompatible donations before fundraising."
+          : "在启动筹资与校内募集前，对照刚果医院实需逐项排查 Dr. Lilimo 现有库存，预先剔除重复或电压制式不适配品项。",
     },
     {
       index: "03",
-      tag: lang === "en" ? "Audit & Clearance" : "单证与合规对账",
+      tag: lang === "en" ? "4 Channels + 3 Entities" : "四渠道动员与校内调拨",
       title:
         lang === "en"
-          ? "Manifest & HS Reconciliation"
-          : "1:1 资产核销与海关清关清单",
+          ? "Grassroots & Campus Mobilization"
+          : "基层社区与校园三机构联动",
       entities:
         lang === "en"
-          ? "University Write-Offs · HS Codes · EN/FR Donor Affidavits"
-          : "校产核销批件 · HS 税则归类 · 英法双语非商业声明",
+          ? "On-Campus Tabling · WeChat · Church Sundays · Davis Farmers Market + ASUCD · Student Health · AggieSurplus"
+          : "校园摆摊 · 微信社群 · 教堂周日 · Davis 农贸市场 + ASUCD · 校医院 · AggieSurplus",
       detail:
         lang === "en"
-          ? "Match every campus write-off tag 1:1 against unified packing lists, HS tariff classifications, and bilingual customs affidavits."
-          : "使大学资产核销记录、标准化装箱单及英文/法文非商业捐赠免税证明逐条对应，压缩目的港滞留风险。",
+          ? "Sustained multi-month outreach across four Davis grassroots channels paired with formal institutional sourcing from three UC Davis offices."
+          : "历时数月通过四大戴维斯本地渠道持续动员，并对接学生会、校医院及 AggieSurplus 完成校产闲置临床设备合规调拨。",
     },
     {
       index: "04",
-      tag: lang === "en" ? "Cross-Border Freight" : "跨境集拼交付",
+      tag: lang === "en" ? "Cross-Border Freight" : "集拼货运交付",
       title:
         lang === "en"
-          ? "Consolidated Maritime Handover"
-          : "戴维斯集拼出境与诊所接收",
+          ? "Freight Consolidation & Delivery"
+          : "货代并柜清关与交付",
       entities:
         lang === "en"
-          ? "Davis Staging → Customs Clearance → Republic of the Congo"
-          : "戴维斯统一装柜 → 国际口岸放行 → 刚果合作医疗机构",
+          ? "Customs Manifests · Freight Forwarders → Congolese Institutions"
+          : "HS 海关清单 · 国际货代 → 刚果合作医疗机构",
       detail:
         lang === "en"
-          ? "Dispatch screened, palletized medical equipment along a single auditable outbound schedule directly to partner health facilities."
-          : "将已完成筛选与防损打包的医疗物资按单一可追溯清单集拼发运，交付至刚果合作医疗机构投入使用。",
+          ? "Coordinated freight forwarders with Dr. Lilimo to consolidate campus-sourced equipment alongside DHEAfrica's shipment for delivery to Congolese medical institutions."
+          : "协同国际货代核对资产核销批件与免税清单，将校园筹集设备并入 DHEAfrica 主航次集拼发运并交付至刚果合作医疗机构。",
     },
   ];
 
@@ -78,8 +78,8 @@ export function DheAfricaLogisticsDiagram() {
       <div className="py-5 border-b border-[var(--hairline)] flex flex-wrap items-baseline justify-between gap-2">
         <figcaption className="font-editorial text-xl sm:text-2xl text-[#161615] dark:text-[#EFECE6]">
           {lang === "en"
-            ? "Surplus Medical Supply-Chain Workflow"
-            : "跨国医疗盈余物资供应链协同流程"}
+            ? "Four-Stage Community Mobilization & Medical Supply Chain"
+            : "四阶段社区动员与跨国医疗物资供应链架构"}
         </figcaption>
         <span className="font-mono text-[11px] text-[#6B6862] dark:text-[#9B968E]">
           Davis, CA ↔ Republic of the Congo

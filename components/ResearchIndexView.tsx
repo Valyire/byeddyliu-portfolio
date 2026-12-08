@@ -93,6 +93,73 @@ export function ResearchIndexView() {
           </div>
         </div>
 
+        <div className="mt-12 border-t border-[var(--hairline)] pt-10">
+          <div className="flex flex-wrap items-baseline justify-between gap-2 mb-5">
+            <h3 className="font-editorial text-xl sm:text-2xl text-[#161615] dark:text-[#EFECE6]">
+              {lang === "en" ? "Methodological Toolkit" : "实证方法与工具矩阵"}
+            </h3>
+            <span className="font-mono text-[11px] text-[#6B6862] dark:text-[#9B968E]">
+              {lang === "en" ? "Methods → Deliverables" : "方法 → 产出映射"}
+            </span>
+          </div>
+          <div className="divide-y divide-[var(--hairline)] border-y border-[var(--hairline)]">
+            {[
+              {
+                method: {
+                  en: "R / RStudio & Advanced Excel",
+                  zh: "R / RStudio 与高阶 Excel",
+                },
+                output: {
+                  en: "1:1 dataset verification (1,500+ records in R, 500+ in Excel) and longitudinal survey reconciliation.",
+                  zh: "1:1 数据集逐行核验（R 中 1,500+ 条、Excel 中 500+ 条）及跨期问卷口径对齐。",
+                },
+              },
+              {
+                method: {
+                  en: "Esri ArcGIS StoryMaps",
+                  zh: "Esri ArcGIS StoryMaps",
+                },
+                output: {
+                  en: "Multi-part spatial policy storytelling pairing audited fiscal tables with interactive public navigation.",
+                  zh: "三部曲交互式空间政策叙事，兼顾统计表脚注溯源与公众可检索架构。",
+                },
+              },
+              {
+                method: {
+                  en: "Qualitative Framing Audit",
+                  zh: "质性媒介框架编码审计",
+                },
+                output: {
+                  en: "4×5 theoretical codebooks tracking longitudinal ESG and political-economy news shifts (2017–2023).",
+                  zh: "构建 4×5 操作编码矩阵追踪疫情前后全球快时尚 ESG 叙事与外包争议迁移。",
+                },
+              },
+              {
+                method: {
+                  en: "Bilingual OSINT & Stakeholder CRM",
+                  zh: "双语开源情报与外联 CRM",
+                },
+                output: {
+                  en: "Regulatory rule-tracking, D.C. think-tank/media outreach databases, and verifiable primary source synthesis.",
+                  zh: "加州流域与海事法规追踪、华盛顿智库及政策媒体外联库与一手文献归因检索。",
+                },
+              },
+            ].map((row) => (
+              <div
+                key={row.method.en}
+                className="py-4 grid grid-cols-1 sm:grid-cols-12 gap-2 sm:gap-6 items-baseline"
+              >
+                <div className="sm:col-span-4 text-xs font-mono text-[#7C2D36] dark:text-[#C05A66]">
+                  {row.method[lang]}
+                </div>
+                <div className="sm:col-span-8 text-[14px] leading-relaxed text-[#6B6862] dark:text-[#9B968E]">
+                  {row.output[lang]}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
         <figure className="mt-14 border border-[var(--hairline)] bg-[#ECE8E0]/40 dark:bg-[#1A1917]/60">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img

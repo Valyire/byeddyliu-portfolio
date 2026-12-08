@@ -52,9 +52,46 @@
     }
   ],
   "timeline": {
-    "en": ["Hangzhou", "Davis, CA", "Providence, RI", "SF Bay Area", "Hong Kong"],
-    "zh": ["杭州", "加州戴维斯", "普罗维登斯", "旧金山湾区", "中国香港"]
+    "en": [
+      "Hangzhou",
+      "Davis, CA (UC Davis)",
+      "Congo Logistics Coalition (DHEAfrica)",
+      "Providence, RI (Brown MPA)",
+      "San Francisco Bay Area",
+      "Hong Kong (APAC & North America)"
+    ],
+    "zh": [
+      "杭州",
+      "加州戴维斯（UC Davis）",
+      "对刚医疗物资供应链协作（DHEAfrica）",
+      "普罗维登斯（布朗大学 MPA）",
+      "旧金山湾区",
+      "中国香港（亚太与北美）"
+    ]
   },
+  "researchQuestions": [
+    {
+      "index": "01",
+      "question": {
+        "en": "How do regional energy transitions and capital-intensive infrastructure (hydro, pipelines, urban highways) lock communities into path-dependent emissions rather than cleanly displacing fossil throughput?",
+        "zh": "区域能源转型与重资产基础设施（如大型水电、油气管网与穿城高速公路）如何造成路径依赖型的“碳锁定”，而非简单平滑地替代化石能源吞吐？"
+      }
+    },
+    {
+      "index": "02",
+      "question": {
+        "en": "What sub-national labor and fiscal multipliers actually materialize when federal budgets reallocate appropriations between defense contracting and healthcare, education, or clean-energy sectors?",
+        "zh": "当联邦财政预算在国防军工采购与医疗、教育及清洁能源基础设施之间重新配置时，地方层面究竟兑现何种真实就业乘数与财政分配效应？"
+      }
+    },
+    {
+      "index": "03",
+      "question": {
+        "en": "Where should open-corpus research software automate multilingual retrieval and spatial clustering—and where must human analytical judgment take over so safety-aligned models do not blur verifiable claims?",
+        "zh": "在跨语种开放语料研究中，哪些清洗检索与空间聚类应当交由自动化工具完成，而何处必须由人类研究者接管主判断以防止大模型中立腔模糊可核验结论？"
+      }
+    }
+  ],
   "education": [
     {
       "degree": {
@@ -133,8 +170,8 @@
           "role": { "en": "Research Event Coordinator & Digital Media Principal", "zh": "研究项目协调人兼数字叙事负责人" },
           "period": "Jan – May 2025",
           "detail": {
-            "en": "Worked with Dr. Stephanie Savell, Dr. Heidi Peltier, and William D. Hartung to cross-verify 1,500+ R records and 500+ Excel tables into a 1-page Capitol Hill Policy Brief and a 3-part Esri ArcGIS StoryMap.",
-            "zh": "与项目主任 Dr. Stephanie Savell 及多位学者逐表核对 1,500+ 条 R 记录与 500+ 份 Excel 数据，整理成单页国会山政策简报与三部曲 Esri ArcGIS StoryMap。"
+            "en": "Worked with Dr. Stephanie Savell, Dr. Heidi Peltier, and William D. Hartung to process 1,500+ empirical records in R and verify 500+ records in Excel into a 1-page Capitol Hill Policy Brief and a 3-part Esri ArcGIS StoryMap.",
+            "zh": "与项目主任 Dr. Stephanie Savell 及多位学者在 R 中处理 1,500+ 条数据记录、在 Excel 中核验 500+ 条数据记录，整理成单页国会山政策简报与三部曲 Esri ArcGIS StoryMap。"
           }
         }
       ]

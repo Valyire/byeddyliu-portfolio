@@ -126,13 +126,20 @@ export function AboutView() {
               className="h-full w-full object-cover"
             />
           </div>
-          <div className="mt-4 flex flex-wrap gap-2 text-xs text-[#6B6862] dark:text-[#9B968E]">
-            {aboutData.timeline[lang].map((city, idx) => (
-              <React.Fragment key={city}>
-                <span>{city}</span>
-                {idx < aboutData.timeline[lang].length - 1 && <span>→</span>}
-              </React.Fragment>
-            ))}
+          <div className="mt-5 pt-4 border-t border-[var(--hairline)] space-y-2">
+            <div className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-[#7C2D36] dark:text-[#C05A66]">
+              {lang === "en" ? "Geographic Arc" : "跨区域轨迹"}
+            </div>
+            <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs leading-relaxed text-[#6B6862] dark:text-[#9B968E]">
+              {aboutData.timeline[lang].map((city, idx) => (
+                <React.Fragment key={city}>
+                  <span className="text-[#161615]/85 dark:text-[#EFECE6]/85">{city}</span>
+                  {idx < aboutData.timeline[lang].length - 1 && (
+                    <span className="text-[#7C2D36] dark:text-[#C05A66]">→</span>
+                  )}
+                </React.Fragment>
+              ))}
+            </div>
           </div>
         </div>
 
@@ -268,27 +275,38 @@ export function AboutView() {
         </div>
       </section>
 
-      {/* Clean Hairline Credential Rows */}
-      <section className="py-12 border-b border-[var(--hairline)]">
-        <p className="text-xs font-medium text-[#7C2D36] dark:text-[#C05A66] mb-4">
-          {lang === "en" ? "Credentials & Profile" : "学历、认证与工具档案"}
-        </p>
-        <dl className="divide-y divide-[var(--hairline)] border-y border-[var(--hairline)]">
-          {aboutData.credentials.map((row) => (
-            <div
-              key={row.label.en}
-              className="py-4 grid grid-cols-1 sm:grid-cols-12 gap-2 sm:gap-6 items-baseline"
-            >
-              <dt className="sm:col-span-3 font-mono text-xs text-[#7C2D36] dark:text-[#C05A66]">
-                {row.label[lang]}
-              </dt>
-              <dd className="sm:col-span-9 text-sm leading-relaxed text-[#161615] dark:text-[#EFECE6]">
-                {row.value[lang]}
-              </dd>
+      {/* Current Research Questions */}
+      {aboutData.researchQuestions && aboutData.researchQuestions.length > 0 && (
+        <section className="py-12 border-b border-[var(--hairline)]">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <div className="lg:col-span-4 space-y-2">
+              <p className="text-xs font-medium text-[#7C2D36] dark:text-[#C05A66]">
+                {lang === "en" ? "Current Research Questions" : "当前关注的研究问题"}
+              </p>
+              <p className="text-xs leading-relaxed text-[#6B6862] dark:text-[#9B968E]">
+                {lang === "en"
+                  ? "Core empirical puzzles guiding ongoing fieldwork, spatial modeling, and research tooling."
+                  : "贯穿近期实证田野、空间建模与研究工具开发的三个长期核心议题。"}
+              </p>
             </div>
-          ))}
-        </dl>
-      </section>
+            <div className="lg:col-span-8 divide-y divide-[var(--hairline)] border-y border-[var(--hairline)]">
+              {aboutData.researchQuestions.map((rq) => (
+                <div
+                  key={rq.index}
+                  className="py-5 grid grid-cols-1 sm:grid-cols-12 gap-3 items-baseline"
+                >
+                  <div className="sm:col-span-2 font-mono text-xs text-[#7C2D36] dark:text-[#C05A66]">
+                    {rq.index}
+                  </div>
+                  <p className="sm:col-span-10 text-[14.5px] leading-[1.75] text-[#161615]/85 dark:text-[#EFECE6]/85">
+                    {rq.question[lang]}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Three-Lens Experience Dossier */}
       <section className="py-16 border-b border-[var(--hairline)]">

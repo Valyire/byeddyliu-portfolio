@@ -1,145 +1,145 @@
 {
   "overview": {
-    "eyebrow": { "en": "Curations & Marginalia", "zh": "阅读框架、艺术观察与策略笔记" },
+    "eyebrow": { "en": "Curations & Marginalia", "zh": "阅读书架、空间观察与策略模型" },
     "title": {
       "en": "Curations & Marginalia",
-      "zh": "阅读书架、博物馆空间与策略笔记"
+      "zh": "三组书架：理论框架、建筑城市尺度与约束博弈"
     },
     "subtitle": {
-      "en": "Four intellectual anchors arranged across three shelves: carbon lock-in and urban form, LSE Review of Books watchlists, museum spatial notes, and constraint-based decision modeling.",
-      "zh": "以三组书架线索梳理四项长期阅读与观察重点：碳锁定与城市公路形态、LSE Review of Books 书评追踪、美术馆空间尺度，以及约束条件下的博弈决策模型。"
+      "en": "Nine enduring intellectual anchors organized across three shelves: historical materialism and state theory, museum rooms and urban highway form, and constraint-based game theory.",
+      "zh": "以三组书架、九项核心阅读与实地观察锚点为主干，梳理政治经济学、公共空间建筑几何与约束条件下的实时博弈建模。"
     }
   },
   "shelves": [
     {
       "id": "reading",
       "index": "01",
-      "title": { "en": "Reading & Frameworks", "zh": "阅读与分析框架" },
+      "title": { "en": "Reading & Analytical Frameworks", "zh": "阅读与分析框架" },
       "intro": {
-        "en": "Political economy, historical sociology of fossil infrastructure, and empirical methodology watchlists.",
-        "zh": "聚焦碳锁定政治经济学、社会科学因果实证方法与制度分析的核心书目。"
+        "en": "Fossil path dependence, pragmatic institutionalism, hegemony versus state capacity, and ongoing book-review watchlists.",
+        "zh": "聚焦能源路径依赖、实用主义方法论、国家能力与政治经济学前沿书评追踪。"
       },
       "items": [
         {
           "title": {
-            "en": "Carbon Lock-in & Urban Form — Fossil Capital (Andreas Malm, 2016)",
-            "zh": "碳锁定与城市形态 —《化石资本》（Andreas Malm, 2016）"
+            "en": "Andreas Malm — Fossil Capital (2016) & Schnaiberg — Treadmill of Production (2008)",
+            "zh": "Andreas Malm《化石资本》与 Schnaiberg“生产跑步机”模型"
           },
           "note": {
-            "en": "Comparing Malm's account of fossil path dependence with highway geography: U.S. interstate freeways bisecting urban cores—locking in private car dependency and fragmented transit—versus Chinese expressways skirting urban perimeters to preserve high-density transit corridors and walkability.",
-            "zh": "将 Andreas Malm 的碳锁定政治经济学对照城市公路地理：美国州际高速公路穿刺城市核心区导致私人汽车路径锁定，而中国城市快速路与高速网络大多绕行外围，从而在城区内保留了高密度公共交通与步行尺度。"
+            "en": "Pairing Malm's historical account of coal-fired steam power locking in labor geography since 1842 with Gould, Pellow, and Schnaiberg's analysis of how capital accumulation, labor employment, and state tax bases lock modern politics into an expansion treadmill.",
+            "zh": "将 Andreas Malm 剖析 1842 年后煤炭蒸汽动力如何重塑劳工与空间锁定的历史研究，与 Gould、Pellow 及 Schnaiberg 提出的资本—劳工—政府税基“生产跑步机”增长共识并置参读。"
           },
-          "tag": { "en": "Carbon Lock-in & Urbanism", "zh": "能源与城市空间" }
+          "tag": { "en": "Carbon Lock-in & Political Economy", "zh": "碳锁定与政治经济学" }
         },
         {
           "title": {
-            "en": "LSE Review of Books Watchlist",
-            "zh": "LSE Review of Books 学术书评追踪清单"
+            "en": "William James & Pragmatism",
+            "zh": "威廉·詹姆斯（William James）与实用主义检验准则"
           },
           "note": {
-            "en": "Ongoing reading list tracking methodological and political-economy monographs reviewed in LSE Review of Books, anchored by Causal Processes and their Warrant, Analog Labor in a Digital World, and Economy of Traces.",
-            "zh": "持续追踪 LSE Review of Books 政治经济学与研究方法专著书评，近期重点精读三部作品：《Causal Processes and their Warrant》（因果过程及其实证理据）、《Analog Labor in a Digital World》（数字世界中的模拟劳动）与《Economy of Traces》（痕迹经济）。"
+            "en": "Judging public policies, institutional blueprints, and intellectual claims by their tangible operational consequences in the field—not by the symmetry or moral elegance of their opening axioms.",
+            "zh": "评判一项公共政策、制度设计或学术推论的最终尺度，不是理论公理本身是否工整，而是它在具体城市、市场或社区落地后产生何种可核验的现实后果。"
           },
-          "tag": { "en": "Political Economy & Methods", "zh": "政治经济学书评" }
+          "tag": { "en": "Epistemology & Method", "zh": "认识论与方法" }
         },
         {
           "title": {
-            "en": "Seeing Like a State — James C. Scott & Quantitative Clarity (Edward Tufte)",
-            "zh": "《国家的视角》与定量视觉表达"
+            "en": "Antonio Gramsci & Comparative State Theory",
+            "zh": "葛兰西（Antonio Gramsci）与比较国家能力理论"
           },
           "note": {
-            "en": "Keeping Scott's critique of top-down legibility alongside Tufte's data-ink discipline: every statutory map or fiscal table hides what it leaves out.",
-            "zh": "结合 James Scott 对顶层“清晰化规划”失真的剖析与 Edward Tufte 的数据墨水原则：任何统计图表与地图都取决于它决定省略什么。"
+            "en": "Tracing coercion (domination) alongside manufactured consent (hegemony), procedural legitimacy versus output-based performance legitimacy, and how rentier-state hydrocarbon revenues reshape domestic fiscal accountability.",
+            "zh": "对照强制支配权（domination）与社会同意构建（hegemony）、程序合法性与绩效输出型国家能力差异，以及资源食利型国家（rentier state）财政收入结构对国内问责机制的影响。"
           },
-          "tag": { "en": "Methodology", "zh": "方法论准则" }
+          "tag": { "en": "State Theory · Governance", "zh": "国家理论与治理" }
+        },
+        {
+          "title": {
+            "en": "LSE Review of Books & Quincy Institute Watchlist",
+            "zh": "LSE Review of Books 与 Quincy Institute 长期阅读追踪"
+          },
+          "note": {
+            "en": "Continuous tracker spanning empirical methodology monographs (Causal Processes and their Warrant, Analog Labor in a Digital World, Economy of Traces) alongside Quincy Institute's foreign-policy restraint and defense-budget critiques.",
+            "zh": "持续追踪 LSE Review of Books 方法论及政治经济学书评（如 Causal Processes and their Warrant、Analog Labor in a Digital World、Economy of Traces），并与 Quincy Institute 的国防预算及审慎外交分析互参。"
+          },
+          "tag": { "en": "Ongoing Watchlist", "zh": "长期书单追踪" }
         }
       ]
     },
     {
       "id": "art",
       "index": "02",
-      "title": { "en": "Art & Spatial Notes", "zh": "艺术与空间笔记" },
+      "title": { "en": "Art, Architecture & Urban Form", "zh": "艺术、建筑与城市形态" },
       "intro": {
-        "en": "Reflections from History & Art Management training across Boston museum rooms, New York civic libraries, and Hong Kong public architecture.",
-        "zh": "延续 UC Davis 历史与艺术管理辅修训练：观察波士顿美术馆集群、纽约图书馆建筑与香港公共空间的尺度与节奏。"
+        "en": "Observations rooted in History & Art Management training—from quiet museum rooms in Boston to highway geometry across North America and Greater China.",
+        "zh": "延续 UC Davis 历史与艺术管理辅修训练，记录博物馆观展尺度、中美城市公路布局以及现代商业建筑对公共文化的影响。"
       },
       "items": [
         {
           "title": {
-            "en": "Museum Spaces & Slow Urbanism — Boston Museums",
-            "zh": "博物馆空间与慢城市主义 — 波士顿三大美术馆观察"
+            "en": "Boston & East Coast Museums",
+            "zh": "波士顿与美东美术馆及历史阅览室空间"
           },
           "note": {
-            "en": "Comparing exhibition pacing across Boston's Museum of Fine Arts (MFA), the Institute of Contemporary Art (ICA) along the harborfront, and the intimate courtyard rhythm of the Isabella Stewart Gardner Museum—tracing how wall intervals and natural daylight slow visual attention.",
-            "zh": "对照波士顿美术馆（MFA）、波士顿当代艺术学院（ICA）滨海通透展厅以及伊莎贝拉·斯图尔特·加德纳博物馆庭院内敛回廊：考察建筑天光与墙面留白如何主动放慢城市步行与观看节奏。"
+            "en": "Drawing on History & Art Management training across Boston's MFA, harborfront ICA, the courtyard cadence of the Isabella Stewart Gardner Museum, and historic civic library reading rooms—tracing how daylight intervals cultivate unhurried visual concentration.",
+            "zh": "重看波士顿美术馆（MFA）、海滨 ICA 当代美术馆、加德纳博物馆庭院以及纽约、普罗维登斯古典阅览室：自然天光尺度、墙面留白间距与缓慢城市步行节奏之间的设计关联。"
           },
-          "tag": { "en": "Museum Pacing · Boston", "zh": "展陈空间 · 波士顿" }
+          "tag": { "en": "Museum Pacing · East Coast", "zh": "展陈空间与慢节奏" }
         },
         {
           "title": {
-            "en": "New York Library Architecture & Public Reading Rooms",
-            "zh": "纽约公共图书馆建筑与沉默阅读室的尺度秩序"
+            "en": "Urban Highway Geometry (California vs. Greater China)",
+            "zh": "城市公路几何对照（加州 vs. 大中华区）"
           },
           "note": {
-            "en": "Examining how civic reading-room geometry, timber shelving, and filtered clerestory windows anchor unhurried archival concentration amidst Manhattan density.",
-            "zh": "在高密度曼哈顿都市肌理中，公共阅览室的木构书架、层高比例与高窗天光如何为长时档案研读提供稳定的视觉与心理边界。"
+            "en": "Direct spatial contrast between American interstates slicing directly through downtown residential blocks—locking households into car dependency—and Chinese metropolitan expressways routed around outer rings to keep transit spines walkable decades later.",
+            "zh": "对比美国州际高架直接剖开市中心街区导致的私家车通勤锁定，与国内特大城市普遍将高架快速路布置在外环以外、从而长期护住地铁与步行街区肌理的物理差别。"
           },
-          "tag": { "en": "Civic Architecture · NY", "zh": "图书馆建筑 · 纽约" }
+          "tag": { "en": "Urban Infrastructure · Mobility", "zh": "道路几何与低碳出行" }
         },
         {
           "title": {
-            "en": "Hong Kong Public Spaces & Vertical Urban Transitions",
-            "zh": "香港公共空间与高密度立体步行的微尺度缓冲"
+            "en": "Commercial Architecture & Public Culture",
+            "zh": "商业建筑史与现代城市公共空间塑造"
           },
           "note": {
-            "en": "Observing how M+ Victoria Harbour galleries, elevated footbridges, and pocket street plazas negotiate extreme vertical density without losing human-scale transitions.",
-            "zh": "观察香港 M+ 维港展区、空中连廊与街头口袋空间如何在高强度立体开发密度下维持行人与城市界面之间的呼吸过渡。"
+            "en": "Tracing how Gordon Selfridge's late-19th/early-20th-century London department-store architecture deliberately invented open display floors and democratic civic promenades, echoed in today's dense mixed-use districts in Hong Kong and the San Francisco Bay Area.",
+            "zh": "从十九世纪末至二十世纪初 Gordon Selfridge 在伦敦借开放式百货大楼重塑现代市民游逛与女性公共空间出发，对照今日香港立体连廊综合体与旧金山湾区商业街区的混合演变。"
           },
-          "tag": { "en": "Public Space · Hong Kong", "zh": "公共空间 · 香港" }
+          "tag": { "en": "Architectural History", "zh": "商业建筑史" }
         }
       ]
     },
     {
       "id": "systems",
       "index": "03",
-      "title": { "en": "Systems & Strategy", "zh": "系统与策略笔记" },
+      "title": { "en": "Systems, Game Theory & Formula 1 Strategy", "zh": "系统、博弈论与 F1 赛事策略" },
       "intro": {
-        "en": "Applied game theory under tight operational constraints, paired with ongoing governance and longitudinal HCI notes.",
-        "zh": "聚焦高约束实时系统中的比较博弈推演、跨流域监管比较及纵向人机测量方法边界。"
+        "en": "Mathematical equilibrium structures in collective institutions alongside high-speed pit-wall strategy under uncertainty.",
+        "zh": "梳理集体行动中的制度支付矩阵模型，以及高约束围场竞速下的实时决策树分析。"
       },
       "items": [
         {
           "title": {
-            "en": "Constraint-Based Strategy — Formula 1 Pit-Wall Game Theory",
-            "zh": "约束下的策略博弈 — F1 围场进站决策树建模"
+            "en": "Institutional Payoff Matrices",
+            "zh": "制度支付矩阵与纳什均衡迁移"
           },
           "note": {
-            "en": "Applying comparative game theory (Nash equilibrium, dominant strategies) alongside tire-degradation slopes, pit-loss deltas, and safety-car probabilities to Formula 1 pit-wall decision modeling under irreducible uncertainty.",
-            "zh": "将比较博弈论（纳什均衡与占优策略）结合轮胎衰减斜率、进站时间损失（Pit-loss）及安全车概率分布，用于建模实时 F1 进站窗口（Undercut/Overcut）下的多方最优反应。"
+            "en": "Modeling state-of-nature versus civil-society equilibria: examining precisely how calibrated enforcement penalties (p) and compliance taxation rates (t) alter collective-action incentives and shift Nash outcomes toward cooperation.",
+            "zh": "对照“自然状态”与“公民社会治理”博弈支付矩阵：定量检验执法惩罚概率与力度（p）及合规税负（t）的相对阈值如何改写参与者占优策略，推动系统自发收敛至协作均衡。"
           },
-          "tag": { "en": "Game Theory · F1", "zh": "博弈论 · F1 策略" }
+          "tag": { "en": "Game Theory · Institutions", "zh": "博弈矩阵 · 制度" }
         },
         {
           "title": {
-            "en": "Verification Friction as Quality Filter",
-            "zh": "适度准入验证对社区信号密度的维持"
+            "en": "Formula 1 Pit-Wall Modeling (The Race Strategy Society)",
+            "zh": "Formula 1 进站墙台决策树建模（The Race Strategy Society）"
           },
           "note": {
-            "en": "Requiring verifiable institutional credentials at entry slows early signup velocity slightly while insulating structured discussions against automated noise.",
-            "zh": "在社区入口设置低摩擦但可核验的资格门槛，虽微幅放缓前期增速，但能有效隔绝自动化营销噪声，维持长期信息密度。"
+            "en": "Tracking real-time pit-wall optimization across tire degradation curves, undercut vs. overcut deltas, virtual safety-car probabilities, and strict technical regulations—a crisp laboratory for making irreversible decisions under incomplete information.",
+            "zh": "结合 The Race Strategy Society 框架追踪实时轮胎退化斜率、Undercut/Overcut 净时间差、安全车窗口概率与严苛技术规则限制下的进站博弈——它是检验不完全信息实时决策不可逆代价的绝佳沙盘。"
           },
-          "tag": { "en": "Mechanism Design", "zh": "机制设计" }
-        },
-        {
-          "title": {
-            "en": "Delta Smelt vs. Rio Grande Silvery Minnow & Oeahc HCI Log",
-            "zh": "跨流域物种治理比较与 Oeahc 纵向人机测量笔记"
-          },
-          "note": {
-            "en": "Working comparative notes contrasting endangered-fish hatchery and funding governance across California and New Mexico alongside longitudinal self-tracking methodology (/notes/essays/oeahc-ten-day-hci-log).",
-            "zh": "同步记录加州 Bay-Delta 与新墨西哥格兰德河濒危鱼类繁育及经费监管比较，以及归档于 /notes/essays/oeahc-ten-day-hci-log 的 n=1 人机互动内生性测量边界。"
-          },
-          "tag": { "en": "Empirical Inquiries", "zh": "在研方法笔记" }
+          "tag": { "en": "F1 Strategy · Decision Trees", "zh": "F1 策略建模" }
         }
       ]
     }

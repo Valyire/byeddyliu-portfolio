@@ -168,6 +168,22 @@ export function PapersArchiveView() {
                             </p>
                           </div>
                         ))}
+                        {"bibliography" in study &&
+                          Array.isArray(study.bibliography) &&
+                          study.bibliography.length > 0 && (
+                            <div className="py-5 space-y-2">
+                              <div className="font-mono text-[11px] text-[#7C2D36] dark:text-[#C05A66]">
+                                {lang === "en" ? "Selected Bibliography" : "主要参考文献"}
+                              </div>
+                              <ul className="space-y-1.5 text-xs leading-relaxed text-[#6B6862] dark:text-[#9B968E]">
+                                {(study.bibliography as string[]).map((ref, bIdx) => (
+                                  <li key={bIdx} className="pl-3 -indent-3">
+                                    {ref}
+                                  </li>
+                                ))}
+                              </ul>
+                            </div>
+                          )}
                       </div>
                     )}
                   </div>

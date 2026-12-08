@@ -23,6 +23,16 @@ export function VenturesIndexView() {
           <p className="max-w-2xl text-[15.5px] leading-[1.75] text-[#6B6862] dark:text-[#9B968E]">
             {overview.subtitle[lang]}
           </p>
+          {overview.operatingThesis && (
+            <div className="pt-4 border-t border-[var(--hairline)] max-w-2xl space-y-1.5">
+              <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#7C2D36] dark:text-[#C05A66]">
+                {overview.operatingThesis.label[lang]}
+              </div>
+              <p className="text-[14px] leading-[1.75] text-[#6B6862] dark:text-[#9B968E]">
+                {overview.operatingThesis.body[lang]}
+              </p>
+            </div>
+          )}
         </div>
 
         {overview.coverImage && (

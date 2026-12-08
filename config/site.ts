@@ -139,8 +139,6 @@ export const UCIRCLE_GALLERY_IMAGES: GalleryImageItem[] = [
   },
 ];
 
-export const DIPLOSYNC_SCREENSHOTS: GalleryImageItem[] = [];
-
 export const HERO_IMAGE_URL = "/images/editorial/hk-street.jpg";
 export const DOCS_BASE_URL = (
   process.env.NEXT_PUBLIC_DOCS_BASE_URL || "/docs"
@@ -236,55 +234,17 @@ export const siteConfig: SiteConfig = {
   },
   featuredWorks: [
     {
-      slug: "two-out-of-forty-one",
-      href: "/notes/essays/two-out-of-forty-one",
-      title: {
-        en: "Two Out of Forty-One: Bay Area AI Field Notes",
-        zh: "41 家里的 2 家：旧金山湾区 AI 初创田野笔记",
-      },
-      domain: { en: "Field Notes · AI & Markets", zh: "田野笔记 · AI 与市场" },
-      year: "2026",
-      summary: {
-        en: "Eight months of primary interviews across 41 AI startups spanning nine industries in the San Francisco Bay Area: only 2 generated positive operating cash flow, while 39 relied on external venture and compute subsidies.",
-        zh: "历时八个月访谈旧金山湾区九个行业 41 家 AI 初创公司：仅 2 家保有正向经营现金流，其余 39 家依赖外部融资补贴算力成本。",
-      },
-      imageUrl: "",
-      caption: {
-        en: "Field interviews across nine Bay Area industries (2025–2026).",
-        zh: "湾区九大行业一线访谈记录。",
-      },
-    },
-    {
-      slug: "the-frozen-rice-problem",
-      href: "/notes/essays/the-frozen-rice-problem",
-      title: {
-        en: "The Frozen Rice Problem: NA Meal-Prep",
-        zh: "冷冻米饭的物理约束：北美预制餐实测观察",
-      },
-      domain: { en: "Field Notes · Consumer & GTM", zh: "田野笔记 · 消费品出海" },
-      year: "2026",
-      summary: {
-        en: "Comparative benchmarking across four North American prepared-meal services, including CookUnity and HelloFresh, examining microwave grain dehydration, culinary lag, and subscription lock-in.",
-        zh: "对 CookUnity、HelloFresh 等四家北美预制餐品牌的实测对照，拆解复热脱水、风味研发滞后与定期订阅摩擦。",
-      },
-      imageUrl: "",
-      caption: {
-        en: "Empirical kitchen tests across four North American meal-prep services.",
-        zh: "四家北美预制餐品牌实测对比。",
-      },
-    },
-    {
       slug: "costs-of-war",
       href: "/research/costs-of-war",
       title: {
-        en: "Costs of War: Federal Spending & Employment",
-        zh: "战争代价项目：联邦军费支出与就业比较",
+        en: "Costs of War — Federal Spending & Employment Multipliers",
+        zh: "战争代价项目 — 联邦军费支出与就业乘数",
       },
-      domain: { en: "Research · Brown Watson Institute", zh: "研究 · 布朗大学沃森研究所" },
+      domain: { en: "Policy Research & Spatial GIS", zh: "政策研究与空间制图" },
       year: "2025",
       summary: {
-        en: "Audited 1,500+ R records and 500+ Excel series against primary Watson Institute tables to publish a three-part Esri ArcGIS StoryMap and eight Capitol Hill policy one-pagers.",
-        zh: "核验 1,500 余条 R 记录与 500 余张 Excel 统计表，将沃森研究所防务支出数据整理为三章节 Esri ArcGIS StoryMap 与八份国会山政策简报。",
+        en: "1,500+ empirical records processed in R and 500+ records verified in Excel against Watson Institute datasets to build a three-part Esri ArcGIS StoryMap, eight Capitol Hill toolkits, and a D.C. outreach CRM.",
+        zh: "在 R 中处理 1,500+ 条数据记录，在 Excel 中核验 500+ 条数据记录，构建三部曲 Esri ArcGIS StoryMap、8 份国会山政策工具包及华盛顿智库外联数据库。",
       },
       imageUrl: "/images/editorial/library-hall.jpg",
       caption: {
@@ -296,95 +256,95 @@ export const siteConfig: SiteConfig = {
       slug: "ucircle",
       href: "/ventures/ucircle",
       title: {
-        en: "Ucircle Cross-Border Campus Network",
-        zh: "Ucircle 跨境高校社区实名网络",
+        en: "Ucircle — Multi-Campus Cross-Border Community & Unit Economics",
+        zh: "Ucircle — 跨国多校园实名社区与单位经济复盘",
       },
-      domain: { en: "Venture · 7 US Campuses & UCL", zh: "实践 · 美英 8 所高校" },
+      domain: { en: "Venture Retrospective", zh: "商业实践复盘" },
       year: "2023–2025",
       summary: {
-        en: "0-to-1 student platform built behind .edu and .ac.uk email verification, reaching 15,000+ users via a 97.41% organic traffic mix before winding down standalone operations after an August 2025 unit-economics review.",
-        zh: "基于 .edu 与 .ac.uk 学术邮箱认证设立的留学生平台，自然流量占比 97.41%、累计覆盖 15,000+ 实名用户；2025 年 8 月完成单位经济核算后主动归档。",
+        en: "Cross-border campus network behind mandatory .edu and .ac.uk email verification, scaling across US and UK universities before archiving standalone Mini-Program operations in August 2025.",
+        zh: "基于 .edu 与 .ac.uk 学术邮箱认证机制搭建的跨国高校社群网络，覆盖美英多所高校，并于 2025 年 8 月完成单位经济复核后主动归档独立小程序。",
       },
       imageUrl: "",
       caption: {
-        en: "Founder retrospective documenting architecture, metrics, and strategic sunset.",
-        zh: "包含三层架构、实证数据与 2025 年归档复盘。",
+        en: "Founder retrospective covering 3-mode campus expansion and strategic sunset.",
+        zh: "包含三类跨校拓展模型、渠道拆分与 2025 年归档复盘。",
       },
     },
     {
-      slug: "fieldwork",
-      href: "/ventures/fieldwork",
+      slug: "two-out-of-forty-one",
+      href: "/notes/essays/two-out-of-forty-one",
       title: {
-        en: "Fieldwork Dossier: Bay Area AI & NA Food GTM",
-        zh: "产业田野档案：湾区 AI 生态与北美预制餐实测",
+        en: "Two Out of Forty-One — Bay Area AI Startup Field Notes",
+        zh: "41 家里的 2 家 — 旧金山湾区 AI 初创田野笔记",
       },
-      domain: { en: "Fieldwork · SF Bay Area & North America", zh: "田野 · 旧金山湾区与北美" },
-      year: "2025–2026",
+      domain: { en: "Commercial Fieldwork", zh: "商业田野调研" },
+      year: "2026",
       summary: {
-        en: "Structured empirical dossier pairing the 41-startup Bay Area cash-flow dot matrix with a three-axis product benchmark across North American prepared meals.",
-        zh: "整合 41 家湾区初创现金流点阵与北美四家预制餐品牌三重结构摩擦的田野档案。",
+        en: "Eight months interviewing 41 AI startups across nine Bay Area industries (5 reviewed via VC financial reports, 36 via primary interviews): only 2 sustained positive operating cash flow at observation.",
+        zh: "历时八个月追踪旧金山湾区九个行业 41 家 AI 初创公司（含 5 份 VC 财务报告核验及 36 家一线访谈）：仅 2 家在观察期具备正向经营现金流。",
       },
       imageUrl: "/images/editorial/pacific-coast.jpg",
       caption: {
-        en: "Northern California coastline along the Pacific corridor.",
-        zh: "北加州太平洋海岸线实拍。",
+        en: "Northern California Pacific corridor, photographed during Bay Area fieldwork.",
+        zh: "北加州太平洋沿岸，湾区田野调研期间拍摄。",
       },
     },
     {
-      slug: "diplosync",
-      href: "/lab/diplosync",
+      slug: "research-papers",
+      href: "/research/papers",
       title: {
-        en: "Diplosync — IR Academic Research Workspace",
-        zh: "Diplosync · 国际关系研究与写作原型",
+        en: "Empirical Papers & Policy Exercises — Middle Class, Fast-Fashion ESG & Bay-Delta",
+        zh: "实证专论与政策档案 — 中国中产、快时尚 ESG 与加州 Bay-Delta",
       },
-      domain: { en: "Prototype · Google AI Studio", zh: "原型 · Google AI Studio" },
-      year: "Jan 2026",
+      domain: { en: "Academic Archive", zh: "实证研究档案" },
+      year: "2023–2026",
       summary: {
-        en: "A personal research prototype built in Google AI Studio in January 2026 to ground international relations drafts in retrieved primary sources rather than unverified model memory.",
-        zh: "2026 年 1 月在 Google AI Studio 搭建的个人研究原型，用于解决国际关系写作中的引文漂移与上下文割裂。",
+        en: "Five structured works spanning China's compressed middle-class values (SOC 195), global fast-fashion news framing (CSA 2023), California Bay-Delta habitat briefs, a Brown MPA South China Sea exercise, and maritime industrial capacity.",
+        zh: "收录中国中产阶层“西方化悖论”（SOC 195）、快时尚供应链 ESG 框架（CSA 2023）、加州 Bay-Delta 栖息地治理、南海 48 小时政策推演与海军工业产能研究。",
       },
       imageUrl: "",
       caption: {
-        en: "Downstream IR reasoning paired with OSINT Nexus collection.",
-        zh: "与上游 OSINT Nexus 配合使用的研究工具。",
+        en: "Five empirical papers and policy exercises with reproducible evidence digests.",
+        zh: "五项实证专题与政策分析档案。",
       },
     },
     {
-      slug: "south-china-sea",
-      href: "/research/south-china-sea",
+      slug: "osint-nexus",
+      href: "/lab/osint-nexus",
       title: {
-        en: "South China Sea Non-Military Mediation Proposal",
-        zh: "致联合国 UNDPPA：南海局势非军事化政策备忘录",
+        en: "OSINT Nexus — Open-Corpus Intelligence & Human Judgment",
+        zh: "OSINT Nexus — 开放语料情报协同与人工研判边界",
       },
-      domain: { en: "Policy Memo · UNDPPA Brief", zh: "政策备忘录 · 联合国研究" },
-      year: "2024",
+      domain: { en: "Research Tooling", zh: "研究工具原型" },
+      year: "2025–2026",
       summary: {
-        en: "Senior policy memorandum evaluating neutral UN-ASEAN mediation alongside functional maritime confidence-building measures across a $3.4T/year shipping corridor.",
-        zh: "针对年贸易额 3.4 万亿美元的航运通道，对比分析双边外交、联合国—东盟中立调解与非军事信任建立措施。",
+        en: "Fusing past empirical papers with official portals, scholarly feeds, Telegram, and X inside a structured repository paired with Maltego entity graphs, ArcGIS spatial mapping, and human analytical judgment.",
+        zh: "将过往研究积累与官方门户、新刊文献、Telegram 与 X 动态沉淀为个人语料库，结合 Maltego 实体网络、ArcGIS 空间映射与严格的人机研判分工。",
       },
       imageUrl: "",
       caption: {
-        en: "48-hour policy crisis memorandum drafted at Brown University.",
-        zh: "布朗大学 MPA 限时政策分析备忘录。",
+        en: "Open-corpus ingestion paired with Maltego, ArcGIS, and human judgment gates.",
+        zh: "开放语料汇入与实体空间映射工作流。",
       },
     },
     {
       slug: "dheafrica",
       href: "/ventures/dheafrica",
       title: {
-        en: "DHEAfrica Medical Supply-Chain Coordination",
-        zh: "DHEAfrica 跨国医疗物资供应链协调",
+        en: "DHEAfrica — Community Mobilization & Medical Supply Chain",
+        zh: "DHEAfrica — 社区动员与跨境医疗物资供应链交付",
       },
-      domain: { en: "Operations · UC Davis & DHEAfrica", zh: "执行 · UC Davis 与 DHEAfrica" },
+      domain: { en: "Field Logistics", zh: "一线物流协调" },
       year: "2022–2023",
       summary: {
-        en: "Community mobilization across UC Davis Brick Seminar, ASUCD, Student Health, AggieSurplus, and local churches alongside Dr. Adelard Lilimo for consolidated medical freight to Congolese clinics.",
-        zh: "继与 Dr. Adelard Lilimo 在戴维斯本地社区结识后，统筹 UC Davis Brick Seminar、ASUCD、校医院、AggieSurplus 与本地教堂资源，完成发往刚果合作医疗机构的集拼货运与清关交付。",
+        en: "Connecting Dr. Adelard Lilimo with UC Davis Brick Seminar, four grassroots Davis channels, ASUCD, Student Health, and AggieSurplus to dispatch consolidated medical freight to Congolese clinics.",
+        zh: "携手 Dr. Adelard Lilimo 与 UC Davis Brick Seminar，通过四大本地动员渠道及 ASUCD、校医院与 AggieSurplus 调拨机制完成发往刚果合作医疗机构的集拼交付。",
       },
       imageUrl: "",
       caption: {
-        en: "Consolidated medical freight coordination between Davis community partners and Congolese medical institutions.",
-        zh: "戴维斯社区与校内多机构联动发往刚果合作医疗机构的物资交付项目。",
+        en: "Davis campus and community mobilization consolidated for Congolese medical institutions.",
+        zh: "戴维斯校园及社区四渠道动员发往刚果医疗机构的集拼交付。",
       },
     },
   ],
@@ -422,12 +382,12 @@ export const siteConfig: SiteConfig = {
           id: "south-china-sea",
           href: "/research/south-china-sea",
           label: {
-            en: "South China Sea UN Policy Memo",
-            zh: "南海局势联合国政策备忘录",
+            en: "South China Sea Policy Exercise",
+            zh: "南海局势政策推演备忘录",
           },
           caption: {
-            en: "UNDPPA Mediation & Confidence-Building",
-            zh: "东盟与联合国非军事斡旋提案",
+            en: "Brown MPA 48-Hour Exercise · UN DPPA Audience",
+            zh: "布朗 MPA 48 小时推演 · 模拟受众 UN DPPA",
           },
         },
         {

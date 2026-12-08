@@ -127,20 +127,60 @@
       "stack": ["Official Portals / Telegram / X", "Personal Knowledge Base", "Maltego", "Esri ArcGIS"],
       "narrative": {
         "context": {
-          "en": "Tracking shipping corridors, port advisories, or geopolitical developments quickly collapses into thirty open browser tabs and duplicate wire alerts. I built OSINT Nexus as the upstream collection layer beside Diplosync: pulling primary notices from Official Portals, Telegram channels, and X directly into a personal knowledge base.",
-          "zh": "追踪海上通道、港口通告或地缘事态演化时，研究人员的浏览器很快会被几十个零散网页和重复快讯淹没。我把 OSINT Nexus 设计为 Diplosync 上游的情报采集底座，将官方门户、Telegram 频道与 X 的公开一手动态汇入个人知识库。"
+          "en": "Tracking shipping corridors, regulatory filings, or geopolitical crises collapses quickly into thirty open tabs and disconnected wire alerts. I built OSINT Nexus around organic corpus fusion—bringing my own past empirical research papers together with expanding scholarly publications, think-tank briefs, official portals, Telegram channels, and X feeds inside one structured repository.",
+          "zh": "追踪海上通道、监管公告或地缘危机时，研究者很快会被数十个零散标签页与重复快讯淹没。我围绕「有机语料融合（Organic Corpus Fusion）」构建了 OSINT Nexus：将过往个人实证论文底稿，与持续扩充的新刊学术文献、头部智库简报、官方门户、Telegram 及 X 动态汇入同一结构化个人知识库。"
         },
         "methodology": {
-          "en": "Collected records move sequentially through a personal knowledge base, entity-relationship mapping in Maltego and spatial plotting in Esri ArcGIS, and finally structured human-in-the-loop review via a custom research skill before anything passes downstream into Diplosync for formal IR drafting.",
-          "zh": "所有原始线索依次经过“个人知识库沉淀 → Maltego 实体关联与 Esri ArcGIS 空间映射 → 配合自定义研究技能（Research Skill）的人机协同研判”，经人工核验后方才进入下游 Diplosync 启动正式研究写作。"
+          "en": "All ingested documents route sequentially from the unified personal repository into Maltego (for cross-border entity-relationship graphs) and Esri ArcGIS (for spatial visualization), before passing through an evolving custom analytical skill anchored directly to human judgment prior to downstream Diplosync drafting.",
+          "zh": "所有入库文本依次流转至 Maltego（绘制行为体与供应链实体关系图）及 Esri ArcGIS（空间分布映射），再经过不断迭代的自定义研究分析技能整理交叉参照，并严格交由人类研究者做最终定夺后，方才流向下游 Diplosync 进入正式文本撰稿。"
         },
         "findings": {
-          "en": "Slowing collection down from real-time ticker noise to spatially mapped daily digests brings recurring entity connections and quiet regulatory shifts into view well before they reach commentary threads.",
-          "zh": "把阅读节奏从滚动快讯放慢到可空间映射的每日台账后，实体间反复浮现的链路与不起眼的政策口径微调会在进入舆论热搜前提前显现。"
+          "en": "Pairing past academic findings alongside live multi-platform feeds and spatial context brings institutional continuity into sharp relief before surface headlines catch up—while reserving source weighting and strategic stances strictly for human judgment.",
+          "zh": "将个人既往研究框架并置到实时开源信号与空间底图之后，实体之间的暗线联动会在舆情发酵前率先显现；同时把信源取舍与明确判断严格留给人类，避免生成式模型默认流于骑墙中立。"
         },
         "reflection": {
-          "en": "OSINT tooling works best as a disciplined filing clerk paired with explicit entity and spatial mapping—leaving final strategic interpretation cleanly with the human analyst and Diplosync.",
-          "zh": "开源情报工具最稳妥的角色是做一名纪律严明的档案整理员，搭配实体与地图辅助，把最终判断和长文推演留给研究者本人及下游的 Diplosync。"
+          "en": "Open-source tooling succeeds when software handles multilingual ingestion and clustering while leaving epistemic accountability cleanly in human hands.",
+          "zh": "开源情报工作台最有价值的边界不是“全自动先知”，而是由程序承担高强度清洗聚类、由人类承担证据权重与观点责任。"
+        }
+      },
+      "divisionOfLabor": {
+        "title": {
+          "en": "Division of Labor · Automation vs. Human Judgment",
+          "zh": "人机研判边界 · 自动化工具与人类裁量分工"
+        },
+        "automated": {
+          "label": { "en": "Automated via AI & Tools", "zh": "交由 AI 与脚本工具处理" },
+          "items": {
+            "en": [
+              "Multi-platform ingestion across official portals, Telegram, X & scholarly RSS feeds",
+              "Multilingual triage, deduplication & passage-level summarization",
+              "Timeline extraction & relational entity clustering (Maltego)",
+              "Geospatial coordinate plotting & base-layer indexing (Esri ArcGIS)",
+              "Cross-referencing newly published papers against the researcher's historical corpus"
+            ],
+            "zh": [
+              "跨官方门户、Telegram、X 与学术出版源的多平台信号抓取",
+              "多语种去噪归档、重复警报折叠与段落级摘要对齐",
+              "时间轴节点提取与实体关系网络构建（Maltego）",
+              "空间地理坐标投射与区域底图叠加（Esri ArcGIS）",
+              "将新发表学术文献与研究者历史语料底稿进行自动交叉检索"
+            ]
+          }
+        },
+        "human": {
+          "label": { "en": "Reserved Strictly for Human Judgment", "zh": "严格保留予人类研究者判断" },
+          "items": {
+            "en": [
+              "Primary source credibility weighting & institutional bias auditing",
+              "Resolving conflicting official communiqués versus ground-level accounts",
+              "Making non-hedged geopolitical or commercial assessments where safety-aligned LLMs default to false symmetry"
+            ],
+            "zh": [
+              "一手信源可信度分级权重与机构立场偏差甄别",
+              "在官方公报、外交辞令与一线现场报道冲突时作证据裁决",
+              "当安全对齐后的通用大模型倾向机械“各打五十大板”时，做出非骑墙的战略与商业定性判断"
+            ]
+          }
         }
       },
       "methodologySteps": [

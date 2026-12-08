@@ -21,7 +21,7 @@
   },
   "coverImage": "/images/editorial/pacific-coast.jpg",
   "studyA": {
-    "label": { "en": "Field Study A", "zh": "田野专题 A" },
+    "label": { "en": "Part I · Field Study A", "zh": "第一部分 · 田野专题 A" },
     "title": {
       "en": "San Francisco Bay Area AI Startup Ecosystem",
       "zh": "旧金山湾区 AI 创业生态：八个月里的 41 家公司"
@@ -31,8 +31,37 @@
       "zh": "8 个月 · 41 家初创 · 9 个行业"
     },
     "context": {
-      "en": "Over eight months in the San Francisco Bay Area, I conducted primary interviews across 41 AI startups spanning nine industries—consumer applications, AI marketing, industrial management, and vertical workflow software—supplemented by discussions with researchers at UC Berkeley and Stanford as well as institutional venture teams. Rather than examining model capabilities in the abstract, interviews focused on unit economics: active paid retention, margin exposure under inference repricing, and twelve-month runway without external financing.",
-      "zh": "在旧金山湾区的八个月里，我陆续访谈了横跨九个行业的 41 家 AI 初创公司——涵盖消费应用、AI 营销、工业管理及垂类软件——并结合加州大学伯克利分校（UC Berkeley）、斯坦福大学研究者以及多家一线 VC 团队的视角展开交叉比对。访谈重点不在于模型参数演进，而集中于单客财务结构：真实付费留存、算力调价下的毛利空间，以及失去外部融资十二个月后的现金流存续能力。"
+      "en": "Over eight months in the San Francisco Bay Area, I conducted primary interviews across 41 AI startups spanning nine industries—consumer applications, AI marketing, industrial management, and vertical workflow software—supplemented by discussions with researchers at UC Berkeley and Stanford as well as institutional venture teams. Rather than evaluating model benchmarks in the abstract, each inquiry focused on whether a startup demonstrated positive operating cash flow at the time of observation, active paid retention, and twelve-month runway without external financing.",
+      "zh": "在旧金山湾区的八个月里，我陆续调研了横跨九个行业的 41 家 AI 初创公司——涵盖消费应用、AI 营销、工业管理及垂类软件——并结合加州大学伯克利分校（UC Berkeley）、斯坦福大学研究者以及多家一线 VC 团队的视角展开交叉比对。访谈与核查不围绕模型参数演进，而集中检验受访主体是否具备观察期正向经营现金流（positive operating cash flow at the time of observation）、真实付费留存及失去外部输血后的财务承压能力。"
+    },
+    "methodologyTiering": {
+      "title": {
+        "en": "Methodology & Evidence Tiering",
+        "zh": "方法与证据分级说明"
+      },
+      "points": [
+        {
+          "label": { "en": "Non-Random Field Sample", "zh": "非随机田野样本口径" },
+          "text": {
+            "en": "Non-random 8-month field sample across 9 sectors compiled via founder referrals, UC Berkeley/Stanford networks, and institutional VC introductions.",
+            "zh": "历时 8 个月横跨 9 个行业的非随机田野样本，经由创始人引荐、伯克利与斯坦福学术网络及机构 VC 渠道汇总。"
+          }
+        },
+        {
+          "label": { "en": "Two-Tier Financial Evidence (5 + 36)", "zh": "两级财务核验结构（5 家 + 36 家）" },
+          "text": {
+            "en": "Financial reports provided by VC teams were directly reviewed for 5 companies; the remaining 36 companies were assessed through primary founder/team interviews and disclosed business-model mechanics. Cases with insufficient disclosure are retained as 'unverified' rather than counted as positive.",
+            "zh": "其中 5 家公司直接审阅了由合作 VC 团队提供的财务报告；其余 36 家通过一线创始人/核心团队访谈与可核查的商业模式机理进行评估。披露不足以证实造血能力的主体严格归入「无法确认 / unverified」，绝不计作正向现金流样本。"
+          }
+        },
+        {
+          "label": { "en": "Incumbent Maturity Caveat", "zh": "企业成熟度提示" },
+          "text": {
+            "en": "Both positive cases (2 / 41) were pre-existing cross-border e-commerce incumbents layering AI onto established revenue and distribution channels—meaning observed divergence partly reflects firm maturity and legacy distribution, not AI technology alone.",
+            "zh": "观察期具备正向经营现金流的 2 家公司均在生成式 AI 浪潮前已跑通跨境电商原有盘面与稳定客户通道；这意味着现金流分化部分反映了企业发展阶段与既有分发底座差异，而非单纯由 AI 技术形态决定。"
+          }
+        }
+      ]
     },
     "matrix": {
       "title": {
@@ -43,20 +72,20 @@
       "sustainableCount": 2,
       "vcDrivenCount": 39,
       "sustainableLabel": {
-        "en": "2 / 41 — Sustainable Cash Flow",
-        "zh": "2 / 41 — 可持续正向经营现金流"
+        "en": "2 / 41 — Positive Operating Cash Flow at Observation",
+        "zh": "2 / 41 — 观察期具备正向经营现金流"
       },
       "sustainableCaption": {
-        "en": "2 / 41 — Sustainable Cash Flow (Cross-border e-commerce incumbents using AI as an add-on)",
-        "zh": "2 / 41 — 具可持续现金流（均为跨境电商老牌主体，仅将 AI 作为现有业务增效插件）"
+        "en": "2 / 41 — Positive operating cash flow at observation (Pre-existing cross-border e-commerce incumbents layering AI onto legacy channels)",
+        "zh": "2 / 41 — 观察期具备正向经营现金流（均为已有营收通道的跨境电商原有主体，仅以 AI 作增量提效层）"
       },
       "vcLabel": {
-        "en": "39 / 41 — External VC-Driven",
-        "zh": "39 / 41 — 依赖外部融资驱动"
+        "en": "39 / 41 — External VC-Driven / Unverified",
+        "zh": "39 / 41 — 外部资本驱动 / 无法确认正向造血"
       },
       "vcCaption": {
-        "en": "39 / 41 — External VC-Driven (No positive cash flow; AI compute/infra largely subsidized by VCs & AI infra investors)",
-        "zh": "39 / 41 — 外部资本驱动（无正向经营现金流；算力与推理成本主要由 VC 及算力/基建投资方循环补贴）"
+        "en": "39 / 41 — External VC-Driven or unverified disclosure (No confirmed positive operating cash flow; compute largely subsidized by VCs & infra backers)",
+        "zh": "39 / 41 — 外部资本驱动或披露无法确认正向造血（算力与推理费用主要由 VC 及算力基建投资方循环补贴）"
       }
     },
     "chartImage": "/images/ventures/bay-area-ai-study-chart.jpg",
@@ -81,8 +110,8 @@
           "zh": "循环资本与现金流脆弱性"
         },
         "body": {
-          "en": "Only 2 of the 41 companies—both established cross-border e-commerce operators treating AI strictly as a margin add-on—sustained positive operating cash flow. The other 39 across consumer apps, AI marketing, and industrial AI management relied entirely on external funding, frequently cycling VC and AI-provider checks right back into cloud compute and token bills.",
-          "zh": "41 家受访公司中仅 2 家拥有自我造血的正向现金流（两家皆为借 AI 优化选品与投放的跨境电商原有主体）。其余 39 家覆盖消费应用、AI 营销与工业管理等领域，全部依赖外部输血——本质上是把 VC 与 AI 算力投资方的钱经由创业公司账面，再原路回流进底层的云与推理基础设施费用。"
+          "en": "Only 2 of the 41 companies—both established cross-border e-commerce operators treating AI strictly as a margin add-on—demonstrated positive operating cash flow at the time of observation. The remaining 39 (assessed via VC financial reports or founder interviews, with opaque cases retained as unverified) across consumer apps, AI marketing, and industrial AI management relied on external financing, frequently routing VC and AI-provider capital straight back into GPU cloud and inference bills.",
+          "zh": "41 家受访公司中，仅 2 家在观察期具备正向经营现金流（且均为借 AI 优化选品与投放的跨境电商原有主体）。其余 39 家分布于消费应用、AI 营销与工业管理领域——经 VC 财报或一线访谈核验（未提供充足披露者保留为「无法确认」）——实质依托外部输血运转，呈现出资本由 VC 与算力投资方流向初创账面、再回流云算力与模型 API 的循环结构。"
         }
       }
     ],
@@ -115,10 +144,10 @@
     ]
   },
   "studyB": {
-    "label": { "en": "Field Study B", "zh": "田野专题 B" },
+    "label": { "en": "Part II · Field Study B", "zh": "第二部分 · 田野专题 B" },
     "title": {
       "en": "North America Prepared Meals & Packaged-Food GTM",
-      "zh": "北美预制餐与包装食品 GTM：四家头部品牌实测"
+      "zh": "北美预制餐与包装食品 GTM：四家头部品牌实测与 n = 26 问卷"
     },
     "scope": {
       "en": "April 2026 Survey (n = 26) · 2-Week / 20-Meal Audit (4 Brands × 3 Formats) · Bay Area Supply-Chain Notes",
@@ -180,84 +209,95 @@
     "surveyNuances": {
       "title": {
         "en": "Granular Survey Nuances & Conversion Triggers (n = 26)",
-        "zh": "消费场景、退避诱因与真实转化细节（n = 26）"
+        "zh": "消费场景、渠道分布与真实转化细节（n = 26）"
       },
       "items": [
         {
-          "label": { "en": "Primary Consumption Occasions", "zh": "核心食用场景" },
+          "label": { "en": "Channel Access vs. Subscription Lock-In", "zh": "购买渠道分化" },
           "detail": {
-            "en": "Demand concentrates in weekday lunches, rushed weeknight dinners, and late-night snacks where full cooking exceeds a 20-minute budget.",
-            "zh": "高频购买集中于工作日午餐、下班后简餐与深夜加餐场景，共同约束是完整备菜与洗锅时间需控制在二十分钟以内。"
+            "en": "Buyers rely on Asian/online grocers such as Weee!, Yamibuy, and Amazon (71.4%), mainstream supermarkets (66.7%), and physical Asian supermarkets (57.1%)—far above Western weekly subscription platforms (23.8%).",
+            "zh": "已购用户高频通过 Weee! / 亚米 / Amazon（71.4%）、主流美超（66.7%）及线下亚超（57.1%）单盒选购，显著高于西式周订订阅制平台（23.8%）。"
           }
         },
         {
-          "label": { "en": "Secondary Repurchase Deterrents", "zh": "复购次级障碍" },
+          "label": { "en": "Cuisine & Price Architecture", "zh": "风味与价格结构" },
           "detail": {
-            "en": "Beyond menu fatigue and flat seasoning (66.7%), buyers repeatedly flagged misleading tray portion sizes and excessive single-use thermal packaging waste.",
-            "zh": "除菜单轮换少与风味平庸（66.7%）外，受访者反复指出包装盒视觉与实际份量落差以及过度隔热包材造成的丢弃负担。"
+            "en": "76.2% cap single-meal spend at <= $15 (33.3% under $10), while demand tilts strongly toward regional Chinese dishes (76.2%) and home-style flavors (61.9%) versus JP/KR/Western options (28.6%).",
+            "zh": "76.2% 将单餐心理上限锁定在 $15 以内（其中 33.3% 低于 $10），风味偏好明显集中于地道中国地方菜（76.2%）与家常风味（61.9%），日韩及西式仅占 28.6%。"
           }
         },
         {
-          "label": { "en": "Reheat Equipment Split", "zh": "复热方式分布" },
+          "label": { "en": "Reheat Trap, Portions & Packaging Waste", "zh": "复热窗口与复购障碍" },
           "detail": {
-            "en": "While 66.7% require a 3–5 minute microwave cycle, secondary household segments rely on 10-minute skillet stir-fries, air-fryer/oven crisping, or sealed water-bath pouches.",
-            "zh": "虽有 66.7% 消费者锁定 3–5 分钟微波复热窗口，其余家庭用户则倾向 10 分钟平底锅快炒、空气炸锅/烤箱或水浴袋复热。"
+            "en": "66.7% require a 3–5 minute microwave cycle across weekday lunch, weeknight dinner, and late-night occasions (with secondary skillet stir-fry, air-fryer/oven, and water-bath segments), yet 52.4% rate incumbent taste mediocre/dissatisfied (only 4.8% very satisfied), citing misleading portions and excessive thermal packaging waste.",
+            "zh": "尽管 66.7% 消费者锁定 3–5 分钟微波复热（覆盖工作日午餐、加班简餐与深夜加餐，另有平底锅、空炸与水浴复热群体），但 52.4% 对现有口感不满意或认为平庸（仅 4.8% 非常满意），且频频反馈份量视觉落差与包材冗余。"
           }
         },
         {
           "label": { "en": "Stated Anxiety vs. Conversion Reality", "zh": "口头顾虑与转化权重" },
           "detail": {
-            "en": "Among non-buyers (n = 5, 1–5 scale), 'zero-additive / organic' clean labels scored only 2.6 / 5.0—far below restaurant-grade taste and freshness (4.6 / 5.0) and complex hard-to-cook regional dishes (4.6 / 5.0).",
-            "zh": "在未购人群（n = 5，1–5 分）中，“零添加/有机”标签仅获 2.6 / 5.0 分，显著低于接近堂食口感（4.6 / 5.0）与家常难自制硬菜（4.6 / 5.0）。"
+            "en": "Among non-buyers (n = 5, 1–5 scale), 'zero-additive / organic' clean labels scored only 2.6 / 5.0—far below restaurant-grade taste/freshness (4.6 / 5.0), complex dishes hard to cook at home (4.6 / 5.0), and 60%-of-takeout pricing (3.4 / 5.0).",
+            "zh": "在未购人群（n = 5，1–5 分）中，“零添加/有机”标签仅获 2.6 / 5.0 分，显著低于接近堂食新鲜口感（4.6 / 5.0）、家常难自制硬菜（4.6 / 5.0）以及约占外卖六折的性价比门槛（3.4 / 5.0）。"
           }
         }
       ]
     },
     "bayAreaDining": {
       "label": {
-        "en": "Section A · Bay Area Commercial Dining Cost Floor & Operational Architecture",
-        "zh": "专题延展 · 湾区商业餐饮成本底线与运营架构"
+        "en": "Part III · San Francisco Bay Area Commercial Dining (\"The Golden Triangle\")",
+        "zh": "第三部分 · 旧金山湾区商业餐饮供应链（FiDi · Palo Alto · San Jose 金三角）"
       },
       "title": {
-        "en": "From $19/hr Wages & 35%/10% Redlines to Hub-and-Spoke Kitchens",
-        "zh": "当一线时薪逼近 $19、人工与租金触及 35% / 10% 红线：湾区餐饮的三重演进"
+        "en": "From ~$19/hr Wages & 35%/10% Redlines to Hub-and-Spoke Kitchens & App Autonomy",
+        "zh": "从 $19/小时工资底线与 35%/10% 红线，到中心厨房、自动化与自有 App 去中介化"
       },
       "intro": {
-        "en": "Store-level observations across San Francisco Financial District (FiDi), Palo Alto (University Ave), and San Jose (Santana Row) explain why household prepared meals keep gaining demand despite weak incumbent execution. With the 2026 San Francisco minimum wage floor approaching $19/hour, full-service kitchens routinely hit a 35% labor-cost redline alongside a 10% occupancy rent ceiling—forcing three distinct operational adaptations.",
-        "zh": "面向旧金山金融区（FiDi）、帕罗奥图 University Ave 及圣何塞 Santana Row 商圈的门店一线成本观察，揭示了便捷正餐在既有产品并不完美的前提下仍持续扩容的结构诱因。随着 2026 年旧金山最低时薪底线逼近 $19/小时，传统堂食厨房普遍面临 35% 人力成本红线与 10% 租金占收比天花板，迫使区域连锁体系沿着三条具体路径重构运营。"
+        "en": "First-hand operational audits across San Francisco Financial District (FiDi), Palo Alto (University Ave), and San Jose (Santana Row)—the Bay Area's commercial dining \"Golden Triangle\"—show why sub-$15 household prepared meals face structural tailwinds. With San Francisco minimum wages approaching ~$19/hour, full-service restaurants contend with a 35% labor-cost redline and a 10% occupancy rent ceiling, forcing four interlocking structural shifts.",
+        "zh": "对旧金山金融区（FiDi）、帕罗奥图（University Ave）与圣何塞（Santana Row）构成之“金三角”商圈开展一线门店观测，揭示了 $15 以内家用预制正餐持续扩容背后的餐饮供给侧原因：随着旧金山基层时薪逼近 ~$19/小时，传统正餐厨房面临 35% 人工红线与 10% 租金占收比天花板，驱动当地餐饮业转向四项结构重塑。"
       },
       "responses": [
         {
           "index": "01",
           "title": {
-            "en": "Hub-and-Spoke Supply Chains",
-            "zh": "枢纽—分支中心厨房（Hub-and-Spoke）"
+            "en": "Hub-and-Spoke Central Kitchens",
+            "zh": "Hub-and-Spoke 中心厨房架构"
           },
           "body": {
-            "en": "Operators separate heavy back-of-house preparation from high-rent dining corridors. Multi-unit brands such as Zareen's centralize spice blending, protein marination, and batch sauce work in lower-cost Sunnyvale and Mountain View commissaries to feed compact final-assembly storefronts on Palo Alto's University Ave.",
-            "zh": "餐饮品牌把高耗时初加工与高租金前厅拆开配置。以 Zareen's 等湾区多店品牌为例，将复杂香料研磨、肉类腌制与慢炖底料收口至桑尼维尔（Sunnyvale）与山景城（Mountain View）的低成本中央厨房，再向帕罗奥图等核心商圈的轻量化前端门店每日配送组装。"
+            "en": "Operators split labor-heavy prep from high-rent storefronts. Brands like Zareen's centralize spice blending, marination, and batch cooking in Sunnyvale and Mountain View commissaries to feed compact assembly locations along Palo Alto's University Ave.",
+            "zh": "餐饮体系将耗工的香料现磨、肉类腌制与大锅底料浓缩至桑尼维尔（Sunnyvale）与山景城（Mountain View）的低成本中央厨房（如 Zareen's），向高租金的帕罗奥图主街轻前端门店每日配送组装。"
           }
         },
         {
           "index": "02",
           "title": {
-            "en": "Predictive Ops & Last-Mile Automation",
-            "zh": "三日需求预测与末端自动化履约"
+            "en": "Predictive Ops & Partial Automation",
+            "zh": "三日 AI 预测与自动化减员增效"
           },
           "body": {
-            "en": "To trim prep waste and peak-hour labor pressure, operators deploy 3-day AI order forecasting reaching 85–90% accuracy (as seen across chains including Zareen's and Sweetgreen), pair automated robotic portioning with human final finishing inside formats like Sweetgreen's Infinite Kitchen, and pilot sidewalk delivery robots (Serve Robotics in Redwood City and parts of San Francisco) to offset steep urban courier fees.",
-            "zh": "面对排班刚性与外送费率压力，部分成熟门店引入准确率达 85–90% 的三日滚动 AI 备料预测（如 Zareen's 与 Sweetgreen），在 Sweetgreen Infinite Kitchen 中采用“机械臂自动定量分装 + 人工收尾打包”模式压缩后厨人手，并在红木城及旧金山部分街区测试 Serve Robotics 人行道无人配送车，以对冲高昂的最后一公里人力派送成本。"
+            "en": "Chains deploy 3-day AI order forecasting reaching 85–90% accuracy (across operators such as Zareen's and Sweetgreen) to curb prep spoilage, pair automated robotic portioning with human final handoff inside Sweetgreen's Infinite Kitchen, and pilot Serve Robotics sidewalk delivery in Redwood City and parts of SF.",
+            "zh": "区域品牌落地准确率达 85–90% 的三日滚动 AI 备料预测（如 Zareen's 与 Sweetgreen），在 Sweetgreen Infinite Kitchen 中以机械臂定量配餐叠加人工终道交付，并在红木城及旧金山部分街区运行 Serve Robotics 人行道配送机器人。"
           }
         },
         {
           "index": "03",
           "title": {
-            "en": "Smaller Leases & K-Shaped Bifurcation",
-            "zh": "铺位面积收缩与消费端 K 型分化"
+            "en": "Real Estate Shrinkage & Chipotlane Economics",
+            "zh": "租约面积收缩 30–50% 与自提动线溢价"
           },
           "body": {
-            "en": "New Bay Area restaurant footprints are leasing 30–50% smaller than pre-pandemic baselines while dedicating square footage to mobile pickup infrastructure—such as Chipotle's drive-up Chipotlane format, lifting per-square-foot revenue by roughly 20%. Consumer spend splits sharply into a K-shaped curve: high-touch social and business destinations (La Mar, China Live) at the top versus speed-and-value formats (Raising Cane's) and sub-$15 weekday prepared meals at the base.",
-            "zh": "新签商圈餐饮租约面积较疫情前普遍缩水 30–50%，转而将有限坪效让渡给移动自提动线（例如 Chipotle 增设独立取餐通道 Chipotlane 后，单位平方英尺营收提升约 20%）。终端消费随之呈现明确的 K 型分化：一端维持面向社交与商务宴请的强体验地标（如 La Mar、China Live），另一端则高速向高周转平价快餐（如 Raising Cane's）以及 $15 以内的工作日标准化预制正餐收敛。"
+            "en": "New Bay Area leases run 30–50% smaller than pre-pandemic baselines while dedicating floor plans to dedicated mobile pickup—following Chipotle's Chipotlane format lifting per-square-foot revenue by roughly 20%—paired with first-party loyalty apps that recover up to ~30% third-party delivery commissions.",
+            "zh": "新签门店租约较疫情前缩水 30–50%，并将有限空间优先配给移动取餐动线（参照 Chipotle 独立取餐道 Chipotlane 带动平方英尺坪效提升约 20%）；同时成熟连锁普遍推动自有会员 App 下单，以夺回被第三方外送平台抽走的约 30% 佣金。"
+          }
+        },
+        {
+          "index": "04",
+          "title": {
+            "en": "K-Shaped Consumer Bifurcation",
+            "zh": "商业餐饮需求的 K 型两极分化"
+          },
+          "body": {
+            "en": "Routine weekday dining has hollowed out the mid-tier: demand concentrates either at celebratory high-touch landmarks (La Mar, China Live) at the top, or speed-and-value formats (such as Raising Cane's at Stonestown Galleria) alongside sub-$15 prepared meals at the base.",
+            "zh": "日常工作日正餐持续抽空中间价格带，消费流向清晰分为两极：顶端守住强社交体验地标（如 La Mar、China Live），基部则加速聚集于极高周转平价快餐（如 Stonestown Galleria 的 Raising Cane's）及 $15 以下便捷预制正餐。"
           }
         }
       ]

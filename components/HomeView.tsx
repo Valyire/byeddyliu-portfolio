@@ -240,6 +240,45 @@ export function HomeView() {
                 {lang === "en" ? "Notes & Reading" : "随笔与阅读"}
               </Link>
             </div>
+
+            {/* Quiet 3-Column Working Philosophy Strip */}
+            <div className="mt-16 pt-10 border-t border-[var(--hairline)]">
+              <p className="text-xs text-[#7C2D36] dark:text-[#C05A66] mb-5">
+                {lang === "en" ? "How I Work" : "工作方法"}
+              </p>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 border-t border-[var(--hairline)] pt-6">
+                <div className="space-y-1.5">
+                  <div className="font-mono text-[11px] text-[#7C2D36] dark:text-[#C05A66]">
+                    01 · {lang === "en" ? "Primary Verification" : "一手核验"}
+                  </div>
+                  <p className="text-xs leading-[1.7] text-[#6B6862] dark:text-[#9B968E]">
+                    {lang === "en"
+                      ? "Reconciling secondary claims 1:1 against raw datasets, primary surveys, and financial disclosures."
+                      : "将二手转述结论逐项回溯核对至原始数据集、一线问卷与真实财务披露。"}
+                  </p>
+                </div>
+                <div className="space-y-1.5">
+                  <div className="font-mono text-[11px] text-[#7C2D36] dark:text-[#C05A66]">
+                    02 · {lang === "en" ? "Ground-Level Fieldwork" : "实地田野"}
+                  </div>
+                  <p className="text-xs leading-[1.7] text-[#6B6862] dark:text-[#9B968E]">
+                    {lang === "en"
+                      ? "Stepping outside desks into commercial districts, campuses, community gatherings, and supply chains across APAC and North America."
+                      : "走出书斋，进入亚太与北美商圈门店、大学校园、社区集会及跨境供应链一线。"}
+                  </p>
+                </div>
+                <div className="space-y-1.5">
+                  <div className="font-mono text-[11px] text-[#7C2D36] dark:text-[#C05A66]">
+                    03 · {lang === "en" ? "Human-in-the-Loop Tooling" : "人机研判边界"}
+                  </div>
+                  <p className="text-xs leading-[1.7] text-[#6B6862] dark:text-[#9B968E]">
+                    {lang === "en"
+                      ? "Pairing automated open-source ingestion with spatial/relational mapping while reserving analytical judgment for the researcher."
+                      : "用脚本与空间关系映射处理采集归档，将结构性事实与策略判断严格留给人类研究者。"}
+                  </p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>

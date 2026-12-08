@@ -15,12 +15,12 @@ const ARTIFACT_CHAPTERS = [
       zh: "空间制图与公共产品 · 布朗大学",
     },
     title: {
-      en: "Esri ArcGIS Spatial Storytelling",
-      zh: "Esri ArcGIS 空间叙事架构",
+      en: "Esri ArcGIS Spatial Storytelling & Visual Production",
+      zh: "Esri ArcGIS 空间叙事架构与视觉制作",
     },
     description: {
-      en: "Reusable StoryMap templates developed for Brown University's Costs of War Project—translating 1,500+ R records and 500+ longitudinal Excel defense-and-labor tables into a three-part interactive public resource linking federal budget allocations, sectoral job multipliers, and deficit-reduction pathways.",
-      zh: "为布朗大学沃森研究所 Costs of War 项目构建的可复用 Esri ArcGIS StoryMap 模板：将逾 1,500 条 R 语言清洗记录与 500 余份纵向财政就业 Excel 序列转化为涵盖预算分布、分部门就业乘数与赤字路径的三章节公开交互资源。",
+      en: "For Brown University's Costs of War Project, processed 1,500+ empirical records in R and verified 500+ records in Excel line-for-line against Dr. Heidi Peltier's labor-multiplier tables before translating the findings into an evergreen three-part Esri ArcGIS StoryMap. Each chapter connects directly from cover navigation links—covering post-9/11 Federal Budget Allocation, Defense vs. Clean Energy/Healthcare Job Multipliers, and Deficit-Reduction Pathways. Visual dissemination across Capitol Hill toolkits and symposium outreach was paired with Adobe Premiere Pro and After Effects editing so time-constrained policy audiences could absorb structural contrasts without statistical fatigue.",
+      zh: "在布朗大学沃森研究所 Costs of War 项目中，于 R 中处理 1,500+ 条数据记录并在 Excel 中核验 500+ 条数据记录，对照 Dr. Heidi Peltier 实证就业乘数表完成逐行校验后，搭建了可长期更新的三部曲 Esri ArcGIS StoryMap。封面导航直达联邦预算分布、国防与清洁能源/医疗就业乘数对比及赤字削减路径三大部分。此外，结合 Adobe Premiere Pro 与 After Effects 开展公共政策研讨会及衍生短片剪辑制作，令繁忙的立法幕僚与公众能够不依赖冗长附录快速掌握核心结论。"
     },
     href: "/research/costs-of-war",
     linkLabel: {
@@ -36,12 +36,12 @@ const ARTIFACT_CHAPTERS = [
       zh: "学术期刊编务 · 上海",
     },
     title: {
-      en: "Scholarly Manuscript & Editorial Practice",
-      zh: "同行评审期刊编审与事实核验实践",
+      en: "Scholarly Manuscript & Peer-Review Practice",
+      zh: "《Asian Journal of Urology》编审与同行评审流程训练",
     },
     description: {
-      en: "Part-Time Editorial Assistant at the Asian Journal of Urology (Shanghai)—screening incoming English medical manuscripts, verifying methodological and statistical consistency prior to peer review, compiling academic conference archives, and running audience-driven topic planning.",
-      zh: "于上海《Asian Journal of Urology》担任兼职英文学术编辑助理，负责英文医学投稿的初筛审读、方法表与数据事实一致性校验、学术会议档案整理以及面向医学读者的专题选题策划。",
+      en: "Served as Part-Time Editorial Assistant at the Asian Journal of Urology in Shanghai between April and August 2020, screening incoming English clinical and academic manuscripts for structural coherence, table alignment, and citation accuracy prior to external peer review. Alongside manuscript triage, compiled international urological conference and forum archives with accompanying visual records while tracking disciplinary readership trends to inform special-topic editorial planning. Those five months established my enduring baseline for statistical provenance and disciplined formatting under formal peer-review standards.",
+      zh: "2020 年 4 至 8 月于上海担任《Asian Journal of Urology》兼职英文学术编辑助理，承担国际英文临床及医学研究稿件送外审前的结构完整性、统计学表格口径与引文格式初筛。同期整理国际专业学术会议及论坛档案与视觉资料留存，并结合学科与临床受众趋势协助编辑部开展专题选题策划。这段工作确立了我日后处理一切实证文本时对数据溯源与克制版式的基本纪律。"
     },
     href: "",
     linkLabel: { en: "", zh: "" },
@@ -54,12 +54,12 @@ const ARTIFACT_CHAPTERS = [
       zh: "跨渠道学术传播 · 加州大学戴维斯分校",
     },
     title: {
-      en: "Multi-Channel Policy Publishing",
-      zh: "四端政策专栏出版与学者讲座策展",
+      en: "Campus Geopolitics & 4-Channel Publishing",
+      zh: "UC Davis Brick Seminar 四端政策出版与学者策展",
     },
     description: {
-      en: "Co-Founder and Vice President of the UC Davis Brick Seminar Club—designing and operating a four-channel editorial publishing workflow across Instagram, X, WeChat, and the web alongside Political Science department faculty lecture programming.",
-      zh: "作为 UC Davis Brick Seminar Club 联合创始人兼副主席，统筹搭建涵盖 Instagram、X、微信公众号与网页端的四端数字学术发布体系，并协助政治科学系开展教授专题讲座策展与外联工作。",
+      en: "Co-Founder, 2023 Vice President, and Head of Social Media for the UC Davis Brick Seminar Club from December 2022 through April 2024, managing a synchronized four-channel editorial pipeline across Instagram, X, WeChat Official Account, and our campus web portal (aggielife.ucdavis.edu/brick/home/). Beyond campus digital publishing, partnered directly with faculty in the UC Davis Department of Political Science to curate guest security lectures and public roundtables—translating academic research on naval capacity, modern force integration, and regional crises into sober, readable public briefings.",
+      zh: "2022 年 12 月至 2024 年 4 月期间担任 UC Davis Brick Seminar 学术社团联合创始人、2023 年度副主席兼新媒体主编，主导横跨 Instagram、X、微信公众号及校园官网端口（aggielife.ucdavis.edu/brick/home/）的四端同步内容发行。社团同时与 UC Davis 政治科学系教授深度联动策划线下专题讲座与圆桌对谈，将海军造船产能、合成部队演进等前沿和平与安全议题转化为非专业受众亦可准确读懂的严肃简报。"
     },
     href: "",
     linkLabel: { en: "", zh: "" },

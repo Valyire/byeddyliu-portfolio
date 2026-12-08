@@ -9,6 +9,13 @@
       "en": "Notes from co-founding a campus community across Boston and London, interviewing Bay Area AI operators, and coordinating medical freight for Congolese clinics.",
       "zh": "记录美英高校实名学生社区的从零搭建、旧金山湾区 AI 与北美消费品牌一线田野，以及对接刚果合作医疗机构的跨国物资集拼交付。"
     },
+    "operatingThesis": {
+      "label": { "en": "Operating Thesis", "zh": "实践主线" },
+      "body": {
+        "en": "Across digital platforms, consumer supply chains, and cross-border freight, a venture's durability is rarely decided in an opening pitch slide—it is governed by whether unit economics survive once manual operations scale, grassroots institutional trust holds across borders, and physical logistics clear compliance on schedule.",
+        "zh": "无论是校园数字社区、北美预包装食品还是跨国医疗援助，项目的真实生命周期几乎从不取决于路演阶段的增长故事，而取决于三条硬约束：双边人工运维放量后的单位经济能否自洽、跨文化基层社群信任能否跨区复用，以及实体物流单证能否按时通关落地。"
+      }
+    },
     "coverImage": "/images/editorial/hk-street.jpg"
   },
   "projects": [
@@ -32,8 +39,8 @@
       },
       "coverImage": "",
       "methods": {
-        "en": [".edu/.ac.uk Auth Gate", "Bilingual Search SEO", "B2B Merchant SOPs", "Cross-Channel Editorial"],
-        "zh": ["学术邮箱准入校验", "双语搜索复利", "B2B 商户签约 SOP", "跨平台编辑分发"]
+        "en": [".edu/.ac.uk Auth Gate", "3-Mode Campus Rollout", "WeChat + Xiaohongshu Mix", "LBS Merchant Cards"],
+        "zh": ["学术邮箱准入校验", "三模式跨校拓展", "微信+小红书渠道组合", "LBS 商户会员卡"]
       },
       "highlights": [
         {
@@ -304,42 +311,42 @@
       ],
       "narrative": {
         "context": {
-          "en": "Overseas medical donations frequently stall because university surplus offices, campus clinics, and local community drives lack a shared documentation channel capable of clearing international port requirements. After meeting Dr. Adelard Lilimo at a Davis church gathering in late 2022, I worked across student organizations and faith communities to turn fragmented campus surplus pledges into a single auditable supply line for partner clinics in the Republic of the Congo.",
-          "zh": "跨国医疗物资捐助常见的瓶颈，在于高校剩余物资部门、校医院与社区募捐渠道之间缺少能够打通国际货运和海关规则的统一协调机制。2022 年底在戴维斯当地教堂聚会结识 Dr. Adelard Lilimo 后，我联合校内社团与本地社区力量，将分散的医疗物资认捐收拢为一条具备完整单证可追溯性的对刚援助输送链。"
+          "en": "Overseas medical donations frequently stall because campus drives collect surplus equipment without checking compatibility against receiving clinics, and institutional surplus departments lack a coordinated shipping pipeline. After meeting Dr. Adelard Lilimo (founder of DHEAfrica) at a local Davis church gathering, we moved UC Davis Brick Seminar beyond classroom policy debates into practical multi-channel community mobilization.",
+          "zh": "跨国医疗物资援助常见的断点，在于前端募捐往往未经受援清单校准，且高校闲置调拨缺乏稳定发运组织。在戴维斯本地教堂聚会结识 DHEAfrica 创始人 Dr. Adelard Lilimo 后，我们决定推动 UC Davis Brick Seminar 从校内政策讨论走向实质性的社区与供应链协同。"
         },
         "methodology": {
-          "en": "Working backwards from receiving requirements confirmed with Dr. Lilimo and Congolese medical partners—power-supply compatibility, consumable viability, and port exemption criteria—I coordinated procurement and asset transfers across UC Davis Brick Seminar, ASUCD, Student Health, AggieSurplus, and local church volunteers. Every donated item was catalogued into unified packing manifests, harmonized HS classifications, and English/French non-commercial donor affidavits.",
-          "zh": "结合 Dr. Lilimo 与刚果本地医疗机构反馈的电压兼容、耗材可用性及免税准入标准，我协同 UC Davis Brick Seminar、学生会（ASUCD）、校医院、AggieSurplus 与本地教堂志愿者开展定向筛查与集中收储。所有调拨物资均由团队逐项录入标准化装箱单，匹配海关 HS 编码并核对英文/法文非商业捐赠免税证明。"
+          "en": "First, we audited receiving clinic needs in the Republic of the Congo against Dr. Lilimo's existing inventory to eliminate redundant or voltage-incompatible items before sourcing began. Next, Brick Seminar and student union volunteers ran multi-month mobilization across four grassroots channels—on-campus tabling, WeChat community outreach, local church Sunday gatherings, and Davis Farmers Market advocacy—paired with institutional equipment sourcing from ASUCD, UC Davis Student Health & Counseling Services, and UC Davis AggieSurplus.",
+          "zh": "第一步是受援需求与既有库存盘点：在发起筹资与调拨前，对照刚果合作医疗机构缺口与 Dr. Lilimo 现有仓储逐项核对，过滤重复及电压制式不兼容物资。随后，Brick Seminar 与学生会成员历时数月展开四渠道草根动员——校园摆摊宣传、微信社群宣发、本地教堂周日活动与 Davis 农贸市场社区倡导，并同步推进学生会（ASUCD）、校医院（Student Health & Counseling Services）及校产余物处（AggieSurplus）的机构资产调拨。"
         },
         "findings": {
-          "en": "Connecting institutional campus surplus pipelines with neighborhood church collection drives filled critical gaps neither channel could cover alone: university clinics supplied calibrated hardware, while student groups and churches handled sorting, packing materials, and outward freight consolidation. Matching university write-off documentation 1:1 against freight manifests kept customs clearance predictable.",
-          "zh": "将校内机构资产调拨与本地教堂、学生社团的社区动员相结合，正好弥补了单一渠道的短板：校医院与校产余物平台提供标准化合规器械，学生社群与教堂志愿者则承担分级整理、包材补足与集拼装柜协调。校方资产核销文件与装箱发票保持逐条 1:1 对账后，整批物资得以顺利完成清关并交付至合作医疗机构。"
+          "en": "Consolidating vetted university clinical hardware with grassroots neighborhood mobilization resolved bottlenecks neither side could clear alone: institutional write-offs matched 1:1 to unified packing manifests and HS tariff codes enabled smooth freight-forwarder consolidation with DHEAfrica's outgoing shipment for delivery to partner Congolese medical institutions.",
+          "zh": "将校内临床机构的合规器械调拨与戴维斯本地四渠道社区动员整合进同一清单，使校方核销批件、海关 HS 税则归类与集拼箱单保持逐条对应，并协同国际货代与 DHEAfrica 既有发运批次回合装柜，最终顺利交付至刚果合作医疗机构。"
         },
         "reflection": {
-          "en": "Coordinating freight across campus offices, community halls, and customs brokers underscored that cross-border aid logistics is primarily an institutional translation problem—aligning university compliance rules with receiving clinic realities before cargo ever leaves warehouse floors.",
-          "zh": "在高校行政部门、社区教堂与国际货代之间往返对齐流程让人切实体会到，跨国物资交付的核心首先是制度与口径的转译——在货物离开仓库之前，就必须让捐赠方的资产合规规则与受援医疗机构的实际条件严丝合缝。"
+          "en": "Moving equipment from campus storerooms and Sunday community tables onto cross-border freight manifests reinforced that cross-border aid works through disciplined upstream triage and paperwork alignment rather than volume of unvetted donations.",
+          "zh": "从校园摆摊与教堂周日募捐一路走到货代装箱单核对让人切实体会到，跨国援助的真正效力并不取决于募集箱数的多寡，而取决于上游库存筛查、四端基层动员与港口合规单证之间的严密对接。"
         }
       },
       "methodologySteps": [
         {
-          "title": { "en": "Community & Campus Mobilization", "zh": "多方社区与校园机构动员" },
+          "title": { "en": "01–02 · Community Origin & Inventory Audit", "zh": "01–02 · 社区结识与库存缺口盘点" },
           "detail": {
-            "en": "Partnered with Dr. Adelard Lilimo alongside UC Davis Brick Seminar and local Davis churches to aggregate vetted surplus supplies.",
-            "zh": "围绕 Dr. Adelard Lilimo 提出的接收清单，联动 UC Davis Brick Seminar 与戴维斯本地教堂汇总适配物资。"
+            "en": "Connected with Dr. Adelard Lilimo at a local Davis church and cross-checked Congolese clinic requirements against existing DHEAfrica stock prior to fundraising.",
+            "zh": "在戴维斯教堂聚会结识 Dr. Adelard Lilimo 后，先期比对刚果合作医疗机构清单与 DHEAfrica 既有库存，剔除重复或低匹配物资。"
           }
         },
         {
-          "title": { "en": "Multi-Office UC Davis Coordination", "zh": "加州大学戴维斯三机构调拨" },
+          "title": { "en": "03 · Four Grassroots Channels & UC Entities", "zh": "03 · 四大基层渠道与校内三机构动员" },
           "detail": {
-            "en": "Aligned ASUCD, Student Health, and AggieSurplus property-transfer rules into one consolidated outward inventory.",
-            "zh": "逐一走通校内学生会、健康中心与校产余物处审批口径，形成统一可出境台账。"
+            "en": "Sustained mobilization across on-campus tabling, WeChat community outreach, local church Sunday gatherings, and Davis Farmers Market advocacy alongside ASUCD, Student Health, and AggieSurplus.",
+            "zh": "持续推进校园摆摊宣传、微信社群宣发、本地教堂周日活动及 Davis 农贸市场社区活动，同时协调 ASUCD、校医院与 AggieSurplus 资产出库。"
           }
         },
         {
-          "title": { "en": "Consolidated Freight & Customs Handover", "zh": "集拼货运清单与清关交付" },
+          "title": { "en": "04 · Consolidated Cross-Border Freight", "zh": "04 · 国际货代集拼与合规交付" },
           "detail": {
-            "en": "Prepared harmonized HS classifications, donor affidavits, and shipping manifests for delivery to Congolese medical institutions.",
-            "zh": "核对关税豁免声明、商业发票与装箱单细节，完成面向刚果合作医疗机构的集拼交付。"
+            "en": "Aligned university write-offs, HS classifications, and EN/FR donor affidavits with freight forwarders for consolidated delivery alongside DHEAfrica shipments.",
+            "zh": "对接国际货代完成装箱清单、HS 归类及英法双语非商业捐赠证明，并入 DHEAfrica 主航次集拼交付至刚果合作医疗机构。"
           }
         }
       ],

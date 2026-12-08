@@ -81,6 +81,27 @@ export function FieldworkDetailView() {
                 {studyA.context[lang]}
               </p>
 
+              {/* Methodology & Evidence Tiering Box */}
+              {studyA.methodologyTiering && (
+                <div className="my-8 border border-[var(--hairline)] bg-[#ECE8E0]/45 dark:bg-[#1A1917]/60 p-5 sm:p-6 space-y-4">
+                  <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#7C2D36] dark:text-[#C05A66]">
+                    {studyA.methodologyTiering.title[lang]}
+                  </div>
+                  <div className="divide-y divide-[var(--hairline)] border-t border-[var(--hairline)]">
+                    {studyA.methodologyTiering.points.map((pt, idx) => (
+                      <div key={idx} className="py-3.5 last:pb-0 space-y-1">
+                        <div className="text-xs font-medium text-[#161615] dark:text-[#EFECE6]">
+                          {pt.label[lang]}
+                        </div>
+                        <p className="text-xs leading-relaxed text-[#6B6862] dark:text-[#9B968E]">
+                          {pt.text[lang]}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
+
               {/* Bespoke Visual 1: 41-Unit Cash Flow Dot Matrix */}
               <AiBubbleMatrix
                 title={studyA.matrix.title}

@@ -24,34 +24,34 @@
         {
           "index": "I",
           "title": {
-            "en": "Watershed & Habitat Governance",
-            "zh": "流域生态与环境监管制度"
+            "en": "Public Budgets & Labor Distribution",
+            "zh": "公共财政与劳动力分配"
           },
           "description": {
-            "en": "Tracking statutory protections, agricultural water-right disputes, and California's Bay-Delta Delta Smelt habitat rules—paired with comparative evaluation of artificial propagation, stocking, funding, and monitoring against New Mexico's Rio Grande Silvery Minnow program.",
-            "zh": "追踪加州 Bay-Delta 保护区法条、农业水权博弈与濒危物种栖息地指令，并对照新墨西哥州 Rio Grande Silvery Minnow 项目评估人工繁育、放流、经费约束与生态监测机制。"
+            "en": "Tracing how fiscal allocations across defense procurement, industrial policy, and civic or clean-energy infrastructure reshape sub-national employment multipliers.",
+            "zh": "拆解国防军工、产业扶持与医疗、教育、清洁能源基础设施之间的联邦或地方预算分配如何重塑本土就业乘数结构。"
           }
         },
         {
           "index": "II",
           "title": {
-            "en": "Supply-Chain ESG Accountability",
-            "zh": "跨境供应链与环境责任"
+            "en": "Environmental Governance & Path-Dependent Infrastructure",
+            "zh": "环境治理与路径依赖基础设施"
           },
           "description": {
-            "en": "Examining offshored emissions inequality, corporate sustainability claims, and post-2020 media scrutiny across global fast-fashion chains.",
-            "zh": "通过多语种新闻编码检验全球快时尚价值链中的离岸排污转移、企业环保宣称与 2020 年前后的媒介批评转向。"
+            "en": "Examining carbon lock-in across fossil and transit corridors, statutory Bay-Delta protected-area habitat standards, and global fast-fashion supply-chain ESG framing.",
+            "zh": "追踪化石与城市路网碳锁定效应、加州 Bay-Delta 保护区法条及濒危物种栖息地标准，并检验快时尚离岸排污与供应链 ESG 问责框架。"
           }
         },
         {
           "index": "III",
           "title": {
-            "en": "Empirical Policy & Cartography",
-            "zh": "实证财政政策与空间制图"
+            "en": "Cross-Regional Political Economy",
+            "zh": "跨区域政治经济学"
           },
           "description": {
-            "en": "Translating defense budgets, maritime lanes, and multi-wave demographic surveys into reproducible R checks and public spatial narratives.",
-            "zh": "将国防预算、海运走廊与人口调查数据集拆解为可复现的统计核验表与克制可读的 ArcGIS 空间故事地图。"
+            "en": "Analyzing compressed middle-class formation, institutional state capacity, and maritime or regulatory risk across North America and Asia-Pacific.",
+            "zh": "围绕亚太与北美比较历史经验，剖析压缩式工业化下的中产阶层心态分化、公共制度效能与海事地缘风险管理。"
           }
         }
       ]
@@ -80,22 +80,51 @@
       "period": "Spring 2025",
       "location": { "en": "Providence, RI · Washington, D.C.", "zh": "美国罗德岛州普罗维登斯 · 华盛顿特区" },
       "methods": {
-        "en": ["Esri ArcGIS StoryMaps", "RStudio (1,500+ Records)", "Excel Audits (500+ Tables)", "Capitol Hill CRM"],
-        "zh": ["Esri ArcGIS StoryMaps", "R 语言数据校验", "Excel 长序列对账", "国会山外联 CRM"]
+        "en": ["Esri ArcGIS StoryMaps", "RStudio (1,500+ Records)", "Excel Audits (500+ Records)", "Capitol Hill CRM"],
+        "zh": ["Esri ArcGIS StoryMaps", "R 语言清洗 1,500+ 条", "Excel 核验 500+ 条", "国会山外联 CRM"]
+      },
+      "attribution": {
+        "title": {
+          "en": "Attribution & Scope",
+          "zh": "研究归属与个人贡献"
+        },
+        "points": [
+          {
+            "label": { "en": "01 · Underlying Research & Team Deliverables", "zh": "01 · 一手实证来源与团队分工" },
+            "text": {
+              "en": "Core defense-vs-civilian employment multiplier estimates draw on existing Costs of War Project scholarship led by Dr. Heidi Peltier, Director Dr. Stephanie Savell, and Quincy Institute Senior Fellow William D. Hartung; the MPA team (Ella Corbett, Sophia Campbell, Michael Vogel, Haoyi Liu) produced the shared capstone deliverables and toolkits.",
+              "zh": "国防与民用部门就业乘数底层实证源自 Costs of War 项目既有学术成果（由 Dr. Heidi Peltier、主任 Dr. Stephanie Savell 及 Quincy Institute 研究员 William D. Hartung 主持）；MPA 团队（Ella Corbett、Sophia Campbell、Michael Vogel、刘浩一）协同完成毕业报告与政策工具包矩阵。"
+            }
+          },
+          {
+            "label": { "en": "02 · My Specific Role", "zh": "02 · 个人核心贡献" },
+            "text": {
+              "en": "Processed 1,500+ empirical records in R and verified 500+ records in Excel 1:1 against primary tables, synthesized the non-partisan 1-page Capitol Hill Policy Brief (stripping subjective adjectives), architected the 3-part Esri ArcGIS StoryMap, and built the Washington, D.C. think-tank and media outreach CRM.",
+              "zh": "在 R 中处理 1,500+ 条数据记录、在 Excel 中核验 500+ 条数据记录以完成 1:1 对账；起草剔除主观修饰的非党派单页国会山政策简报；主责设计并搭建三部曲 Esri ArcGIS StoryMap；整理构建华盛顿智库与政策媒体外联 CRM 数据库。"
+            }
+          },
+          {
+            "label": { "en": "03 · Public Access", "zh": "03 · 公开浏览与存档" },
+            "text": {
+              "en": "The archived interactive 3-part Esri ArcGIS StoryMap (published April 21, 2025) and referenced Watson Institute policy briefs are accessible inline and via the external archive links below.",
+              "zh": "于 2025 年 4 月 21 日公开发布的三部曲 Esri ArcGIS StoryMap 已在本页内嵌展示，相关沃森研究所原始政策文献链接见页首及页末参考文献。"
+            }
+          }
+        ]
       },
       "methodology": {
         "summary": {
-          "en": "Working across scholars and congressional audiences required three parallel tracks: auditing 1,500+ R records and 500+ Excel series line-for-line against Dr. Heidi Peltier's empirical tables, distilling dense academic monographs into eight one-page Policy Toolkits grounded in >$8 trillion in post-9/11 war outlays (Crawford & Lutz, 2021), and organizing a D.C. think-tank CRM plus a 90-minute seminar with Dr. Peltier and William D. Hartung.",
-          "zh": "面向学者与华盛顿决策群体同时工作时，团队把执行拆成三条并行的线：一是对着 Dr. Heidi Peltier 的原始研究逐表清洗校验 1,500 多条 R 记录和 500 多份 Excel 序列；二是将逾 8 万亿美元后 9/11 战争支出的专著压缩成 8 份一页看懂的专题工具包（Toolkits）；三是搭建覆盖华盛顿智库与国会幕僚的外联 CRM 并筹办 90 分钟专题学术研讨。"
+          "en": "Working across scholars and congressional audiences required three parallel tracks: processing 1,500+ empirical records in R and verifying 500+ records in Excel line-for-line against Dr. Heidi Peltier's empirical tables, distilling dense academic monographs into eight one-page Policy Toolkits grounded in >$8 trillion in post-9/11 war outlays (Crawford & Lutz, 2021), and organizing a D.C. think-tank CRM plus a 90-minute seminar with Dr. Peltier and William D. Hartung.",
+          "zh": "面向学者与华盛顿决策群体同时工作时，团队把执行拆成三条并行的线：一是在 R 中处理 1,500+ 条数据记录、在 Excel 中核验 500+ 条数据记录，对着 Dr. Heidi Peltier 的原始研究逐行校验；二是将逾 8 万亿美元后 9/11 战争支出的专著压缩成 8 份一页看懂的专题工具包（Toolkits）；三是搭建覆盖华盛顿智库与国会幕僚的外联 CRM 并筹办 90 分钟专题学术研讨。"
         },
         "stats": [
           {
             "value": "1,500+",
-            "label": { "en": "R Records Harmonized", "zh": "R 语言清洗校验记录" }
+            "label": { "en": "Empirical Records Processed in R", "zh": "在 R 中处理数据记录" }
           },
           {
             "value": "500+",
-            "label": { "en": "Excel Longitudinal Series", "zh": "Excel 时序数据表" }
+            "label": { "en": "Records Verified in Excel (1:1)", "zh": "在 Excel 中 1:1 核验记录" }
           },
           {
             "value": "8 Toolkits",
@@ -113,8 +142,8 @@
           "zh": "核心实证问题：在联邦财政赤字削减压力下，不同门类的政府开支压缩常被宏观上视作等价操作。项目协同项目主任 Dr. Stephanie Savell 及资深研究员 William D. Hartung（Quincy Institute）、Dr. Heidi Peltier，实证比较同等联邦预算在国防军工采购与医疗健康、公共教育、清洁能源基础设施等民用公共部门之间重新配置时所产生的本土就业乘数与经济效应差异。"
         },
         "methodology": {
-          "en": "1:1 Verification & Non-Partisan Rigor: Under MPA Faculty Director David Blanding and Costs of War Director Dr. Stephanie Savell, the team processed 1,500+ records in R and audited 500+ empirical Excel tables line by line against Dr. Heidi Peltier's underlying economic series, Crawford & Lutz's >$8T post-9/11 war-outlay baseline (2021), and Crawford's ~387,000 direct civilian death toll across Iraq and Syria (2023). Working alongside Washington consultant Taisha Saintil on Congressional issue framing and Watson Senior Events Manager Ellen White on format planning, all subjective commentary was stripped from the public materials so every table and StoryMap chapter retained bipartisan analytical credibility.",
-          "zh": "1:1 数据校验与无党派严谨性：在 MPA 项目主任 David Blanding 与 Costs of War 主任 Dr. Stephanie Savell 指导下，团队在 R 中清洗比对逾 1,500 条记录，并对逾 500 份 Excel 序列开展逐行 1:1 校验，使全部图表完整追溯至 Dr. Heidi Peltier 实证数据、Crawford & Lutz (2021) 逾 8 万亿美元后 9/11 战争开支基准，以及 Crawford (2023) 关于伊拉克与叙利亚约 38.7 万直接平民伤亡的核算口径。结合华盛顿顾问 Taisha Saintil 的国会山议题校准与沃森研究所高级活动经理 Ellen White 的宣传协同，公开简报与 StoryMap 均剔除主观评论，仅保留可核验的统计注记。"
+          "en": "1:1 Verification & Non-Partisan Rigor: Under MPA Faculty Director David Blanding and Costs of War Director Dr. Stephanie Savell, the team processed 1,500+ empirical records in R and verified 500+ records in Excel line by line against Dr. Heidi Peltier's underlying economic series, Crawford & Lutz's >$8T post-9/11 war-outlay baseline (2021), and Crawford's ~387,000 direct civilian death toll across Iraq and Syria (2023). Working alongside Washington consultant Taisha Saintil on Congressional issue framing and Watson Senior Events Manager Ellen White on format planning, all subjective commentary was stripped from the public materials so every table and StoryMap chapter retained bipartisan analytical credibility.",
+          "zh": "1:1 数据校验与无党派严谨性：在 MPA 项目主任 David Blanding 与 Costs of War 主任 Dr. Stephanie Savell 指导下，团队在 R 中处理 1,500+ 条数据记录、在 Excel 中核验 500+ 条数据记录，使全部图表完整追溯至 Dr. Heidi Peltier 实证数据、Crawford & Lutz (2021) 逾 8 万亿美元后 9/11 战争开支基准，以及 Crawford (2023) 关于伊拉克与叙利亚约 38.7 万直接平民伤亡的核算口径。结合华盛顿顾问 Taisha Saintil 的国会山议题校准与沃森研究所高级活动经理 Ellen White 的宣传协同，公开简报与 StoryMap 均剔除主观评论，仅保留可核验的统计注记。"
         },
         "findings": {
           "en": "3-Part Esri ArcGIS StoryMap Architecture: We structured the public spatial narrative into three interactive parts anchored from a direct cover-page index—(Part I) Federal Budget Allocation across defense baselines and post-9/11 outlays; (Part II) Sectoral Job Multipliers contrasting clean energy, healthcare, and education against Pentagon procurement; and (Part III) Fiscal Deficit-Reduction Pathways showing how sectoral reallocation alters long-run employment resilience.",
@@ -127,10 +156,10 @@
       },
       "methodologySteps": [
         {
-          "title": { "en": "1:1 R & Excel Table Audits", "zh": "1,500+ R 记录与 500+ 表格 1:1 校验" },
+          "title": { "en": "1:1 R & Excel Verification", "zh": "R 中 1,500+ 条与 Excel 中 500+ 条 1:1 校验" },
           "detail": {
-            "en": "Audited federal budget baselines and jobs-per-dollar multipliers against Dr. Heidi Peltier's empirical tables while removing subjective commentary.",
-            "zh": "逐表核验 Dr. Heidi Peltier 联邦支出就业乘数与财政基准口径，并剔除一切主观倡导措辞。"
+            "en": "Processed 1,500+ empirical records in R and verified 500+ records in Excel against Dr. Heidi Peltier's tables while removing subjective commentary.",
+            "zh": "在 R 中处理 1,500+ 条数据记录、在 Excel 中核验 500+ 条数据记录，逐项核对 Dr. Heidi Peltier 就业乘数口径并剔除主观倡导措辞。"
           }
         },
         {
@@ -353,32 +382,32 @@
     {
       "slug": "south-china-sea",
       "institution": {
-        "en": "Brown University MPA · Policy Memorandum to UNDPPA",
-        "zh": "布朗大学 MPA · 致联合国政治与建设和平事务部政策备忘录"
+        "en": "Brown MPA 48-Hour Policy Exercise · Intended Audience: UN DPPA",
+        "zh": "布朗大学 MPA 48 小时限时政策推演 · 模拟受众：联合国政治与建设和平事务部（UN DPPA）"
       },
       "role": {
-        "en": "Sole Author · Maritime Security Policy Analysis",
-        "zh": "独立撰写人 · 海事安全与多边斡旋分析"
+        "en": "Sole Author · Maritime Security Policy Exercise",
+        "zh": "独立撰写人 · 海事安全与多边斡旋推演"
       },
       "title": {
         "en": "Strategic Proposals for Peaceful Resolution in the South China Sea",
-        "zh": "致联合国 UNDPPA：南海局势双轨非军事化战略提案"
+        "zh": "南海局势双轨非军事化战略提案（MPA 48 小时政策推演）"
       },
       "subtitle": {
-        "en": "A structured policy memo drafted for the UN Under-Secretary-General for Political and Peacebuilding Affairs, evaluating neutral multilateral mediation alongside ASEAN and functional maritime confidence-building measures across a $3.4T/year sea lane.",
-        "zh": "模拟提交予联合国政治与建设和平事务部（UNDPPA）副秘书长的 48 小时限时政策备忘录，围绕年过境贸易额 3.4 万亿美元海域评估传统双边外交、联合国—东盟中立斡旋与非军事信任建立措施的平衡路径。"
+        "en": "Brown MPA 48-Hour Policy Exercise · Intended Audience: UN DPPA — evaluating structured 3-option diplomacy, phased de-escalation sequencing, and ASEAN-mediated maritime confidence-building measures across a $3.4T/year shipping corridor.",
+        "zh": "布朗大学 MPA 48 小时限时政策推演（模拟受众：联合国政治与建设和平事务部 UN DPPA），围绕年过境贸易额 3.4 万亿美元海域评估传统双边外交、联合国—东盟中立斡旋与非军事信任建立措施的三项比选与分阶段推进路线。"
       },
       "coverImage": "",
       "period": "Nov 6, 2024",
       "location": { "en": "Providence, RI · Maritime Southeast Asia", "zh": "普罗维登斯 · 南海与东南亚海域" },
       "methods": {
-        "en": ["48-Hour Policy Memo", "Comparative Matrix", "ASEAN & UN Mediation", "CBMs Framework"],
-        "zh": ["48 小时政策备忘录", "多选项评估矩阵", "东盟—联合国斡旋设计", "非军事信任建立措施"]
+        "en": ["48-Hour Policy Exercise", "3-Option Comparative Matrix", "Phased Sequencing", "CBMs Framework"],
+        "zh": ["48 小时限时推演", "三方案评估矩阵", "分阶段降火排序", "非军事信任建立措施"]
       },
       "policyMemo": {
         "to": {
-          "en": "Under-Secretary-General, Department of Political and Peacebuilding Affairs, United Nations",
-          "zh": "联合国政治与建设和平事务部（UNDPPA）副秘书长"
+          "en": "Intended Audience: United Nations Department of Political and Peacebuilding Affairs (UN DPPA)",
+          "zh": "模拟受众：联合国政治与建设和平事务部（UN DPPA）"
         },
         "from": {
           "en": "Haoyi Liu, MPA Candidate, Watson Institute, Brown University",
@@ -494,10 +523,10 @@
       },
       "marginNotes": [
         {
-          "label": { "en": "Format", "zh": "写作约束" },
+          "label": { "en": "Format & Craft", "zh": "推演格式与约束" },
           "text": {
-            "en": "Produced during Brown MPA 48-hour policy crisis simulation addressed to the UN Under-Secretary-General.",
-            "zh": "完成于布朗大学 MPA 48 小时政策备忘录限时模拟，直接面向 UNDPPA 副秘书长层级。"
+            "en": "Brown MPA 48-Hour Policy Exercise · Intended Audience: UN DPPA — testing structured 3-option comparison and phased de-escalation sequencing under a strict 48-hour deadline.",
+            "zh": "完成于布朗大学 MPA 48 小时限时政策推演（模拟受众：UN DPPA），重点检验紧迫时限下的三方案横向对比、分阶段降火排序与制度可行性评估。"
           }
         }
       ],
@@ -963,8 +992,8 @@
         "zh": "联邦财政削减的就业效应：并非所有削减都等价"
       },
       "abstract": {
-        "en": "Three-pronged outreach architecture translating >$8T in post-9/11 fiscal datasets (1,500+ R records, 500+ Excel series) into a 3-part Esri ArcGIS StoryMap, 8 policy toolkits, and a Capitol Hill Policy Brief.",
-        "zh": "将逾 8 万亿美元防务财政研究数据（1,500+ 条 R 记录与 500+ 份 Excel 序列）转化为三部曲 Esri ArcGIS StoryMap、8 份政策工具包与国会山单页简报。"
+        "en": "Three-pronged outreach architecture translating >$8T in post-9/11 fiscal datasets (1,500+ empirical records processed in R, 500+ records verified in Excel) into a 3-part Esri ArcGIS StoryMap, 8 policy toolkits, and a Capitol Hill Policy Brief.",
+        "zh": "将逾 8 万亿美元防务财政研究数据（在 R 中处理 1,500+ 条数据记录，在 Excel 中核验 500+ 条数据记录）转化为三部曲 Esri ArcGIS StoryMap、8 份政策工具包与国会山单页简报。"
       },
       "methods": {
         "en": ["Esri ArcGIS StoryMaps", "R & Excel Verification", "Capitol Hill Policy Brief"],
@@ -976,16 +1005,16 @@
       "slug": "south-china-sea",
       "year": "2024",
       "venue": {
-        "en": "Brown University MPA · Policy Memorandum to UNDPPA",
-        "zh": "布朗大学 MPA · 致联合国政治与建设和平事务部备忘录"
+        "en": "Brown MPA 48-Hour Policy Exercise · Intended Audience: UN DPPA",
+        "zh": "布朗大学 MPA 48 小时限时政策推演 · 模拟受众：UN DPPA"
       },
       "title": {
         "en": "Strategic Proposals for Peaceful Resolution in the South China Sea",
-        "zh": "南海局势和平解决战略提案：中菲海上摩擦的非军事化路径"
+        "zh": "南海局势和平解决战略提案（48 小时政策推演）"
       },
       "abstract": {
-        "en": "Structured policy analysis for the UN Under-Secretary-General comparing bilateral diplomacy, UN-led regional mediation with ASEAN, and Confidence-Building Measures across a $3.4T/year maritime corridor.",
-        "zh": "面向联合国副秘书长撰写的政策提案，围绕年贸易额 3.4 万亿美元海域评估传统外交、联合国区域斡旋与信任建立措施（CBMs）的平衡路径。"
+        "en": "Brown MPA 48-hour exercise for an intended UN DPPA audience comparing bilateral diplomacy, UN-led regional mediation with ASEAN, and phased maritime Confidence-Building Measures across a $3.4T/year corridor.",
+        "zh": "模拟受众为联合国政治与建设和平事务部（UN DPPA）的 48 小时限时推演，围绕年贸易额 3.4 万亿美元海域评估传统外交、联合国—东盟斡旋与分阶段非军事信任建立措施。"
       },
       "methods": {
         "en": ["Comparative Policy Matrix", "ASEAN & UN Mediation", "Confidence-Building Measures"],
@@ -1131,6 +1160,14 @@
             "zh": "与生于成熟福利基线之上的西方中产不同，中国第一代中产亲历了交通基建完善与城市就业扩容所带来的个人跃升，并将稳定公共秩序视作资产安全的前提；这也解释了宁波样本中为何 54.3% 认为外来政治文化模板不契合本土国情、且 49.4% 表达出明确的文化自信。"
           }
         }
+      ],
+      "bibliography": [
+        "Lang, Oliver. 2021. \"How Well-off Is China's Middle Class?\" ChinaPower Project, CSIS.",
+        "Miao, Ying. 2017–2018. Middle-Class Consumption, Social Relationships, and Nationalism in China.",
+        "Zou, Wuying, Neil Anderson, and Komla Tsey. 2014. \"Middle-Class Chinese Parental Expectations for Their Children's Education.\" Procedia - Social and Behavioral Sciences: 1840–1849.",
+        "Zhou, Xiaohong (周晓虹). 2005. Investigation of the Chinese Middle Class. Social Science Academic Press.",
+        "Robison, Richard, and David S. G. Goodman, eds. 1996. The New Rich in Asia: Mobile Phones, McDonald's and Middle-Class Revolution. Routledge.",
+        "Huang, Grace Hui-Chen, and Mary Gove. 2012. \"Confucianism and Chinese Families: Values and Practices in Education.\" International Journal of Humanities and Social Science 2(3)."
       ]
     },
     {
@@ -1150,12 +1187,12 @@
         "zh": "COVID-19 引发的供应链中断，是否促使全球新闻媒体对快时尚环保议题的叙事重心从个体消费自律转向结构性离岸排污与企业 ESG 问责？"
       },
       "methodEvidence": {
-        "en": "Constructed a four-pillar qualitative codebook across 20 operational indicators—(1) ecological degradation, (2) resource exploitation, (3) environmental inequality, and (4) societal consumption tendencies—coding 18 English reports (100 context mentions) drawn evenly from pre-COVID (2017–2020) and post-pandemic (2020–2023) periods in the World News Database.",
-        "zh": "围绕“生态退化、资源剥削、环境不平等、社会消费倾向”四大支柱构建含 20 项操作指标的质性编码本，在 World News Database 抽取疫情前（2017–2020）与疫情后（2020–2023）各 9 篇权威英文长报道共 100 处语境锚点进行前后对照编码。"
+        "en": "Constructed a four-pillar qualitative codebook across 20 operational indicators anchored in environmental sociology—(1) Ecological Degradation (textile waste, chemical dyes, microplastics), (2) Resource Exploitation (raw water/energy depletion), (3) Environmental Inequality (core consumption exporting pollution and sweatshop risk to non-core hubs), and (4) Societal Consumption Tendencies (ultra-fast e-commerce cycles and corporate greenwashing). Coded 18 English World News Database reports (100 context mentions) balanced evenly across pre-COVID (2017–2020) and post-pandemic (2020–2023) windows.",
+        "zh": "围绕环境社会学四大文献维度建立含 20 项操作指标的质性编码本——（1）生态退化（纺织废料、染料排放与微塑料）、（2）资源剥削（高水耗与化石能源耗竭）、（3）环境不平等（核心消费国向边缘生产国转嫁污染与血汗工厂风险）及（4）社会消费倾向（超快时尚电商周转与品牌“洗绿”争议），在 World News Database 抽取疫情前（2017–2020）与疫情后（2020–2023）各 9 篇权威英文长报道（共 100 处语境锚点）进行前后对比。"
       },
       "keyFinding": {
-        "en": "Environmental exploitation (32%) and political-economy offshoring (26%) dominated framing overall, while post-pandemic reporting expanded critical scrutiny on supplier compliance and core-periphery waste transfers.",
-        "zh": "环境剥削（32%）与政治经济外包结构（26%）主导整体媒介讨论，且 2020 年后报道对品牌供应链真实合规及跨国生态转移的批判比重明显上升。"
+        "en": "Environmental exploitation (32%) and political-economy offshoring (26%) dominated media framing ahead of consumer lifestyle (23%) and environmental inequality (19%). Following 2020 supply-chain shocks, critical reporting intensified (shifting from zero overt criticisms pre-pandemic to 2 sharp critiques post-pandemic) and highlighted enforceable cross-border supply-chain disclosure and supplier-audit standards over voluntary corporate pledges.",
+        "zh": "环境剥削（32%）与政治经济外包结构（26%）主导整体媒介讨论，高出消费转型（23%）与环境不平等（19%）。2020 年供应链受阻后，明确批判性报道由疫情前 0 篇升至 2 篇，监管讨论亦随之从品牌自愿环保宣称转向具有约束力的跨境供应链排放核查与代工合规审计。"
       },
       "image": "",
       "imageCaption": { "en": "", "zh": "" }
@@ -1173,22 +1210,49 @@
         "zh": "加州海湾三角洲保护区与濒危物种栖息地治理"
       },
       "question": {
-        "en": "How do statutory watershed protections, competing agricultural water-export claims, and salinity/flow standards collide across California's Sacramento–San Joaquin Bay-Delta?",
-        "zh": "在加州萨克拉门托-圣华金河口三角洲（Bay-Delta），法定生态保护区规则、农业灌溉水权竞争与淡水流量标准之间如何产生制度摩擦？"
+        "en": "How do California's agricultural and urban water diversions collide with statutory mandates protecting the endangered Delta Smelt and critical estuary habitats across the Sacramento–San Joaquin Bay-Delta?",
+        "zh": "在加州萨克拉门托-圣华金河口三角洲（Bay-Delta），跨区域农业与城市调水需求如何与《濒危物种法》保护三角洲胡瓜鱼（Delta Smelt）及关键河口栖息地的法定指令形成持续制度张力？"
       },
       "methodEvidence": {
-        "en": "Conducted regulatory rule-tracking and prepared multi-stakeholder coalition policy briefs directed at California state environmental and resource agencies regarding Bay-Delta protected-area boundaries and endangered Delta Smelt habitat standards.",
-        "zh": "围绕萨克拉门托-圣华金河口三角洲保护区划界与濒危物种 Delta Smelt（三角洲胡瓜鱼）栖息地水文指标开展州级法规追踪，面向加州环境与自然资源监管机构撰写多方保护联盟简报。"
+        "en": "Tracked California state environmental and resource agency regulatory proceedings while preparing coalition action briefs uniting environmental groups and local public stakeholders around enforceable flow, salinity, and science-based habitat standards.",
+        "zh": "持续追踪加州环境与自然资源监管机构议程，撰写多方保护联盟行动简报，推动监管机构与公众利益相关方围绕具备法定约束力及科学监测支撑的淡水流量与盐度标准达成一致。"
       },
       "keyFinding": {
-        "en": "Translating technical hydrological habitat thresholds into agency-specific administrative comment filings improves coalition coordination when statutory water mandates face seasonal allocation pressure.",
-        "zh": "将技术性水文生态阈值转化为精准匹配各州级机构议程的行政意见简报，能够在水权分配高压窗口期内提升跨环保组织的协调效力。"
+        "en": "Translating technical hydrological habitat thresholds into agency-specific administrative filings strengthens coalition alignment when statutory freshwater outflow rules face seasonal agricultural and urban allocation pressure.",
+        "zh": "将技术性水文生态阈值转化为精准匹配州级机构裁量流程的行政意见简报，能够在季节性农业及城市调水竞争的高压窗口内提升环保联盟的协同约束力。"
       },
       "image": "/images/research/bay-delta-governance-map.jpg",
       "imageCaption": {
-        "en": "Bay-Delta Governance: Protected-area boundaries, critical habitat corridors, and estuary flow channel mapping.",
-        "zh": "加州 Bay-Delta 保护区边界、关键栖息地走廊与河口水道空间制图。"
+        "en": "Cartographic governance framework schematic — Sacramento–San Joaquin Bay-Delta protected areas, critical habitat corridors, and estuary flow channels.",
+        "zh": "加州海湾三角洲（Bay-Delta）保护区、关键栖息地与河道治理空间框架示意。"
       }
+    },
+    {
+      "id": "south-china-sea-exercise",
+      "slug": "south-china-sea",
+      "year": "Nov 2024",
+      "venue": {
+        "en": "Brown MPA 48-Hour Policy Exercise · Intended Audience: UN DPPA",
+        "zh": "布朗大学 MPA 48 小时限时政策推演 · 模拟受众：UN DPPA"
+      },
+      "title": {
+        "en": "South China Sea Maritime Stability Policy Memo",
+        "zh": "南海海上稳定政策推演备忘录（48 小时限时训练）"
+      },
+      "question": {
+        "en": "Under strict neutrality, bilateral feasibility, and sea-lane stability constraints ($3.4T/year transit), how can multilateral mediation and phased Confidence-Building Measures reduce maritime collision risk without demanding immediate sovereignty concessions?",
+        "zh": "在中立性约束、双方政治可承受度及每年 3.4 万亿美元航运安全前提下，多边斡旋与分阶段信任建立措施（CBMs）如何不预设主权妥协即可降低一线海警碰撞风险？"
+      },
+      "methodEvidence": {
+        "en": "Executed as a 48-hour timed Brown MPA policy simulation: constructed a structured 3-option comparative matrix (bilateral diplomacy, neutral UN-ASEAN mediation, functional CBMs) scored against neutrality, domestic feasibility, and phased de-escalation sequencing.",
+        "zh": "完成于布朗大学 MPA 48 小时限时高压模拟：对照中立性、政治可行性与降火实效三项准则构建三方案对比矩阵，拆解短中长期分阶段降火排序并严格评估紧迫时限下的制度可行性。"
+      },
+      "keyFinding": {
+        "en": "Pairing ASEAN-anchored neutral UN mediation with low-sensitivity operational protocols (maritime search-and-rescue, fisheries conservation, incident hotlines) raises institutional commitment without forcing unachievable sovereignty settlements.",
+        "zh": "推荐采用双轨推进：以东盟—联合国联合观察平台提供程序信用背书，同时先期落地海上搜救、渔业养护与直通热线等低敏感操作规程，稳步抬升脱离对话的外部成本。"
+      },
+      "image": "",
+      "imageCaption": { "en": "", "zh": "" }
     },
     {
       "id": "maritime-industrial-capacity",
@@ -1203,16 +1267,16 @@
         "zh": "海军工业产能约束与信息化条件下合成力量整合"
       },
       "question": {
-        "en": "How does domestic shipbuilding de-industrialization constrain the U.S. Navy's surface combatant fleet, and how do information-age defense networks alter combined-arms command integration?",
-        "zh": "美国本土造船与制造业空心化如何刚性约束水面舰艇编队规模与维护周期，同时现代信息技术又如何重构多兵种合成力量的整合方式？"
+        "en": "How does domestic de-industrialization constrain the U.S. Navy's surface combatant fleet, and how do modern ISR and information networks compel doctrinal re-integration across combined arms forces?",
+        "zh": "美国本土造船去工业化与干船坞产能如何结构性制约水面主战舰队规模，同时现代情报监视侦察（ISR）与信息网络又如何倒逼多兵种合成编队重塑指挥条令？"
       },
       "methodEvidence": {
-        "en": "Two Peace & Security seminar analyses produced at UC Davis Brick Seminar: (a) tracing dry-dock bottlenecks, skilled shipyard labor attrition, and long-lead hull schedules constraining U.S. surface combatants; and (b) evaluating command-and-control re-integration across distributed sensor and synthetic force architectures.",
-        "zh": "在 UC Davis Brick Seminar 和平与安全研讨中完成的双篇结构分析：（一）追踪干船坞产能缺口、造船技术工人流失与舰体长周期交付对美国海军水面主战舰队的制约；（二）分析现代传感器与信息网络下合成编队指挥链路的重构特征。"
+        "en": "Two structured Peace & Security seminar monographs delivered at UC Davis Brick Seminar: (a) analyzing shipyard dry-dock bottlenecks, skilled marine welding/craft labor attrition, and long-lead hull maintenance backlogs affecting surface combatants; and (b) evaluating how distributed ISR telemetry and networked kill-chains dissolve legacy single-service silos across modern combined-arms doctrine.",
+        "zh": "在 UC Davis Brick Seminar 完成的两项和平与安全专题研究：（一）分析干船坞泊位瓶颈、熟练造船技工流失及长周期舰体排期对美国海军水面主战舰艇可用率与造舰成本的结构性约束；（二）剖析现代分布式情报监视侦察（ISR）网络如何穿透单一军种边界，倒逼联合作战与合成编队在指挥条令层面的重新整合。"
       },
       "keyFinding": {
-        "en": "Hardware procurement timelines remain governed by physical industrial-base capacity rather than fiscal appropriations alone, creating a widening lag between strategic doctrine and deployable hull inventory.",
-        "zh": "装备规模并非单纯由国会拨款决定，而从根本上受限于实体工业底座与维修船坞周转效率，从而在战略条令与实际可部署舰体之间拉出持续扩大的时间差。"
+        "en": "Naval readiness remains governed by physical industrial-base throughput and maintenance scheduling rather than legislative appropriations alone—creating a widening lag between networked combined-arms doctrine and deployable surface hull inventory.",
+        "zh": "海军战备与力量投送边界并不单纯由年度国会预算决定，而受制于实体造修船基础设施与工人储备；这一物理滞后正持续拉大先进信息化联合作战条令与实际可部署舰体规模之间的结构性落差。"
       },
       "image": "",
       "imageCaption": { "en": "", "zh": "" }

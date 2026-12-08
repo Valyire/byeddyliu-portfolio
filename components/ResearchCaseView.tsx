@@ -57,6 +57,10 @@ export interface ResearchCaseItem {
     date: string;
     criteria: Array<{ name: BilingualText; detail: BilingualText }>;
   };
+  attribution?: {
+    title: BilingualText;
+    points: Array<{ label: BilingualText; text: BilingualText }>;
+  };
   distributionBars?: {
     title: BilingualText;
     items: Array<{
@@ -243,7 +247,7 @@ export function ResearchCaseView({ item }: { item: ResearchCaseItem }) {
         pdfUrl={item.pdfUrl}
       />
 
-      {/* Policy Memo Header Block (South China Sea UN Memo) */}
+      {/* Policy Memo Header Block (South China Sea MPA Exercise) */}
       {item.policyMemo && (
         <section className="mb-12 border border-[var(--hairline)] bg-[#ECE8E0]/45 dark:bg-[#1A1917] p-6 sm:p-8">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pb-6 border-b border-[var(--hairline)] mb-6 text-xs">
@@ -284,6 +288,27 @@ export function ResearchCaseView({ item }: { item: ResearchCaseItem }) {
                 </div>
                 <p className="text-xs leading-relaxed text-[#6B6862] dark:text-[#9B968E]">
                   {c.detail[lang]}
+                </p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* Attribution & Scope Callout (Costs of War) */}
+      {item.attribution && (
+        <section className="mb-12 border border-[var(--hairline)] bg-[#ECE8E0]/45 dark:bg-[#1A1917] p-6 sm:p-8">
+          <div className="text-xs font-medium text-[#7C2D36] dark:text-[#C05A66] mb-4">
+            {item.attribution.title[lang]}
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {item.attribution.points.map((pt, idx) => (
+              <div key={idx} className="space-y-1.5">
+                <div className="font-mono text-[11px] text-[#7C2D36] dark:text-[#C05A66]">
+                  {pt.label[lang]}
+                </div>
+                <p className="text-xs leading-relaxed text-[#6B6862] dark:text-[#9B968E]">
+                  {pt.text[lang]}
                 </p>
               </div>
             ))}
@@ -427,6 +452,14 @@ export function ResearchCaseView({ item }: { item: ResearchCaseItem }) {
         narrative={item.narrative}
         methodologySteps={item.methodologySteps}
         keyFindings={item.keyFindings}
+        findingsHeading={
+          item.slug === "south-china-sea"
+            ? {
+                en: "Recommendation & Expected Outcomes",
+                zh: "政策建议与预期效果",
+              }
+            : undefined
+        }
         pullQuote={item.pullQuote}
         marginNotes={item.marginNotes}
         galleryImages={item.galleryImages}

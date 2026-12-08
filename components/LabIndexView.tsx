@@ -23,6 +23,16 @@ export function LabIndexView() {
           <p className="text-[14.5px] leading-[1.75] text-[#6B6862] dark:text-[#9B968E]">
             {overview.subtitle[lang]}
           </p>
+          <div className="pt-4 border-t border-[var(--hairline)] space-y-1.5">
+            <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#7C2D36] dark:text-[#C05A66]">
+              {lang === "en" ? "Builder's Note" : "构建手记"}
+            </div>
+            <p className="text-xs leading-[1.75] text-[#6B6862] dark:text-[#9B968E]">
+              {lang === "en"
+                ? "Why custom workflows matter for empirical policy and market research: automate signal ingestion, deduplication, and structural indexing while keeping source weighting and analytical judgment strictly human."
+                : "定制轻量级研究工具的出发点很直接：把跨语种抓取、去重与文献结构索引交由程序自动运行，把信源权重判断与最终策略定夺严格保留给研究者本人。"}
+            </p>
+          </div>
         </aside>
 
         <div className="lg:col-span-8 divide-y divide-[var(--hairline)] border-y border-[var(--hairline)]">

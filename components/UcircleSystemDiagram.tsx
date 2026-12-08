@@ -11,19 +11,19 @@ export function UcircleSystemDiagram() {
       tag: lang === "en" ? "Layer 01" : "第一层",
       title:
         lang === "en"
-          ? "Zero-CAC Acquisition Engine"
-          : "零投放自然获客结构（Zero-CAC Engine）",
+          ? "Channel Acquisition Architecture"
+          : "分渠道获客结构（微信自然流 + 小红书双轨）",
       flow:
         lang === "en"
-          ? "In-house modular Swiss/Bauhaus campus posters (1-min localization, $0 agency spend) → Three annual enrollment peaks (Nov/Dec Pass Time · Mar/Apr · Mid-Jul housing)"
-          : "内部自制模块化校园海报（1 分钟跨校复用，零外包费用）→ 对应三大年度入学高峰（11–12 月选课 Pass Time、3–4 月春季招新、7 月中旬租房周期）",
+          ? "WeChat Ecosystem (Zero Paid-Ad Spend): modular Swiss-grid posters + Official Account/Search content timed to Pass Time, Spring intake & July housing. External (Xiaohongshu / RED Note): owned-account content operation + targeted paid traffic promotion."
+          : "微信生态（零付费广告投放）：模块化瑞士网格海报与长尾指南对应选课 Pass Time、春季及 7 月租房三大波峰；外部平台（小红书）：采用「自有账号运营 + 精准付费投流」双轨推进。",
       metricLabel:
         lang === "en"
-          ? "97.41% Organic WeChat Traffic Mix (0% Paid Ads)"
-          : "97.41% 微信自然流量构成（0% 付费广告投放）",
+          ? "WeChat Ecosystem Discovery Split (2023–2024 WeChat Index · 100% Non-Paid)"
+          : "微信生态流量来源构成（2023–2024 微信指数 · 100% 非付费流量）",
       breakdown: [
         {
-          label: lang === "en" ? "Official Account" : "公众号内容",
+          label: lang === "en" ? "Official Accounts" : "公众号内容",
           pct: "73.58%",
           width: "73.58%",
           tone: "bg-[#7C2D36] dark:bg-[#C05A66]",
@@ -35,7 +35,7 @@ export function UcircleSystemDiagram() {
           tone: "bg-[#161615] dark:bg-[#EFECE6]",
         },
         {
-          label: lang === "en" ? "Video Channels" : "视频号",
+          label: lang === "en" ? "Video Channels (视频号)" : "视频号",
           pct: "2.59%",
           width: "2.59%",
           tone: "bg-[#9B968E] dark:bg-[#6B6862]",

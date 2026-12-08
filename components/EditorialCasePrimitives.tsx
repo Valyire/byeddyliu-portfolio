@@ -265,6 +265,7 @@ export function CaseLongFormBody({
   narrative,
   methodologySteps,
   keyFindings,
+  findingsHeading,
   pullQuote,
   marginNotes,
   galleryImages,
@@ -273,6 +274,7 @@ export function CaseLongFormBody({
   narrative: CaseNarrative;
   methodologySteps?: CaseMethodologyStep[];
   keyFindings?: { en: string[]; zh: string[] };
+  findingsHeading?: BilingualText;
   pullQuote?: CasePullQuote;
   marginNotes?: CaseMarginNote[];
   galleryImages?: GalleryPlate[];
@@ -325,9 +327,11 @@ export function CaseLongFormBody({
           {/* 03. Key Findings / What Actually Happened */}
           <section className="space-y-5 pt-8 border-t border-[var(--hairline)]">
             <h2 className="font-editorial text-2xl sm:text-[1.75rem] text-[#161615] dark:text-[#EFECE6]">
-              {lang === "en"
-                ? "03. Key Findings & What Actually Happened"
-                : "03. 实证发现与一线实况"}
+              {findingsHeading
+                ? `03. ${findingsHeading[lang]}`
+                : lang === "en"
+                  ? "03. Key Findings & What Actually Happened"
+                  : "03. 实证发现与一线实况"}
             </h2>
             <p className="text-[15.5px] leading-[1.75] text-[#161615]/85 dark:text-[#EFECE6]/85">
               {narrative.findings[lang]}
